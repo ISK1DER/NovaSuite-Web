@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T01:33:51.895Z",
+  "apps": [
+    {
+      "id": "dentanova",
+      "name": "DentaNova Pro",
+      "version": "v2.1.0",
+      "domain": "sante",
+      "domainLabel": "Santé & Médical",
+      "status": "available",
+      "statusLabel": "Disponible • Windows 10/11 x64",
+      "visible": true,
+      "featured": true,
+      "tagline": "Suite Dentaire Tout-en-Un • 100% Tunisie (DT • CNAM • El Fatoora TEIF 1.8.8)",
+      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), Imagerie 2D/3D (DICOM & STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM & El Fatoora XML TEIF 1.8.8, Écran TV Salle d’Attente (/tv), Tablette PWA et sauvegarde Cloud chiffrée AES-256.",
+      "features": [
+        "Odontogramme FDI 5 faces (O/M/D/V/L), Paro 6 sites & Devis Multi-Options (A/B/C)",
+        "Bridge Imagerie 2D/3D : Chambre Noire (#090D16), DICOM (.dcm), 3D (.stl/.obj/.ply) & RVG",
+        "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), CNAM DCH & XML TEIF 1.8.8 El Fatoora",
+        "Écran TV (/tv) appel vocal FR/AR + Tablette PWA fauteuil inclus à 0 DT + Mode Démo 1-clic"
+      ],
+      "hasBrochure": true,
+      "downloadUrl": "https://github.com/ISK1DER/DentaNova-Pro/releases/latest",
+      "readmeUrl": "https://github.com/ISK1DER/DentaNova-Pro#readme",
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
+    },
+    {
+      "id": "caissenova",
+      "name": "CaisseNova POS",
+      "version": "",
+      "domain": "commerce",
+      "domainLabel": "Commerce & Retail",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Point de vente tactile ultra-rapide SQLite WAL hors-ligne",
+      "summary": "Encaissement instantané sur écran tactile ou douchette codes-barres, impression tickets thermiques, gestion des remises et Clôture de Caisse Z journalière sans dépendance Internet.",
+      "features": [
+        "Base SQLite WAL haute vitesse (< 30 ms) : zéro latence au comptoir",
+        "Tickets thermiques, remises & séparation rôles Gérant/Caissier",
+        "Clôture de Caisse Z détaillée & sauvegarde Cloud AES-256"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "stocknova",
+      "name": "StockNova Pro",
+      "version": "",
+      "domain": "commerce",
+      "domainLabel": "Commerce & Retail",
+      "status": "in_development",
+      "statusLabel": "En développement",
+      "visible": true,
+      "featured": false,
+      "tagline": "Gestion commerciale multi-dépôts, lots, péremptions & inventaires",
+      "summary": "Gérez vos dépôts multiples, numéros de lot, dates de péremption, commandes fournisseurs et alertes de rupture en temps réel (< 30 ms SQLite WAL).",
+      "features": [
+        "Gestion multi-dépôts, numéros de lot & dates de péremption",
+        "Alertes automatiques de seuil minimum & rupture",
+        "Inventaires rapides codes-barres & valorisation du stock en DT"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "comptanova",
+      "name": "ComptaNova Pro",
+      "version": "",
+      "domain": "finance",
+      "domainLabel": "Finance & Comptabilité",
+      "status": "in_development",
+      "statusLabel": "En développement",
+      "visible": true,
+      "featured": false,
+      "tagline": "Comptabilité générale, TVA, RAS 3%/10% & XML TEIF 1.8.8 El Fatoora",
+      "summary": "Comptabilité précise en Dinars (DT) et millimes : grand livre, balances, suivi TVA 7%/19%, certificats de retenue à la source, facturation XML TEIF 1.8.8 El Fatoora et exports comptables CSV + ZIP.",
+      "features": [
+        "Calculs exacts en Dinars (DT) et millimes sans erreur d’arrondi",
+        "TVA, retenue à la source (3% / 10%), timbre fiscal & XML TEIF 1.8.8",
+        "Grand livre, balances, Clôture Z & export comptable CSV + ZIP"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "factunova",
+      "name": "FactuNova Express",
+      "version": "",
+      "domain": "finance",
+      "domainLabel": "Finance & Comptabilité",
+      "status": "in_development",
+      "statusLabel": "En développement",
+      "visible": true,
+      "featured": false,
+      "tagline": "Devis Multi-Options, bons de livraison, facturation TEIF & impayés",
+      "summary": "Éditez des devis Multi-Options (A/B/C) au logo de votre entreprise, convertissez-les en BL ou factures électroniques XML TEIF 1.8.8 en 1 clic, et suivez les paiements par tranches.",
+      "features": [
+        "Conversion Devis Multi-Options → BL → Facture XML TEIF 1.8.8",
+        "Paiements par tranches, suivi impayés & relances WhatsApp (0 DT)",
+        "PDF personnalisés avec votre logo, cachet & QR de vérification"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "paienova",
+      "name": "PaieNova RH",
+      "version": "",
+      "domain": "finance",
+      "domainLabel": "Finance & Comptabilité",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Gestion de paie tunisienne, bulletins PDF, congés & états CNSS",
+      "summary": "Automatisez le calcul mensuel des salaires, primes, retenues, congés payés et éditez vos bulletins de paie PDF et états récapitulatifs trimestriels CNSS.",
+      "features": [
+        "Calcul des bulletins de paie en DT & millimes",
+        "Suivi des congés, absences, avances et prêts",
+        "États récapitulatifs trimestriels CNSS & export CSV/Excel"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "chantinova",
+      "name": "ChantiNova BTP",
+      "version": "",
+      "domain": "immobilier",
+      "domainLabel": "Immobilier & BTP",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Devis quantitatifs, suivi dépenses chantier & situations de travaux",
+      "summary": "Chiffrez vos projets par lot, suivez les achats matériaux, les sous-traitants et éditez vos situations d’avancement en Dinars (DT).",
+      "features": [
+        "Devis quantitatifs & estimatifs par corps d’état",
+        "Suivi des dépenses matériaux & main-d’œuvre par chantier",
+        "Situations de travaux & décomptes financiers PDF"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "immonova",
+      "name": "ImmoNova Pro",
+      "version": "",
+      "domain": "immobilier",
+      "domainLabel": "Immobilier & BTP",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Agences immobilières, mandats, quittances PDF & rappels WhatsApp",
+      "summary": "Pilotez votre portefeuille de biens, éditez les contrats et quittances de loyer PDF à votre logo, suivez les charges syndic et relancez les locataires sur WhatsApp en 1 clic.",
+      "features": [
+        "Portefeuille biens, mandats & pipeline CRM acquéreurs",
+        "Quittances de loyer PDF & suivi des impayés en DT",
+        "Rappels d’échéance locataires WhatsApp en 1 clic (0 DT)"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "mednova",
+      "name": "MedNova Pro",
+      "version": "",
+      "domain": "sante",
+      "domainLabel": "Santé & Médical",
+      "status": "in_development",
+      "statusLabel": "En développement",
+      "visible": true,
+      "featured": false,
+      "tagline": "Cabinets médicaux généralistes & spécialistes (100% Tunisie)",
+      "summary": "Dossiers patients rapides (< 30 ms), ordonnances FR/AR (450+ DPM/PCT), Écran TV salle d’attente (/tv) avec appel vocal FR/AR, bordereaux CNAM DCH et caisse DT.",
+      "features": [
+        "Écran TV (/tv) appel vocal FR/AR & salle d’attente LAN temps réel",
+        "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519) & papier vierge A5/A4",
+        "Bordereaux CNAM DCH, El Fatoora XML TEIF 1.8.8 & rappels WhatsApp (0 DT)"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "opticnova",
+      "name": "OpticNova & Labo",
+      "version": "",
+      "domain": "sante",
+      "domainLabel": "Santé & Médical",
+      "status": "in_development",
+      "statusLabel": "En développement",
+      "visible": true,
+      "featured": false,
+      "tagline": "Opticiens lunetiers & laboratoires d’analyses",
+      "summary": "Suivi des mesures optiques (OD/OG), gestion du stock montures/verres avec numéros de lot et péremptions lentilles, bons atelier, acomptes clients en DT et notifications WhatsApp 1-clic.",
+      "features": [
+        "Fiches mesures optiques & historique complet des corrections",
+        "Stock montures, lentilles, numéros de lot & péremptions",
+        "Notifications WhatsApp automatiques dès équipement prêt (0 DT)"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "autonova",
+      "name": "AutoNova Garage",
+      "version": "",
+      "domain": "services",
+      "domainLabel": "Services & Éducation",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Garages et centres auto : ordres de réparation, historique & pièces",
+      "summary": "Suivez l’historique complet par immatriculation, générez vos ordres de réparation et devis PDF, gérez les pièces détachées et prévenez le client par WhatsApp.",
+      "features": [
+        "Fiche véhicule par immatriculation, kilométrage & historique",
+        "Ordres de réparation, devis & factures pièces/main-d’œuvre",
+        "Notification WhatsApp 1 clic dès véhicule prêt (0 DT)"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "cabinova",
+      "name": "CabiNova Legal",
+      "version": "",
+      "domain": "services",
+      "domainLabel": "Services & Éducation",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Cabinets d’avocats et huissiers : affaires, audiences & honoraires DT",
+      "summary": "Gérez vos dossiers d’affaires, calendriers d’audiences, pièces numérisées WIA/TWAIN, notes d’honoraires en DT et archives locales chiffrées AES-256.",
+      "features": [
+        "Calendrier des audiences, délais & alertes de procédure",
+        "Suivi des provisions, honoraires en DT & reçus PDF",
+        "Base 100 % locale avec chiffrement AES-256-GCM & touche F9"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    },
+    {
+      "id": "edunova",
+      "name": "EduNova School",
+      "version": "",
+      "domain": "services",
+      "domainLabel": "Services & Éducation",
+      "status": "planned",
+      "statusLabel": "Planifié",
+      "visible": true,
+      "featured": false,
+      "tagline": "Écoles privées, crèches & centres de formation : échéanciers & parents",
+      "summary": "Centralisez les inscriptions élèves, les échéanciers mensuels ou trimestriels en DT, l’impression des reçus et les rappels parents sur WhatsApp.",
+      "features": [
+        "Dossiers élèves, classes & échéanciers mensuels en DT",
+        "Reçus de paiement & attestations PDF au logo de l’école",
+        "Rappels et communications parents sur WhatsApp en 1 clic (0 DT)"
+      ],
+      "hasBrochure": false,
+      "downloadUrl": null,
+      "offer": "Être informé de la sortie",
+      "modalSpecs": []
+    }
+  ]
+}
