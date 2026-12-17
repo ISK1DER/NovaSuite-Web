@@ -272,7 +272,7 @@
           Écosystème NovaSuite • 6 Pôles Métiers
         </span>
         <span class="text-slate-200">
-          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • Phare disponible : <strong>DentaNova Pro v2.1.1</strong> (Essai 30j gratuit).
+          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • Disponibles : <strong>DentaNova Pro v2.1.1</strong> &amp; <strong>MedNova Pro v1.0.0</strong> (Essai 30j gratuit).
         </span>
       </div>
       <div class="flex items-center gap-3 text-slate-300 shrink-0">
@@ -345,9 +345,9 @@
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-sante-700">1. Santé &amp; Médical</p>
-                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">1 Dispo</span>
+                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">2 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro v2.1.1, MedNova Pro, OpticNova &amp; Labo</p>
+                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro v2.1.1, MedNova Pro v1.0.0, OpticNova Pro</p>
                     </div>
                   </a>
 
@@ -789,7 +789,7 @@
               <div class="w-12 h-12 rounded-2xl bg-sante-600 text-white flex items-center justify-center shadow-sm">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
               </div>
-              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">Phare Disponible v2.1.1</span>
+              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">2 Disponibles (DentaNova &amp; MedNova)</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-sante-700 transition-colors">1. Santé &amp; Médical</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
@@ -797,7 +797,7 @@
             </p>
           </div>
           <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-sante-700">
-            <span>DentaNova Pro, MedNova, OpticNova</span>
+            <span>DentaNova Pro, MedNova Pro, OpticNova Pro</span>
             <span>Explorer &rarr;</span>
           </div>
         </button>
@@ -937,8 +937,8 @@
 
           <select id="status-filter" onchange="renderCatalog()" aria-label="Filtrer par statut" class="w-full sm:w-auto px-4 py-3 rounded-2xl bg-white border border-slate-200 text-sm font-semibold text-ink-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-cobalt-600">
             <option value="all" id="opt-status-all">Tous les statuts (13)</option>
-            <option value="available" id="opt-status-available">Disponible maintenant (1)</option>
-            <option value="soon" id="opt-status-soon">Planifié / En développement (12)</option>
+            <option value="available" id="opt-status-available">Disponible maintenant (2)</option>
+            <option value="soon" id="opt-status-soon">Planifié / En développement (11)</option>
           </select>
         </div>
       </div>
@@ -1755,6 +1755,7 @@
 
     // Passerelle silencieuse de livraison automatique des applications et versions
     const _RELEASE_FEED = atob("aHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9JU0sxREVSL0RlbnRhTm92YS1Qcm8vcmVsZWFzZXMvbGF0ZXN0");
+    const _MEDNOVA_RELEASE_FEED = atob("aHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9JU0sxREVSL01lZE5vdmEtUHJvL3JlbGVhc2VzL2xhdGVzdA==");
     const _FALLBACK_BIN = atob("aHR0cHM6Ly9naXRodWIuY29tL0lTSzFERVIvRGVudGFOb3ZhLVByby9yZWxlYXNlcy9sYXRlc3Q=");
     const _CATALOG_FEED = "./novasuite-catalog.json";
 
@@ -1813,33 +1814,42 @@
       {
         id: "mednova",
         name: "MedNova Pro",
-        version: "",
+        version: "v1.0.0",
         domain: "sante",
         domainLabel: "Santé & Médical",
-        status: "in_development",
-        statusLabel: "En développement",
+        status: "available",
+        statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
         featured: false,
         icon: "doctor",
         accentBg: "bg-sante-600",
         accentLight: "bg-sante-50",
         accentText: "text-sante-700",
-        accentBorder: "border-slate-200",
-        tagline: "Cabinets médicaux généralistes & spécialistes (100% Tunisie)",
-        summary: "Dossiers patients rapides (< 30 ms), ordonnances FR/AR (450+ DPM/PCT), Écran TV salle d'attente (/tv) avec appel vocal FR/AR, bordereaux CNAM DCH et caisse DT.",
+        accentBorder: "border-sante-600/40",
+        tagline: "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
+        summary: "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), DPI multi-spécialités + constantes vitales (IMC, TA, SpO2), Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), NGAP (C/CS/V/VS/K/B/Z), 24 APCI CNAM & medecins.txt, El Fatoora XML TEIF 1.8.8, Écran TV (/tv) vocal FR/AR et sauvegarde Cloud chiffrée AES-256.",
         features: [
-          "Écran TV (/tv) appel vocal FR/AR & salle d'attente LAN temps réel",
-          "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519) & papier vierge A5/A4",
-          "Bordereaux CNAM DCH, El Fatoora XML TEIF 1.8.8 & rappels WhatsApp (0 DT)"
+          "DPI Multi-Spécialités (8 packs) + constantes vitales IMC/TA/SpO2 & alertes critiques",
+          "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519) & papier à en-tête vierge A5/A4",
+          "Nomenclature NGAP, 24 APCI CNAM, bordereaux DCH/medecins.txt & XML TEIF 1.8.8 El Fatoora",
+          "Écran TV (/tv) appel vocal FR/AR, caisse DT/millimes, Clôture Z & Cloud AES-256-GCM"
         ],
-        modalSpecs: [],
-        offer: "Être informé de la sortie",
-        downloadUrl: null,
+        modalSpecs: [
+          { title: "01. DPI Multi-Spécialités & Constantes", desc: "8 packs métiers configurables (Généraliste, Pédiatrie, Gynéco, Cardio, Dermato, ORL, Ophtalmo, Psy), recherche FTS5 (< 30 ms), constantes vitales (TA, FC, SpO2, Température, Poids, Taille, IMC auto, Glycémie) et alertes allergies/grossesse/anticoagulants." },
+          { title: "02. Ordonnances FR/AR & Papier Vierge", desc: "450+ spécialités tunisiennes DPM/PCT avec posologie FR & Arabe RTL, alertes bloquantes interactions, QR signé Ed25519, certificats médicaux FR/AR, ordonnances d'analyses/imagerie et impression sur papier à en-tête vierge A5/A4." },
+          { title: "03. CNAM 24 APCI, NGAP & El Fatoora", desc: "Codification NGAP (C, CS, V, VS, K, B, Z), prise en charge native des 24 affections APCI CNAM, génération des bordereaux CNAM DCH + medecins.txt, Notes d'Honoraires (TVA 7%, timbre, RAS 3%/10%) et export XML TEIF 1.8.8 El Fatoora." },
+          { title: "04. Agenda & Écran TV (/tv) Vocal FR/AR", desc: "File d'attente temps réel entre secrétariat et bureau médical sur réseau local LAN, affichage grand écran /tv anonymisé (HDMI ou Smart TV Wi-Fi), appel vocal FR/AR et rappels WhatsApp en 1 clic (0 DT)." },
+          { title: "05. Caisse DT, Dépenses & Clôture Z", desc: "Suivi exact en Dinars Tunisiens (DT/millimes), règlements par tranches, impayés patients, journal des dépenses cabinet, Clôture de Caisse Z journalière et exports comptables CSV." },
+          { title: "06. Sécurité, Secret Médical & Cloud AES", desc: "Touche rapide F9 Confidentialité, séparation stricte des rôles Médecin/Secrétaire, Mode Démo 1-clic, sauvegarde chiffrée AES-256-GCM (.medbackup), Mode Lecture Seule à vie et licence Ed25519." }
+        ],
+        offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
+        downloadUrl: "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
+        readmeUrl: "https://github.com/ISK1DER/MedNova-Pro#readme",
         hasBrochure: false
       },
       {
         id: "opticnova",
-        name: "OpticNova & Labo",
+        name: "OpticNova Pro",
         version: "",
         domain: "sante",
         domainLabel: "Santé & Médical",
@@ -1852,12 +1862,12 @@
         accentLight: "bg-sante-50",
         accentText: "text-sante-700",
         accentBorder: "border-slate-200",
-        tagline: "Opticiens lunetiers & laboratoires d'analyses",
-        summary: "Suivi des mesures optiques (OD/OG), gestion du stock montures/verres avec numéros de lot et péremptions lentilles, bons atelier, acomptes clients en DT et notifications WhatsApp 1-clic.",
+        tagline: "Opticiens lunetiers (100% Tunisie • OD/OG • CNAM 200 DT)",
+        summary: "Suivi complet des mesures optiques (OD/OG, sphère, cylindre, axe, écart pupillaire), stock montures/verres/lentilles avec numéros de lot et péremptions, bons atelier, plafond CNAM 200 DT (règle 2 ans), caisse DT et notifications WhatsApp 1-clic.",
         features: [
-          "Fiches mesures optiques & historique complet des corrections",
-          "Stock montures, lentilles, numéros de lot & péremptions",
-          "Notifications WhatsApp automatiques dès équipement prêt (0 DT)"
+          "Fiches mesures optiques OD/OG & historique complet des corrections",
+          "Stock montures, verres, lentilles (lots & péremptions) & bons atelier",
+          "Remboursement CNAM 200 DT (règle 2 ans), caisse DT & rappels WhatsApp (0 DT)"
         ],
         modalSpecs: [],
         offer: "Être informé de la sortie",
@@ -2194,14 +2204,14 @@
         isDirectDownload: true
       },
       medical: {
-        badge: "Solution Recommandée • Pôle Santé • En développement",
-        title: "MedNova Pro & OpticNova",
-        desc: "Dossiers patients FTS5 (< 30 ms), ordonnances FR/AR (450+ DPM/PCT), Écran TV salle d'attente (/tv) et bordereaux CNAM.",
+        badge: "Solution Recommandée • Pôle Santé (Disponible v1.0.0)",
+        title: "MedNova Pro v1.0.0 — Suite Médicale Multi-Spécialités",
+        desc: "100 % hors-ligne LAN (< 30 ms), DPI & constantes vitales, Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), NGAP, 24 APCI CNAM + medecins.txt, El Fatoora TEIF 1.8.8, Écran TV (/tv) & Cloud AES-256.",
         appId: "mednova",
         appName: "MedNova Pro",
         domainKey: "sante",
         domain: "Santé & Médical",
-        isDirectDownload: false
+        isDirectDownload: true
       },
       finance: {
         badge: "Solution Recommandée • Pôle Finance & Comptabilité • En développement",
@@ -2386,6 +2396,31 @@
             if (ASSISTANT_MAP.dentaire) {
               ASSISTANT_MAP.dentaire.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
               ASSISTANT_MAP.dentaire.title = `DentaNova Pro ${cleanTag} — Suite Dentaire Tout-en-Un`;
+            }
+            catalogUpdated = true;
+          }
+        }
+      } catch (_) {}
+
+      try {
+        const medRes = await fetch(_MEDNOVA_RELEASE_FEED, { headers: { Accept: "application/vnd.github+json" } });
+        if (medRes.ok) {
+          const release = await medRes.json();
+          const med = APPS_CATALOG.find(a => a.id === "mednova");
+          if (med && release) {
+            const cleanTag = release.tag_name ? release.tag_name.trim() : med.version;
+            med.version = cleanTag;
+
+            if (Array.isArray(release.assets)) {
+              const exeAsset = release.assets.find(asset => asset.name && asset.name.toLowerCase().endsWith(".exe"));
+              if (exeAsset && exeAsset.browser_download_url) {
+                med.downloadUrl = exeAsset.browser_download_url;
+              }
+            }
+
+            if (ASSISTANT_MAP.medical) {
+              ASSISTANT_MAP.medical.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
+              ASSISTANT_MAP.medical.title = `MedNova Pro ${cleanTag} — Suite Médicale Multi-Spécialités`;
             }
             catalogUpdated = true;
           }
@@ -2737,15 +2772,16 @@
       const rec = ASSISTANT_MAP[sector] || ASSISTANT_MAP.dentaire;
       const sectorGoals = GOAL_NOTES_BY_SECTOR[sector] || GOAL_NOTES_BY_SECTOR.dentaire;
       const goalNote = sectorGoals[goal] || sectorGoals.all;
-      const denta = APPS_CATALOG.find(a => a.id === "dentanova");
-      const dentaVer = denta && denta.version ? denta.version : "v2.1.1";
+      const targetAppId = rec.appId || "dentanova";
+      const targetApp = APPS_CATALOG.find(a => a.id === targetAppId);
+      const targetVer = targetApp && targetApp.version ? targetApp.version : (targetAppId === "mednova" ? "v1.0.0" : "v2.1.1");
 
       const ctaBtn = rec.isDirectDownload
         ? `<div class="flex flex-wrap gap-2 shrink-0">
-            <button type="button" data-action="download-app" data-app-id="dentanova" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
-              Télécharger ${escapeHtml(dentaVer)} (.exe)
+            <button type="button" data-action="download-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
+              Télécharger ${escapeHtml(targetVer)} (.exe)
             </button>
-            <button type="button" data-action="open-app" data-app-id="dentanova" class="px-4 py-3 rounded-xl bg-sante-50 hover:bg-sante-100 text-sante-700 text-xs font-bold transition-colors">
+            <button type="button" data-action="open-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-sante-50 hover:bg-sante-100 text-sante-700 text-xs font-bold transition-colors">
               Voir la fiche
             </button>
           </div>`
@@ -2935,8 +2971,8 @@
     const DOMAIN_APPS_MAP = {
       "Santé & Médical": [
         "DentaNova Pro v2.1.1 (Essai gratuit 30j / Activation)",
-        "MedNova Pro (Être informé de la sortie)",
-        "OpticNova & Labo (Être informé de la sortie)"
+        "MedNova Pro v1.0.0 (Essai gratuit 30j / Activation)",
+        "OpticNova Pro (Être informé de la sortie)"
       ],
       "Finance & Comptabilité": [
         "ComptaNova Pro (Être informé de la sortie)",
