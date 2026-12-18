@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:08:37.911Z",
+  "generatedAt": "2026-12-18T06:04:12.042Z",
   "apps": [
     {
       "id": "dentanova",
       "name": "DentaNova Pro",
-      "version": "v2.1.1",
+      "version": "v2.1.2",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
@@ -13,12 +13,12 @@
       "visible": true,
       "featured": true,
       "tagline": "Suite Dentaire Tout-en-Un • 100% Tunisie (DT • CNAM • El Fatoora TEIF 1.8.8)",
-      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), Imagerie 2D/3D (DICOM & STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM & El Fatoora XML TEIF 1.8.8, Écran TV Salle d’Attente (/tv), Tablette PWA et sauvegarde Cloud chiffrée AES-256.",
+      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), Imagerie 2D/3D (DICOM & STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM & El Fatoora XML TEIF 1.8.8, Scanner Archives Mobile OCR FR/AR (remplissage automatique + conservation photo), Écran TV Salle d’Attente (/tv), Tablette PWA et sauvegarde Cloud chiffrée AES-256.",
       "features": [
         "Odontogramme FDI 5 faces (O/M/D/V/L), Paro 6 sites & Devis Multi-Options (A/B/C)",
         "Bridge Imagerie 2D/3D : Chambre Noire (#090D16), DICOM (.dcm), 3D (.stl/.obj/.ply) & RVG",
         "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), CNAM DCH & XML TEIF 1.8.8 El Fatoora",
-        "Écran TV (/tv) appel vocal FR/AR + Tablette PWA fauteuil inclus à 0 DT + Mode Démo 1-clic"
+        "Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo), Écran TV (/tv) & Tablette PWA (0 DT)"
       ],
       "hasBrochure": true,
       "downloadUrl": "https://github.com/ISK1DER/DentaNova-Pro/releases/latest",
@@ -182,7 +182,7 @@
     {
       "id": "mednova",
       "name": "MedNova Pro",
-      "version": "v1.0.0",
+      "version": "v2.0.0",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
@@ -190,14 +190,14 @@
       "visible": true,
       "featured": false,
       "tagline": "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
-      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), DPI multi-spécialités + constantes vitales (IMC, TA, SpO2), Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), NGAP (C/CS/V/VS/K/B/Z), 24 APCI CNAM & medecins.txt, El Fatoora XML TEIF 1.8.8, Écran TV (/tv) vocal FR/AR et sauvegarde Cloud chiffrée AES-256.",
+      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), 8 Pôles cliniques & 8 Packs Spécialités (Pédiatrie OMS/vaccins, Gynéco DDR/DPA, Cardio, Dermato Avant/Après, ORL, Ophtalmo), Chambre Noire DICOM (#090D16), Ordonnances FR/AR (450+ DPM/PCT + Papier Vierge A5/A4 + QR Ed25519), Scanner Archives Mobile OCR FR/AR (auto-remplissage + conservation photo), CNAM 3 filières & 24 APCI (60j, medecins.txt), XML TEIF 1.8.8 El Fatoora, Écran TV (/tv), Tablette PWA, Mode Démo 15 dossiers et sauvegarde Cloud AES-256.",
       "features": [
-        "DPI Multi-Spécialités (8 packs) + constantes vitales IMC/TA/SpO2 & alertes critiques",
-        "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519) & papier à en-tête vierge A5/A4",
-        "Nomenclature NGAP, 24 APCI CNAM, bordereaux DCH/medecins.txt & XML TEIF 1.8.8 El Fatoora",
-        "Écran TV (/tv) appel vocal FR/AR, caisse DT/millimes, Clôture Z & Cloud AES-256-GCM"
+        "DME 360° & 8 Packs Spécialités (Pédiatrie OMS, Gynéco, Cardio, Dermato, ORL, Ophtalmo) + Constantes/Bio",
+        "Chambre Noire DICOM (#090D16), Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo) & PWA LAN (0 DT)",
+        "Prescripteur 450+ DPM/PCT FR/AR, Papier Vierge A5/A4, Aperçu intégré, Certificats FR/AR & QR Ed25519",
+        "CNAM 3 filières, 24 APCI, bordereaux 60j/medecins.txt, El Fatoora TEIF 1.8.8, Écran TV (/tv) & Cloud AES-256"
       ],
-      "hasBrochure": false,
+      "hasBrochure": true,
       "downloadUrl": "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
       "readmeUrl": "https://github.com/ISK1DER/MedNova-Pro#readme",
       "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
