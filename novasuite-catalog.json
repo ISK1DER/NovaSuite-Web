@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:04:12.042Z",
+  "generatedAt": "2026-12-18T07:16:58.822Z",
   "apps": [
     {
       "id": "dentanova",
@@ -201,28 +201,6 @@
       "downloadUrl": "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
       "readmeUrl": "https://github.com/ISK1DER/MedNova-Pro#readme",
       "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
-    },
-    {
-      "id": "opticnova",
-      "name": "OpticNova Pro",
-      "version": "",
-      "domain": "sante",
-      "domainLabel": "Santé & Médical",
-      "status": "in_development",
-      "statusLabel": "En développement",
-      "visible": true,
-      "featured": false,
-      "tagline": "Opticiens lunetiers (100% Tunisie • OD/OG • CNAM 200 DT)",
-      "summary": "Suivi complet des mesures optiques (OD/OG, sphère, cylindre, axe, écart pupillaire), stock montures/verres/lentilles avec numéros de lot et péremptions, bons atelier, plafond CNAM 200 DT (règle 2 ans), caisse DT et notifications WhatsApp 1-clic.",
-      "features": [
-        "Fiches mesures optiques OD/OG & historique complet des corrections",
-        "Stock montures, verres, lentilles (lots & péremptions) & bons atelier",
-        "Remboursement CNAM 200 DT (règle 2 ans), caisse DT & rappels WhatsApp (0 DT)"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
     },
     {
       "id": "autonova",
