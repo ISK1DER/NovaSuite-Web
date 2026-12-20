@@ -1694,7 +1694,7 @@
       {
         id: "mednova",
         name: "MedNova Pro",
-        version: "v2.0.0",
+        version: "v2.0.1",
         domain: "sante",
         domainLabel: "Santé & Médical",
         status: "available",
@@ -1732,29 +1732,38 @@
       {
         id: "opticnova",
         name: "OpticNova Pro",
-        version: "",
+        version: "v1.0.1",
         domain: "sante",
         domainLabel: "Santé & Médical",
-        status: "in_development",
-        statusLabel: "En développement",
+        status: "available",
+        statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
-        featured: false,
+        featured: true,
         icon: "glasses",
-        accentBg: "bg-sante-600",
-        accentLight: "bg-sante-50",
-        accentText: "text-sante-700",
-        accentBorder: "border-slate-200",
-        tagline: "Opticiens lunetiers (100% Tunisie • OD/OG • CNAM 200 DT)",
-        summary: "Suivi complet des mesures optiques (OD/OG, sphère, cylindre, axe, écart pupillaire), stock montures/verres/lentilles avec numéros de lot et péremptions, bons atelier, plafond CNAM 200 DT (règle 2 ans), caisse DT et notifications WhatsApp 1-clic.",
+        accentBg: "bg-[#1E1B4B]",
+        accentLight: "bg-indigo-50",
+        accentText: "text-[#1E1B4B]",
+        accentBorder: "border-[#0891B2]/40",
+        tagline: "Opticiens lunetiers • 100% Tunisie (OD/OG • Transposition +/- • CNAM 200 DT • TEIF 1.8.8)",
+        summary: "Suite opticiens lunetiers 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : ordonnances OD/OG pas 0,25 avec transposition cylindre +/- en 1 clic, devis multi-options A/B/C, Atelier Kanban 5 colonnes, stock montures/verres/lentilles (lots J-60 & étiquettes branches), CNAM 200 DT (règle 2 ans + bordereaux 60j), TVA mixte 7% & 19% + El Fatoora TEIF 1.8.8, Écran Boutique (/tv), Companion PWA (/pwa) et sauvegardes chiffrées AES-256.",
         features: [
-          "Fiches mesures optiques OD/OG & historique complet des corrections",
-          "Stock montures, verres, lentilles (lots & péremptions) & bons atelier",
-          "Remboursement CNAM 200 DT (règle 2 ans), caisse DT & rappels WhatsApp (0 DT)"
+          "Clients 360° & Familles, Ordonnances OD/OG pas 0,25, Transposition +/- 1 clic & Essayage 4 photos",
+          "Ventes 30s, Devis Multi-Options A/B/C, Atelier Kanban 5 colonnes & WhatsApp « Lunettes prêtes » (0 DT)",
+          "Stock montures/verres/lentilles (lots J-60), Étiquettes branches & Douchette USB (< 30 ms)",
+          "TVA mixte 7% & 19% + Timbre + RAS, CNAM 200 DT / 60j, Clôture Z, TEIF 1.8.8 & AES-256"
         ],
-        modalSpecs: [],
-        offer: "Être informé de la sortie",
-        downloadUrl: null,
-        hasBrochure: false
+        modalSpecs: [
+          { title: "01. Clients 360° & Familles", desc: "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
+          { title: "02. Optométrie OD/OG & Transposition", desc: "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos." },
+          { title: "03. Ventes 30s & Devis A/B/C", desc: "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic." },
+          { title: "04. Atelier Kanban 5 Colonnes", desc: "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)." },
+          { title: "05. Stock, Lots J-60 & Étiquettes Branches", desc: "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches." },
+          { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
+        ],
+        offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
+        downloadUrl: "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
+        readmeUrl: "https://github.com/ISK1DER/OpticNova-Pro#readme",
+        hasBrochure: true
       },
       {
         id: "comptanova",
@@ -2558,7 +2567,8 @@
     // =========================================================
     const SHOWCASE_ICONS = {
       dentanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.5 8.5C9.5 8.5 7.5 10.8 7.5 14C7.5 16.8 8.7 19.2 9.4 22.3C10 25 10.7 28 12.4 28C13.9 28 14.4 24.4 16 24.4C17.6 24.4 18.1 28 19.6 28C21.3 28 22 25 22.6 22.3C23.3 19.2 24.5 16.8 24.5 14C24.5 10.8 22.5 8.5 19.5 8.5C17.8 8.5 16.9 9.4 16 9.4C15.1 9.4 14.2 8.5 12.5 8.5Z" fill="#FFFFFF"/><path d="M26.5 6.5C26.5 8.5 27.2 9.2 29.2 9.2C27.2 9.2 26.5 9.9 26.5 11.9C26.5 9.9 25.8 9.2 23.8 9.2C25.8 9.2 26.5 8.5 26.5 6.5Z" fill="#FBBF24"/></svg>`,
-      mednova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="14.5" y="7" width="7" height="22" rx="2.5" fill="#FFFFFF"/><rect x="7" y="14.5" width="22" height="7" rx="2.5" fill="#FFFFFF"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`
+      mednova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="14.5" y="7" width="7" height="22" rx="2.5" fill="#FFFFFF"/><rect x="7" y="14.5" width="22" height="7" rx="2.5" fill="#FFFFFF"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
+      opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`
     };
 
     const SHOWCASE_THEMES = {
@@ -2782,6 +2792,32 @@
             { label: "MedNova Pro (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (TV & PWA inclus)", width: 28, type: "secondary" },
             { label: "Olycab (Cloud SaaS 3 ans)", val: "~2 520 DT HT (5 Go max)", width: 64, type: "warn" },
             { label: "MedOryx (Cloud SaaS 3 ans)", val: "3 270 – 4 770 DT", width: 95, type: "danger" }
+          ]
+        }
+      },
+      opticnova: {
+        badge: "Pôle Santé & Médical • Opticiens Lunetiers Disponible",
+        subtitleSuffix: "Suite Opticiens Lunetiers",
+        bannerSummaryHtml: `La suite complète pour opticiens lunetiers pensée à 100 % pour la Tunisie : hors-ligne LAN (<strong>&lt; 30 ms SQLite WAL + FTS5</strong>), Ordonnances OD/OG pas 0,25 + <strong>Transposition cylindre +/- en 1 clic</strong>, <strong>Devis A/B/C</strong> &amp; <strong>Atelier Kanban 5 colonnes</strong>, Stock lentilles (lots <strong>J-60</strong>) &amp; étiquettes branches, <strong>CNAM 200 DT / 60j</strong>, <strong>TVA mixte 7 % &amp; 19 % + El Fatoora TEIF 1.8.8</strong>, Écran Boutique (<strong>/tv</strong>), Companion PWA et <strong>.optibackup AES-256</strong>.`,
+        tier4Label: "Chaîne (4–6)",
+        paymentNoteHtml: `Virement bancaire ou versement postal, paiement mobile <strong>D17</strong> ou chèque — reçu systématique, sans carte bancaire internationale.`,
+        highlights: [
+          { title: "1. Optométrie OD/OG & Transposition", desc: "Saisie VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/J-7) et galerie essayage 4 photos." },
+          { title: "2. Devis A/B/C & Atelier Kanban", desc: "Devis comparatifs Éco/Confort/Premium convertibles en commande, Kanban atelier 5 colonnes, bons verriers PDF et WhatsApp « Lunettes prêtes » (0 DT)." },
+          { title: "3. Stock, Lots J-60 & Branches", desc: "Montures, solaires, verres, lentilles (lots & alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes spéciales branches." },
+          { title: "4. TVA Mixte 7 % / 19 % & TEIF 1.8.8", desc: "Calculs exacts en millimes entiers, TVA 7 % et 19 % sur la même facture, Timbre fiscal, RAS 3%/10%, Avoirs, Clôture Z et XML El Fatoora TEIF 1.8.8." },
+          { title: "5. CNAM 200 DT & Assurances TN", desc: "Contrôle automatique d'éligibilité 2 ans, bordereaux CNAM (délai légal 60j + suivi virements) et gestion STAR, COMAR, GAT, Maghrebia, Carte, AMI." },
+          { title: "6. Souveraineté AES-256, /tv & /pwa", desc: "Écran Boutique (/tv) vocal FR/AR, Companion mobile PWA (essayage 4 photos + OCR archives), sauvegardes .optibackup AES-256-GCM, F9 et Lecture Seule à vie." }
+        ],
+        tco: {
+          badge: "Économie jusqu'à -70 % sur 3 ans",
+          title: "Coût Total sur 3 Ans (Boutique Duo 2 PC)",
+          introHtml: `Pour moins de <strong>41 DT/mois</strong> en Duo Annuel (ou <strong>1 450 DT</strong> À vie), OpticNova Pro réunit optométrie, devis A/B/C, atelier Kanban, stock lentilles, caisse DT, CNAM, TEIF 1.8.8, écran TV et PWA.`,
+          bars: [
+            { label: "OpticNova Pro (À vie Duo 2 PC)", val: "1 450 DT (-70 %)", width: 27, type: "primary" },
+            { label: "OpticNova Pro (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (TV & PWA inclus)", width: 28, type: "secondary" },
+            { label: "Logiciels Optique classiques (3 ans)", val: "2 400 – 4 000 DT", width: 70, type: "warn" },
+            { label: "Solutions Cloud SaaS (3 ans)", val: "3 200 – 5 200 DT", width: 95, type: "danger" }
           ]
         }
       }
@@ -3662,8 +3698,73 @@
       `;
     }
 
+    function renderOpticnovaBrochureHtml(app) {
+      const ver = app && app.version ? app.version : "v1.0.1";
+      const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
+        { title: "01. Clients 360° & Familles", desc: "Recherche instantanée FTS5 (< 30 ms), regroupement familial et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
+        { title: "02. Optométrie OD/OG & Transposition", desc: "Ordonnances VL/VP/VI/Progressif pas 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/J-7) et galerie essayage 4 photos." },
+        { title: "03. Ventes 30s & Devis A/B/C", desc: "Vente express TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C convertibles en commande en 1 clic." },
+        { title: "04. Atelier Kanban 5 Colonnes", desc: "Suivi visuel (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF et WhatsApp « Lunettes prêtes » (0 DT)." },
+        { title: "05. Stock, Lots J-60 & Étiquettes Branches", desc: "Montures, solaires, verres, lentilles (lots & alertes J-60), fournisseurs/verriers, douchette USB et étiquettes codes-barres spéciales branches." },
+        { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA mixte 7 % & 19 %, Timbre, RAS, Avoirs, CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
+      ];
+      return `
+        <div class="bg-gradient-to-br from-[#0F0D2E] via-[#1E1B4B] to-[#0891B2] text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-500">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-widest text-cyan-300 mb-1">NovaSuite — Pôle Santé &amp; Médical • Opticiens Lunetiers 100% Tunisie</p>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl">OpticNova Pro ${escapeHtml(ver)}</h2>
+              <p class="text-xs sm:text-sm text-indigo-100 mt-2 leading-relaxed max-w-2xl">Suite opticiens lunetiers 100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5), ordonnances OD/OG, transposition +/- en 1 clic, devis A/B/C, Atelier Kanban 5 colonnes, CNAM 200 DT, TVA mixte 7 % &amp; 19 %, XML El Fatoora TEIF 1.8.8, écran /tv, PWA mobile et sauvegardes AES-256-GCM.</p>
+            </div>
+            <div class="shrink-0 bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-center">
+              <p class="text-[10px] uppercase tracking-wider text-cyan-200 font-bold">Essai Intégral</p>
+              <p class="font-display font-extrabold text-2xl text-gold-400">30j • 0 DT</p>
+              <p class="text-[10px] text-indigo-100">Windows 10/11 x64</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+          ${specs.map(s => `<div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+        </div>
+        <div class="rounded-2xl border border-slate-200 overflow-hidden text-xs">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-[#1E1B4B] text-white">
+                <th class="p-3 font-bold">Formule Officielle (DT)</th>
+                <th class="p-3 font-bold text-center">Solo (1)</th>
+                <th class="p-3 font-bold text-center">Duo (2)</th>
+                <th class="p-3 font-bold text-center">Équipe (3)</th>
+                <th class="p-3 font-bold text-center">Chaîne (4–6)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr class="bg-indigo-50/50">
+                <td class="p-3 font-bold text-[#1E1B4B]">Annuel (Recommandé)</td>
+                <td class="p-3 text-center font-extrabold">390 DT/an</td>
+                <td class="p-3 text-center font-extrabold">490 DT/an</td>
+                <td class="p-3 text-center font-extrabold">590 DT/an</td>
+                <td class="p-3 text-center font-extrabold">950 DT/an</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-bold text-ink-900">Licence À Vie (1 paiement)</td>
+                <td class="p-3 text-center font-bold">1 150 DT</td>
+                <td class="p-3 text-center font-bold">1 450 DT</td>
+                <td class="p-3 text-center font-bold">1 690 DT</td>
+                <td class="p-3 text-center font-bold">2 690 DT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
+          <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
+          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+        </div>
+      `;
+    }
+
     const BROCHURE_RENDERERS = {
-      mednova: renderMednovaBrochureHtml
+      mednova: renderMednovaBrochureHtml,
+      opticnova: renderOpticnovaBrochureHtml
     };
 
     function openBrochureModal(appId = "dentanova") {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T07:50:00.000Z",
+  "generatedAt": "2026-12-20T08:23:00.000Z",
   "apps": [
     {
       "id": "dentanova",
@@ -28,7 +28,7 @@
     {
       "id": "opticnova",
       "name": "OpticNova Pro",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
@@ -46,7 +46,15 @@
       "hasBrochure": true,
       "downloadUrl": "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
       "readmeUrl": "https://github.com/ISK1DER/OpticNova-Pro#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
+      "modalSpecs": [
+        { "title": "01. Clients 360° & Familles", "desc": "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
+        { "title": "02. Optométrie OD/OG & Transposition", "desc": "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos." },
+        { "title": "03. Ventes 30s & Devis A/B/C", "desc": "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic." },
+        { "title": "04. Atelier Kanban 5 Colonnes", "desc": "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)." },
+        { "title": "05. Stock, Lots J-60 & Étiquettes Branches", "desc": "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches." },
+        { "title": "06. Caisse DT, CNAM, TEIF & Sécurité", "desc": "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
+      ]
     },
     {
       "id": "caissenova",
@@ -205,7 +213,7 @@
     {
       "id": "mednova",
       "name": "MedNova Pro",
-      "version": "v2.0.0",
+      "version": "v2.0.1",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
