@@ -280,24 +280,33 @@
     {
       "id": "edunova",
       "name": "EduNova School",
-      "version": "",
+      "version": "v1.0.0",
       "domain": "services",
       "domainLabel": "Services & Éducation",
-      "status": "planned",
-      "statusLabel": "Planifié",
+      "status": "available",
+      "statusLabel": "Disponible • Windows 10/11 x64",
       "visible": true,
-      "featured": false,
-      "tagline": "Écoles privées, crèches & centres de formation : échéanciers & parents",
-      "summary": "Centralisez les inscriptions élèves, les échéanciers mensuels ou trimestriels en DT, l’impression des reçus et les rappels parents sur WhatsApp.",
+      "featured": true,
+      "tagline": "Crèches, Écoles Privées & Centres de Formation • 100% Tunisie (Élèves illimités • FR/AR RTL)",
+      "summary": "Suite scolaire et formation 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : élèves illimités, familles et remise fratrie automatique, échéanciers DT en millimes (mensuel/trimestriel/annuel + cantine/transport/clubs), reçus numérotés, relances impayés et alertes absences WhatsApp 0 DT, Clôture Z SHA-256, XML El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants et vacations, écran /tv, companion /pwa et sauvegardes chiffrées .edubackup AES-256-GCM.",
       "features": [
-        "Dossiers élèves, classes & échéanciers mensuels en DT",
-        "Reçus de paiement & attestations PDF au logo de l’école",
-        "Rappels et communications parents sur WhatsApp en 1 clic (0 DT)"
+        "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%) & Recherche FTS5 (< 30 ms FR/AR)",
+        "Échéanciers DT millimes, Reçus, Relances WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8 XML",
+        "Appel quotidien WhatsApp 0 DT, Emploi du temps, Notes /20, Moyennes, Rang & Bulletins FR/AR RTL",
+        "Enseignants & Vacations, Équipe multi-rôles, /tv, /pwa, Mode Démo 20 élèves & .edubackup AES-256"
       ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
+      "hasBrochure": true,
+      "downloadUrl": "https://github.com/ISK1DER/EduNova-School/releases/latest",
+      "readmeUrl": "https://github.com/ISK1DER/EduNova-School#readme",
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
+      "modalSpecs": [
+        { "title": "01. Élèves Illimités, Familles & Fratrie", "desc": "Inscriptions rapides (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie automatique (0%/10%/20%) et attestations signées QR Ed25519." },
+        { "title": "02. Échéanciers DT, Caisse & Reçus", "desc": "Calculs exacts en millimes entiers, scolarité + cantine + transport + clubs, paiements partiels ou complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)." },
+        { "title": "03. Clôture Z SHA-256 & TEIF 1.8.8", "desc": "Journal des dépenses, Clôture de Caisse Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP prête à transmettre." },
+        { "title": "04. Appel Quotidien & Emploi du Temps", "desc": "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)." },
+        { "title": "05. Notes, Moyennes & Bulletins FR/AR RTL", "desc": "Saisie des notes /20 par trimestre et matière (coefficients), calcul automatique des moyennes pondérées et rang, bulletins bilingues FR/AR (RTL) avec QR d'authenticité." },
+        { "title": "06. Vacations, Sécurité & Réseau LAN", "desc": "Gestion des enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 1-clic (20 élèves) et sauvegardes .edubackup AES-256-GCM." }
+      ]
     }
   ]
 }

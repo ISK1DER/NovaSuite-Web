@@ -345,9 +345,9 @@
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-sante-700">1. Santé &amp; Médical</p>
-                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">2 Dispo</span>
+                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">3 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova Pro</p>
+                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova Pro v1.0.2</p>
                     </div>
                   </a>
 
@@ -797,7 +797,7 @@
             </p>
           </div>
           <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-sante-700">
-            <span>DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova</span>
+            <span>DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova v1.0.2</span>
             <span>Explorer &rarr;</span>
           </div>
         </button>
@@ -1281,9 +1281,13 @@
           <ul class="space-y-2.5 text-sm text-ink-600">
             <li><button type="button" onclick="focusShowcaseApp('dentanova')" class="hover:text-sante-700 font-semibold text-ink-800 text-left">DentaNova Pro v2.2.0</button></li>
             <li><button type="button" onclick="focusShowcaseApp('mednova')" class="hover:text-emerald-700 font-semibold text-ink-800 text-left">MedNova Pro v2.0.2</button></li>
+            <li><button type="button" onclick="focusShowcaseApp('opticnova')" class="hover:text-indigo-700 font-semibold text-ink-800 text-left">OpticNova Pro v1.0.2</button></li>
+            <li><button type="button" onclick="focusShowcaseApp('edunova')" class="hover:text-indigo-700 font-semibold text-ink-800 text-left">EduNova School v1.0.0</button></li>
             <li><button type="button" onclick="triggerDirectDownload(currentShowcaseAppId)" class="hover:text-sante-700 text-left">Télécharger (.exe — 30j)</button></li>
             <li><button type="button" onclick="openBrochureModal('dentanova')" class="hover:text-sante-700 text-left">Brochure DentaNova (PDF)</button></li>
             <li><button type="button" onclick="openBrochureModal('mednova')" class="hover:text-emerald-700 text-left">Brochure MedNova v2.0.2 (PDF)</button></li>
+            <li><button type="button" onclick="openBrochureModal('opticnova')" class="hover:text-indigo-700 text-left">Brochure OpticNova v1.0.2 (PDF)</button></li>
+            <li><button type="button" onclick="openBrochureModal('edunova')" class="hover:text-emerald-700 text-left">Brochure EduNova v1.0.0 (PDF)</button></li>
             <li><a href="#sur-mesure" class="hover:text-cobalt-700">Logiciels Sur-Mesure</a></li>
           </ul>
         </div>
@@ -2011,29 +2015,38 @@
       {
         id: "edunova",
         name: "EduNova School",
-        version: "",
+        version: "v1.0.0",
         domain: "services",
         domainLabel: "Services & Éducation",
-        status: "planned",
-        statusLabel: "Planifié",
+        status: "available",
+        statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
-        featured: false,
+        featured: true,
         icon: "school",
-        accentBg: "bg-services-600",
-        accentLight: "bg-services-50",
-        accentText: "text-services-700",
-        accentBorder: "border-slate-200",
-        tagline: "Écoles privées, crèches & centres de formation : échéanciers & parents",
-        summary: "Centralisez les inscriptions élèves, les échéanciers mensuels ou trimestriels en DT, l'impression des reçus et les rappels parents sur WhatsApp.",
+        accentBg: "bg-indigo-700",
+        accentLight: "bg-indigo-50",
+        accentText: "text-indigo-800",
+        accentBorder: "border-indigo-200",
+        tagline: "Crèches, Écoles Privées & Centres de Formation • 100% Tunisie (Élèves illimités • FR/AR RTL)",
+        summary: "Suite scolaire et formation 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : élèves illimités, remise fratrie automatique, échéanciers DT millimes, relances et alertes absences WhatsApp 0 DT, Clôture Z SHA-256, TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants/vacations, /tv, /pwa et sauvegardes .edubackup AES-256-GCM.",
         features: [
-          "Dossiers élèves, classes & échéanciers mensuels en DT",
-          "Reçus de paiement & attestations PDF au logo de l'école",
-          "Rappels et communications parents sur WhatsApp en 1 clic (0 DT)"
+          "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%) & Recherche FTS5 (< 30 ms FR/AR)",
+          "Échéanciers DT millimes, Reçus, Relances WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8 XML",
+          "Appel quotidien WhatsApp 0 DT, Emploi du temps, Notes /20, Moyennes, Rang & Bulletins FR/AR RTL",
+          "Enseignants & Vacations, Équipe multi-rôles, /tv, /pwa, Mode Démo 20 élèves & .edubackup AES-256"
         ],
-        modalSpecs: [],
-        offer: "Être informé de la sortie",
-        downloadUrl: null,
-        hasBrochure: false
+        modalSpecs: [
+          { title: "01. Élèves Illimités, Familles & Fratrie", desc: "Inscriptions rapides (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie automatique (0%/10%/20%) et attestations QR." },
+          { title: "02. Échéanciers DT, Caisse & Reçus", desc: "Calculs exacts en millimes entiers, scolarité + cantine + transport + clubs, paiements partiels ou complets, reçus numérotés et relances WhatsApp 1 clic (0 DT)." },
+          { title: "03. Clôture Z SHA-256 & TEIF 1.8.8", desc: "Journal des dépenses, Clôture Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP." },
+          { title: "04. Appel Quotidien & Emploi du Temps", desc: "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et écran TV (/tv)." },
+          { title: "05. Notes, Moyennes & Bulletins FR/AR RTL", desc: "Notes /20 par trimestre et matière (coefficients), moyennes pondérées, rang et bulletins bilingues FR/AR (RTL) signés QR." },
+          { title: "06. Vacations, Sécurité & Réseau LAN", desc: "Enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, Mode Démo 20 élèves et .edubackup AES-256-GCM." }
+        ],
+        offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
+        downloadUrl: "https://github.com/ISK1DER/EduNova-School/releases/latest",
+        readmeUrl: "https://github.com/ISK1DER/EduNova-School#readme",
+        hasBrochure: true
       }
     ];
 
@@ -2568,7 +2581,8 @@
     const SHOWCASE_ICONS = {
       dentanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.5 8.5C9.5 8.5 7.5 10.8 7.5 14C7.5 16.8 8.7 19.2 9.4 22.3C10 25 10.7 28 12.4 28C13.9 28 14.4 24.4 16 24.4C17.6 24.4 18.1 28 19.6 28C21.3 28 22 25 22.6 22.3C23.3 19.2 24.5 16.8 24.5 14C24.5 10.8 22.5 8.5 19.5 8.5C17.8 8.5 16.9 9.4 16 9.4C15.1 9.4 14.2 8.5 12.5 8.5Z" fill="#FFFFFF"/><path d="M26.5 6.5C26.5 8.5 27.2 9.2 29.2 9.2C27.2 9.2 26.5 9.9 26.5 11.9C26.5 9.9 25.8 9.2 23.8 9.2C25.8 9.2 26.5 8.5 26.5 6.5Z" fill="#FBBF24"/></svg>`,
       mednova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="14.5" y="7" width="7" height="22" rx="2.5" fill="#FFFFFF"/><rect x="7" y="14.5" width="22" height="7" rx="2.5" fill="#FFFFFF"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
-      opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`
+      opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
+      edunova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8L5 14.5L18 21L31 14.5L18 8Z" fill="#FFFFFF"/><path d="M10 17.5V24C10 26.2 13.6 28 18 28C22.4 28 26 26.2 26 24V17.5L18 21.5L10 17.5Z" fill="#A7F3D0"/><path d="M29 15.5V23.5" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><circle cx="29" cy="24.5" r="1.8" fill="#FBBF24"/></svg>`
     };
 
     const SHOWCASE_THEMES = {
@@ -2642,6 +2656,30 @@
         cardHoverBtn: "hover:bg-[#1E1B4B]",
         cardBadgeLight: "bg-indigo-100 text-indigo-800",
         sovereigntyCard: "bg-indigo-50/70 border-indigo-200",
+        sovereigntyTitle: "text-[#1E1B4B]"
+      },
+      edunova: {
+        bannerGradient: "from-[#1E1B4B] via-[#3730A3] to-[#059669]",
+        badgePill: "bg-emerald-400/20 text-emerald-200 border-emerald-300/30",
+        iconBox: "from-indigo-700 to-emerald-500 border-emerald-300/30",
+        summaryText: "text-indigo-100/90",
+        primaryBtn: "bg-white text-[#1E1B4B] hover:bg-indigo-50",
+        primaryBtnIcon: "text-emerald-700",
+        pillActive: "bg-white text-[#1E1B4B] shadow-sm",
+        tcoBadge: "text-emerald-700 bg-emerald-50",
+        tcoVal: "text-emerald-700",
+        tcoLabel: "text-[#1E1B4B]",
+        tcoBar1: "bg-gradient-to-r from-[#3730A3] to-[#10B981]",
+        tcoBar2: "bg-emerald-500",
+        tcoLink: "text-indigo-700",
+        tierActiveBg: "bg-[#3730A3]",
+        tierSubtitleText: "text-emerald-700",
+        cardHighlight: "bg-[#312E81]",
+        cardHighlightSub: "text-emerald-200",
+        cardHighlightBtn: "bg-gold-400 hover:bg-gold-500 text-[#1E1B4B]",
+        cardHoverBtn: "hover:bg-[#3730A3]",
+        cardBadgeLight: "bg-emerald-100 text-emerald-800",
+        sovereigntyCard: "bg-emerald-50/70 border-emerald-200",
         sovereigntyTitle: "text-[#1E1B4B]"
       },
       finance: {
@@ -2818,6 +2856,32 @@
             { label: "OpticNova Pro (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (TV & PWA inclus)", width: 28, type: "secondary" },
             { label: "Logiciels Optique classiques (3 ans)", val: "2 400 – 4 000 DT", width: 70, type: "warn" },
             { label: "Solutions Cloud SaaS (3 ans)", val: "3 200 – 5 200 DT", width: 95, type: "danger" }
+          ]
+        }
+      },
+      edunova: {
+        badge: "Pôle Services & Éducation • Crèches, Écoles & Formations",
+        subtitleSuffix: "Suite Scolaire & Formation",
+        bannerSummaryHtml: `La suite scolaire complète pensée à 100 % pour la Tunisie : hors-ligne LAN (<strong>&lt; 30 ms SQLite WAL + FTS5</strong>), <strong>élèves illimités</strong> sans frais par élève, remise <strong>fratrie automatique</strong>, échéanciers DT en millimes, <strong>relances &amp; absences WhatsApp 0 DT</strong>, Clôture Z SHA-256 &amp; <strong>El Fatoora TEIF 1.8.8</strong>, <strong>Bulletins FR/AR RTL</strong> signés QR, enseignants/vacations, Écran <strong>/tv</strong>, Companion <strong>/pwa</strong> et <strong>.edubackup AES-256</strong>.`,
+        tier4Label: "Campus (4–6)",
+        paymentNoteHtml: `Virement bancaire ou versement postal, paiement mobile <strong>D17</strong> ou chèque — reçu systématique, sans carte bancaire internationale.`,
+        highlights: [
+          { title: "1. Élèves Illimités & Remise Fratrie", desc: "Zéro abonnement par élève. Inscriptions multi-niveaux (crèche à lycée & formation), recherche FTS5 (< 30 ms FR/AR) et remise fratrie automatique (0 % / 10 % / 20 %)." },
+          { title: "2. Échéanciers DT & Relances WhatsApp", desc: "Mensuel, trimestriel ou annuel (+ cantine, transport, clubs), paiements partiels, reçus numérotés et relances impayés WhatsApp en 1 clic (0 DT)." },
+          { title: "3. Clôture Z SHA-256 & TEIF 1.8.8", desc: "Calculs 100 % millimes entiers, journal des dépenses, Clôture Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en ZIP." },
+          { title: "4. Appel Quotidien & Écran /tv", desc: "Appel par classe (Présent/Absent/Retard/Excusé), alerte parent instantanée sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)." },
+          { title: "5. Notes, Rang & Bulletins FR/AR RTL", desc: "Notes /20 par trimestre et matière à coefficients, moyennes pondérées, classement automatique et bulletins bilingues FR/AR (RTL) signés QR." },
+          { title: "6. Vacations, Équipe & AES-256", desc: "Paie des enseignants permanents et vacataires en DT, comptes équipe multi-rôles, Mode Démo 20 élèves, Mode Sombre et sauvegardes .edubackup AES-256-GCM." }
+        ],
+        tco: {
+          badge: "Zéro frais par élève • -75 % sur 3 ans",
+          title: "Coût Total sur 3 Ans (École Duo 2 PC)",
+          introHtml: `Pour moins de <strong>41 DT/mois</strong> en Duo Annuel (ou <strong>1 450 DT</strong> À vie), EduNova School inclut élèves illimités, fratrie, échéanciers DT, WhatsApp 0 DT, bulletins FR/AR RTL, vacations, /tv et /pwa.`,
+          bars: [
+            { label: "EduNova School (À vie Duo 2 PC)", val: "1 450 DT (-75 %)", width: 25, type: "primary" },
+            { label: "EduNova School (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (Élèves illimités)", width: 26, type: "secondary" },
+            { label: "Plateformes scolaires facturées / élève (3 ans)", val: "3 600 – 7 200 DT", width: 78, type: "warn" },
+            { label: "Solutions Cloud internationales (3 ans)", val: "4 800 – 9 000 DT", width: 96, type: "danger" }
           ]
         }
       }
@@ -3762,9 +3826,74 @@
       `;
     }
 
+    function renderEdunovaBrochureHtml(app) {
+      const ver = app && app.version ? app.version : "v1.0.0";
+      const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
+        { title: "01. Élèves Illimités, Familles & Fratrie", desc: "Inscriptions multi-niveaux (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie auto (0%/10%/20%) et attestations QR." },
+        { title: "02. Échéanciers DT, Caisse & Reçus", desc: "Millimes entiers, scolarité + cantine + transport + clubs, paiements partiels/complets, reçus numérotés et relances WhatsApp 1 clic (0 DT)." },
+        { title: "03. Clôture Z SHA-256 & TEIF 1.8.8", desc: "Journal des dépenses, Clôture Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP." },
+        { title: "04. Appel Quotidien & Emploi du Temps", desc: "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)." },
+        { title: "05. Notes, Moyennes & Bulletins FR/AR RTL", desc: "Notes /20 par trimestre et matière (coefficients), moyennes pondérées, rang et bulletins bilingues FR/AR (RTL) avec QR d'authenticité." },
+        { title: "06. Vacations, Sécurité & Réseau LAN", desc: "Enseignants permanents et vacataires (heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 20 élèves et sauvegardes .edubackup AES-256-GCM." }
+      ];
+      return `
+        <div class="bg-gradient-to-br from-[#1E1B4B] via-[#3730A3] to-[#059669] text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-500">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-200 mb-1">NovaSuite — Pôle Services &amp; Éducation • 100% Tunisie</p>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl">EduNova School ${escapeHtml(ver)}</h2>
+              <p class="text-xs sm:text-sm text-indigo-100 mt-2 leading-relaxed max-w-2xl">Suite de gestion pour crèches, écoles privées et centres de formation — 100 % hors-ligne LAN (&lt; 30 ms SQLite WAL + FTS5), élèves illimités, remise fratrie auto, échéanciers DT, relances &amp; absences WhatsApp 0 DT, Clôture Z SHA-256, El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR, vacations, écran /tv, companion /pwa et sauvegardes .edubackup AES-256-GCM.</p>
+            </div>
+            <div class="shrink-0 bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-center">
+              <p class="text-[10px] uppercase tracking-wider text-emerald-200 font-bold">Essai Intégral</p>
+              <p class="font-display font-extrabold text-2xl text-gold-400">30j • 0 DT</p>
+              <p class="text-[10px] text-indigo-100">Windows 10/11 x64</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+          ${specs.map(s => `<div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+        </div>
+        <div class="rounded-2xl border border-slate-200 overflow-hidden text-xs">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-[#3730A3] text-white">
+                <th class="p-3 font-bold">Formule Officielle (DT) — Élèves Illimités</th>
+                <th class="p-3 font-bold text-center">Solo (1)</th>
+                <th class="p-3 font-bold text-center">Duo (2)</th>
+                <th class="p-3 font-bold text-center">Équipe (3)</th>
+                <th class="p-3 font-bold text-center">Campus (4–6)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr class="bg-emerald-50/60">
+                <td class="p-3 font-bold text-[#1E1B4B]">Annuel (Recommandé)</td>
+                <td class="p-3 text-center font-extrabold">390 DT/an</td>
+                <td class="p-3 text-center font-extrabold">490 DT/an</td>
+                <td class="p-3 text-center font-extrabold">590 DT/an</td>
+                <td class="p-3 text-center font-extrabold">950 DT/an</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-bold text-ink-900">Licence À Vie (1 paiement)</td>
+                <td class="p-3 text-center font-bold">1 150 DT</td>
+                <td class="p-3 text-center font-bold">1 450 DT</td>
+                <td class="p-3 text-center font-bold">1 690 DT</td>
+                <td class="p-3 text-center font-bold">2 690 DT</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
+          <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
+          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+        </div>
+      `;
+    }
+
     const BROCHURE_RENDERERS = {
       mednova: renderMednovaBrochureHtml,
-      opticnova: renderOpticnovaBrochureHtml
+      opticnova: renderOpticnovaBrochureHtml,
+      edunova: renderEdunovaBrochureHtml
     };
 
     function openBrochureModal(appId = "dentanova") {
@@ -3870,7 +3999,7 @@
       "Services & Éducation": [
         "CabiNova Legal (Être informé de la sortie)",
         "AutoNova Garage (Être informé de la sortie)",
-        "EduNova School (Être informé de la sortie)"
+        "EduNova School v1.0.0 (Essai gratuit 30j / Activation)"
       ],
       "Ingénierie Sur-Mesure": ["Application Windows dédiée (SQLite WAL & LAN)", "Migration de base de données & Réseau LAN"]
     };
