@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T06:58:00.000Z",
+  "generatedAt": "2026-12-20T07:50:00.000Z",
   "apps": [
     {
       "id": "dentanova",
@@ -31,10 +31,10 @@
       "version": "v1.0.0",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
-      "status": "in_development",
-      "statusLabel": "Prêt pour publication • v1.0.0",
+      "status": "available",
+      "statusLabel": "Disponible • Windows 10/11 x64",
       "visible": true,
-      "featured": false,
+      "featured": true,
       "tagline": "Opticiens lunetiers • 100% Tunisie (OD/OG • Transposition +/- • CNAM 200 DT • TEIF 1.8.8)",
       "summary": "Suite opticiens lunetiers 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : ordonnances OD/OG pas 0,25 avec transposition cylindre +/- en 1 clic, devis multi-options A/B/C, Atelier Kanban 5 colonnes, stock montures/verres/lentilles (lots J-60 & étiquettes branches), CNAM 200 DT (règle 2 ans + bordereaux 60j), TVA mixte 7% & 19% + El Fatoora TEIF 1.8.8, Écran Boutique (/tv), Companion PWA (/pwa) et sauvegardes chiffrées AES-256.",
       "features": [
@@ -43,10 +43,10 @@
         "Stock montures/verres/lentilles (lots J-60), Étiquettes branches & Douchette USB (< 30 ms)",
         "TVA mixte 7% & 19% + Timbre + RAS, CNAM 200 DT / 60j, Clôture Z, TEIF 1.8.8 & AES-256"
       ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
+      "hasBrochure": true,
+      "downloadUrl": "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
+      "readmeUrl": "https://github.com/ISK1DER/OpticNova-Pro#readme",
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
     },
     {
       "id": "caissenova",
