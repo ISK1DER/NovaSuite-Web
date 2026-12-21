@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:46:07.000Z",
+  "generatedAt": "2026-12-21T00:09:53.693Z",
   "apps": [
     {
       "id": "dentanova",
@@ -26,6 +26,29 @@
       "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
     },
     {
+      "id": "mednova",
+      "name": "MedNova Pro",
+      "version": "v2.0.2",
+      "domain": "sante",
+      "domainLabel": "Santé & Médical",
+      "status": "available",
+      "statusLabel": "Disponible • Windows 10/11 x64",
+      "visible": true,
+      "featured": true,
+      "tagline": "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
+      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), 8 Pôles cliniques & 8 Packs Spécialités (Pédiatrie OMS/vaccins, Gynéco DDR/DPA, Cardio, Dermato Avant/Après, ORL, Ophtalmo), Chambre Noire DICOM (#090D16), Ordonnances FR/AR (450+ DPM/PCT + Papier Vierge A5/A4 + QR Ed25519), Scanner Archives Mobile OCR FR/AR (auto-remplissage + conservation photo), CNAM 3 filières & 24 APCI (60j, medecins.txt), XML TEIF 1.8.8 El Fatoora, Écran TV (/tv), Tablette PWA, Mode Démo 15 dossiers et sauvegarde Cloud AES-256.",
+      "features": [
+        "DME 360° & 8 Packs Spécialités (Pédiatrie OMS, Gynéco, Cardio, Dermato, ORL, Ophtalmo) + Constantes/Bio",
+        "Chambre Noire DICOM (#090D16), Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo) & PWA LAN (0 DT)",
+        "Prescripteur 450+ DPM/PCT FR/AR, Papier Vierge A5/A4, Aperçu intégré, Certificats FR/AR & QR Ed25519",
+        "CNAM 3 filières, 24 APCI, bordereaux 60j/medecins.txt, El Fatoora TEIF 1.8.8, Écran TV (/tv) & Cloud AES-256"
+      ],
+      "hasBrochure": true,
+      "downloadUrl": "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
+      "readmeUrl": "https://github.com/ISK1DER/MedNova-Pro#readme",
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
+    },
+    {
       "id": "opticnova",
       "name": "OpticNova Pro",
       "version": "v1.0.2",
@@ -48,12 +71,79 @@
       "readmeUrl": "https://github.com/ISK1DER/OpticNova-Pro#readme",
       "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
       "modalSpecs": [
-        { "title": "01. Clients 360° & Familles", "desc": "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
-        { "title": "02. Optométrie OD/OG & Transposition", "desc": "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos." },
-        { "title": "03. Ventes 30s & Devis A/B/C", "desc": "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic." },
-        { "title": "04. Atelier Kanban 5 Colonnes", "desc": "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)." },
-        { "title": "05. Stock, Lots J-60 & Étiquettes Branches", "desc": "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches." },
-        { "title": "06. Caisse DT, CNAM, TEIF & Sécurité", "desc": "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
+        {
+          "title": "01. Clients 360° & Familles",
+          "desc": "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)."
+        },
+        {
+          "title": "02. Optométrie OD/OG & Transposition",
+          "desc": "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos."
+        },
+        {
+          "title": "03. Ventes 30s & Devis A/B/C",
+          "desc": "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic."
+        },
+        {
+          "title": "04. Atelier Kanban 5 Colonnes",
+          "desc": "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)."
+        },
+        {
+          "title": "05. Stock, Lots J-60 & Étiquettes Branches",
+          "desc": "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches."
+        },
+        {
+          "title": "06. Caisse DT, CNAM, TEIF & Sécurité",
+          "desc": "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM."
+        }
+      ]
+    },
+    {
+      "id": "edunova",
+      "name": "EduNova School",
+      "version": "v1.0.0",
+      "domain": "services",
+      "domainLabel": "Services & Éducation",
+      "status": "available",
+      "statusLabel": "Disponible • Windows 10/11 x64",
+      "visible": true,
+      "featured": true,
+      "tagline": "Crèches, Écoles Privées & Centres de Formation • 100% Tunisie (Élèves illimités • FR/AR RTL)",
+      "summary": "Suite scolaire et formation 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : élèves illimités, familles et remise fratrie automatique, échéanciers DT en millimes (mensuel/trimestriel/annuel + cantine/transport/clubs), reçus numérotés, relances impayés et alertes absences WhatsApp 0 DT, Clôture Z SHA-256, XML El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants et vacations, écran /tv, companion /pwa et sauvegardes chiffrées .edubackup AES-256-GCM.",
+      "features": [
+        "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%) & Recherche FTS5 (< 30 ms FR/AR)",
+        "Échéanciers DT millimes, Reçus, Relances WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8 XML",
+        "Appel quotidien WhatsApp 0 DT, Emploi du temps, Notes /20, Moyennes, Rang & Bulletins FR/AR RTL",
+        "Enseignants & Vacations, Équipe multi-rôles, /tv, /pwa, Mode Démo 20 élèves & .edubackup AES-256"
+      ],
+      "hasBrochure": true,
+      "downloadUrl": "https://github.com/ISK1DER/EduNova-School/releases/latest",
+      "readmeUrl": "https://github.com/ISK1DER/EduNova-School#readme",
+      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
+      "modalSpecs": [
+        {
+          "title": "01. Élèves Illimités, Familles & Fratrie",
+          "desc": "Inscriptions rapides (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie automatique (0%/10%/20%) et attestations signées QR Ed25519."
+        },
+        {
+          "title": "02. Échéanciers DT, Caisse & Reçus",
+          "desc": "Calculs exacts en millimes entiers, scolarité + cantine + transport + clubs, paiements partiels ou complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)."
+        },
+        {
+          "title": "03. Clôture Z SHA-256 & TEIF 1.8.8",
+          "desc": "Journal des dépenses, Clôture de Caisse Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP prête à transmettre."
+        },
+        {
+          "title": "04. Appel Quotidien & Emploi du Temps",
+          "desc": "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)."
+        },
+        {
+          "title": "05. Notes, Moyennes & Bulletins FR/AR RTL",
+          "desc": "Saisie des notes /20 par trimestre et matière (coefficients), calcul automatique des moyennes pondérées et rang, bulletins bilingues FR/AR (RTL) avec QR d'authenticité."
+        },
+        {
+          "title": "06. Vacations, Sécurité & Réseau LAN",
+          "desc": "Gestion des enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 1-clic (20 élèves) et sauvegardes .edubackup AES-256-GCM."
+        }
       ]
     },
     {
@@ -211,29 +301,6 @@
       "modalSpecs": []
     },
     {
-      "id": "mednova",
-      "name": "MedNova Pro",
-      "version": "v2.0.2",
-      "domain": "sante",
-      "domainLabel": "Santé & Médical",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": false,
-      "tagline": "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
-      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), 8 Pôles cliniques & 8 Packs Spécialités (Pédiatrie OMS/vaccins, Gynéco DDR/DPA, Cardio, Dermato Avant/Après, ORL, Ophtalmo), Chambre Noire DICOM (#090D16), Ordonnances FR/AR (450+ DPM/PCT + Papier Vierge A5/A4 + QR Ed25519), Scanner Archives Mobile OCR FR/AR (auto-remplissage + conservation photo), CNAM 3 filières & 24 APCI (60j, medecins.txt), XML TEIF 1.8.8 El Fatoora, Écran TV (/tv), Tablette PWA, Mode Démo 15 dossiers et sauvegarde Cloud AES-256.",
-      "features": [
-        "DME 360° & 8 Packs Spécialités (Pédiatrie OMS, Gynéco, Cardio, Dermato, ORL, Ophtalmo) + Constantes/Bio",
-        "Chambre Noire DICOM (#090D16), Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo) & PWA LAN (0 DT)",
-        "Prescripteur 450+ DPM/PCT FR/AR, Papier Vierge A5/A4, Aperçu intégré, Certificats FR/AR & QR Ed25519",
-        "CNAM 3 filières, 24 APCI, bordereaux 60j/medecins.txt, El Fatoora TEIF 1.8.8, Écran TV (/tv) & Cloud AES-256"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/MedNova-Pro#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
-    },
-    {
       "id": "autonova",
       "name": "AutoNova Garage",
       "version": "",
@@ -276,37 +343,6 @@
       "downloadUrl": null,
       "offer": "Être informé de la sortie",
       "modalSpecs": []
-    },
-    {
-      "id": "edunova",
-      "name": "EduNova School",
-      "version": "v1.0.0",
-      "domain": "services",
-      "domainLabel": "Services & Éducation",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": true,
-      "tagline": "Crèches, Écoles Privées & Centres de Formation • 100% Tunisie (Élèves illimités • FR/AR RTL)",
-      "summary": "Suite scolaire et formation 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : élèves illimités, familles et remise fratrie automatique, échéanciers DT en millimes (mensuel/trimestriel/annuel + cantine/transport/clubs), reçus numérotés, relances impayés et alertes absences WhatsApp 0 DT, Clôture Z SHA-256, XML El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants et vacations, écran /tv, companion /pwa et sauvegardes chiffrées .edubackup AES-256-GCM.",
-      "features": [
-        "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%) & Recherche FTS5 (< 30 ms FR/AR)",
-        "Échéanciers DT millimes, Reçus, Relances WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8 XML",
-        "Appel quotidien WhatsApp 0 DT, Emploi du temps, Notes /20, Moyennes, Rang & Bulletins FR/AR RTL",
-        "Enseignants & Vacations, Équipe multi-rôles, /tv, /pwa, Mode Démo 20 élèves & .edubackup AES-256"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/EduNova-School/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/EduNova-School#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
-      "modalSpecs": [
-        { "title": "01. Élèves Illimités, Familles & Fratrie", "desc": "Inscriptions rapides (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie automatique (0%/10%/20%) et attestations signées QR Ed25519." },
-        { "title": "02. Échéanciers DT, Caisse & Reçus", "desc": "Calculs exacts en millimes entiers, scolarité + cantine + transport + clubs, paiements partiels ou complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)." },
-        { "title": "03. Clôture Z SHA-256 & TEIF 1.8.8", "desc": "Journal des dépenses, Clôture de Caisse Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP prête à transmettre." },
-        { "title": "04. Appel Quotidien & Emploi du Temps", "desc": "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)." },
-        { "title": "05. Notes, Moyennes & Bulletins FR/AR RTL", "desc": "Saisie des notes /20 par trimestre et matière (coefficients), calcul automatique des moyennes pondérées et rang, bulletins bilingues FR/AR (RTL) avec QR d'authenticité." },
-        { "title": "06. Vacations, Sécurité & Réseau LAN", "desc": "Gestion des enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 1-clic (20 élèves) et sauvegardes .edubackup AES-256-GCM." }
-      ]
     }
   ]
 }

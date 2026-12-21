@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NovaSuite — Éditeur de Logiciels Métiers Multi-Domaines en Tunisie</title>
-  <meta name="description" content="NovaSuite conçoit une gamme complète de logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : Santé (DentaNova Pro v2.2.0 & MedNova Pro v2.0.2), Finance & Comptabilité, Commerce & Retail, Immobilier & BTP, Services & Éducation." />
+  <meta name="description" content="NovaSuite conçoit une gamme complète de logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : Santé (DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova Pro v1.0.2), Services & Éducation (EduNova School v1.0.0), Finance, Commerce et Immobilier." />
   <link rel="canonical" href="https://novasuite-apps.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="NovaSuite" />
   <meta property="og:url" content="https://novasuite-apps.com/" />
   <meta property="og:title" content="NovaSuite — Éditeur de Logiciels Métiers Multi-Domaines en Tunisie" />
-  <meta property="og:description" content="Logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : DentaNova Pro v2.2.0, MedNova Pro v2.0.2, Finance, Commerce, Immobilier & Services." />
+  <meta property="og:description" content="Logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova Pro v1.0.2, EduNova School v1.0.0, Finance, Commerce & Immobilier." />
 
   <!-- Favicon SVG Haute Définition (Grille Modulaire 3 Carrés + Étoile Polaire NovaSuite) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='nsBg' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230B173D'/%3E%3Cstop offset='52%25' stop-color='%230B3B4E'/%3E%3Cstop offset='100%25' stop-color='%230D9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23nsBg)'/%3E%3Crect x='11' y='11' width='17' height='17' rx='4.5' stroke='%235EEAD4' stroke-width='3.6' fill='none'/%3E%3Crect x='36' y='11' width='17' height='17' rx='4.5' stroke='%237DD3FC' stroke-width='3.6' fill='none'/%3E%3Crect x='11' y='36' width='17' height='17' rx='4.5' stroke='%23FBBF24' stroke-width='3.6' fill='none'/%3E%3Cpath d='M44.5 34.5C44.5 41.2 46.8 43.5 53.5 43.5C46.8 43.5 44.5 45.8 44.5 52.5C44.5 45.8 42.2 43.5 35.5 43.5C42.2 43.5 44.5 41.2 44.5 34.5Z' fill='%23FFFFFF'/%3E%3Ccircle cx='51.5' cy='35.5' r='2' fill='%235EEAD4'/%3E%3C/svg%3E" />
@@ -59,6 +59,7 @@
               500: '#14B8A6',
               600: '#0D9488',
               700: '#0F766E',
+              800: '#115E59',
             },
             gold: {
               50: '#FFFBEB',
@@ -216,25 +217,36 @@
 
     /* Styles d'impression dédiés pour la brochure officielle multi-applications */
     @media print {
-      body * {
-        visibility: hidden !important;
+      @page {
+        size: A4 portrait;
+        margin: 10mm;
+      }
+      html, body {
+        height: auto !important;
+        max-width: none !important;
+        overflow: visible !important;
+        position: static !important;
+        background: #FFFFFF !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      body > *:not(#brochure-modal) {
+        display: none !important;
       }
       #brochure-modal {
         position: static !important;
+        inset: auto !important;
         display: block !important;
-        background: transparent !important;
+        width: 100% !important;
+        height: auto !important;
         padding: 0 !important;
+        margin: 0 !important;
+        background: #FFFFFF !important;
+        backdrop-filter: none !important;
         overflow: visible !important;
-        visibility: visible !important;
-      }
-      #brochure-print-area, #brochure-print-area * {
-        visibility: visible !important;
       }
       #brochure-print-area {
-        position: absolute !important;
-        top: 0 !important;
-        left: 0 !important;
-        right: 0 !important;
+        position: static !important;
         width: 100% !important;
         max-width: 100% !important;
         height: auto !important;
@@ -244,8 +256,15 @@
         box-shadow: none !important;
         border: none !important;
         border-radius: 0 !important;
-        padding: 0 !important;
-        margin: 0 !important;
+        animation: none !important;
+        transform: none !important;
+      }
+      #brochure-print-area table,
+      #brochure-print-area tr,
+      #brochure-print-area .rounded-2xl,
+      #brochure-print-area .rounded-3xl {
+        break-inside: avoid;
+        page-break-inside: avoid;
       }
       .no-print {
         display: none !important;
@@ -272,7 +291,7 @@
           Écosystème NovaSuite • 6 Pôles Métiers
         </span>
         <span class="text-slate-200">
-          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • Disponibles : <strong>DentaNova Pro v2.2.0</strong> &amp; <strong>MedNova Pro v2.0.2</strong> (Essai 30j gratuit).
+          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • <strong>4 Disponibles :</strong> DentaNova Pro v2.2.0, MedNova Pro v2.0.2, OpticNova Pro v1.0.2 &amp; EduNova School v1.0.0 (Essai 30j gratuit).
         </span>
       </div>
       <div class="flex items-center gap-3 text-slate-300 shrink-0">
@@ -390,16 +409,16 @@
                     </div>
                   </a>
 
-                  <a href="#catalogue" onclick="navigateToDomain('services')" class="flex items-start gap-3.5 p-3.5 rounded-2xl hover:bg-services-50/80 border border-transparent hover:border-services-100 transition-colors group/item">
-                    <div class="w-10 h-10 rounded-xl bg-services-100 text-services-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <a href="#catalogue" onclick="navigateToDomain('services')" class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-services-50/50 hover:bg-services-50 border border-services-100/80 transition-colors group/item">
+                    <div class="w-10 h-10 rounded-xl bg-services-600 text-white flex items-center justify-center shrink-0 mt-0.5">
                       <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
                     </div>
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-services-700">5. Services, Juridique &amp; Éducation</p>
-                        <span class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full">Planifié</span>
+                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">1 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">CabiNova Legal, AutoNova Garage, EduNova School</p>
+                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">EduNova School v1.0.0, CabiNova Legal, AutoNova Garage</p>
                     </div>
                   </a>
 
@@ -473,7 +492,7 @@
 
       <div class="pt-3 border-t border-slate-100 flex flex-col gap-1">
         <a href="#poles-metiers" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Architecture des 6 Pôles</a>
-        <a href="#produit-phare" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-sante-700 hover:bg-sante-50">Produits Phares (DentaNova &amp; MedNova)</a>
+        <a href="#produit-phare" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-sante-700 hover:bg-sante-50">Produits Phares (4 Disponibles)</a>
         <a href="#assistant" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Assistant Choix Logiciel</a>
         <a href="#socle-commun" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Socle Technologique Commun</a>
         <a href="https://wa.me/21623646943?text=Bonjour%20NovaSuite%2C%20je%20souhaite%20découvrir%20vos%20logiciels%20métiers." data-wa-link data-wa-text="Bonjour NovaSuite, je souhaite découvrir vos logiciels métiers." target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl mt-3 shadow-md">
@@ -508,7 +527,7 @@
             </h1>
 
             <p class="text-sm sm:text-base lg:text-[17px] text-ink-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-7">
-              <strong>NovaSuite</strong> conçoit des applications Windows 10/11 ultra-rapides (<strong>&lt; 30 ms</strong> en réseau local LAN), 100 % fonctionnelles sans Internet et conformes aux normes tunisiennes (<strong>DT, CNAM, El Fatoora TEIF 1.8.8</strong>). Découvrez notre gamme multi-catégories, portée par notre produit phare <strong>DentaNova Pro v2.2.0</strong>.
+              <strong>NovaSuite</strong> conçoit des applications Windows 10/11 ultra-rapides (<strong>&lt; 30 ms</strong> en réseau local LAN), 100 % fonctionnelles sans Internet et conformes aux normes tunisiennes (<strong>DT, CNAM, El Fatoora TEIF 1.8.8</strong>). Découvrez nos 4 logiciels déjà disponibles : <strong>DentaNova Pro v2.2.0</strong>, <strong>MedNova Pro v2.0.2</strong>, <strong>OpticNova Pro v1.0.2</strong> et <strong>EduNova School v1.0.0</strong>.
             </p>
 
             <!-- Boutons d'action équilibrés -->
@@ -520,7 +539,7 @@
 
               <a href="#produit-phare" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-sante-50 text-ink-800 hover:text-sante-700 border border-slate-200 hover:border-sante-300 font-semibold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition-all duration-200 hover:-translate-y-0.5">
                 <span class="w-2 h-2 rounded-full bg-sante-600 shrink-0"></span>
-                <span>Découvrir DentaNova Pro v2.2.0</span>
+                <span>Découvrir nos 4 Logiciels Dispo</span>
               </a>
             </div>
           </div>
@@ -789,7 +808,7 @@
               <div class="w-12 h-12 rounded-2xl bg-sante-600 text-white flex items-center justify-center shadow-sm">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
               </div>
-              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">2 Disponibles (DentaNova &amp; MedNova)</span>
+              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">3 Disponibles (DentaNova, MedNova &amp; OpticNova)</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-sante-700 transition-colors">1. Santé &amp; Médical</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
@@ -863,21 +882,21 @@
         </button>
 
         <!-- Pôle 5 : Services, Juridique & Éducation -->
-        <button type="button" onclick="navigateToDomain('services'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border border-slate-200/90 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 240ms;">
+        <button type="button" onclick="navigateToDomain('services'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border-2 border-services-600/30 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 240ms;">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-services-50 text-services-700 border border-services-100 flex items-center justify-center">
+              <div class="w-12 h-12 rounded-2xl bg-services-600 text-white flex items-center justify-center shadow-sm">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
               </div>
-              <span class="text-[11px] font-semibold bg-services-50 text-services-700 px-3 py-1 rounded-full">3 Applications</span>
+              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">1 Disponible (EduNova School)</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-services-700 transition-colors">5. Services, Juridique &amp; Éducation</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
-              Dossiers d'affaires et audiences pour avocats, ordres de réparation garages automobiles et gestion des inscriptions/échéanciers scolaires.
+              Gestion scolaire &amp; crèches (EduNova School v1.0.0), dossiers d'affaires pour avocats et ordres de réparation garages automobiles.
             </p>
           </div>
           <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-services-700">
-            <span>CabiNova, AutoNova, EduNova</span>
+            <span>EduNova School v1.0.0, CabiNova, AutoNova</span>
             <span>Explorer &rarr;</span>
           </div>
         </button>
@@ -937,8 +956,8 @@
 
           <select id="status-filter" onchange="renderCatalog()" aria-label="Filtrer par statut" class="w-full sm:w-auto px-4 py-3 rounded-2xl bg-white border border-slate-200 text-sm font-semibold text-ink-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-cobalt-600">
             <option value="all" id="opt-status-all">Tous les statuts (13)</option>
-            <option value="available" id="opt-status-available">Disponible maintenant (2)</option>
-            <option value="soon" id="opt-status-soon">Planifié / En développement (11)</option>
+            <option value="available" id="opt-status-available">Disponible maintenant (4)</option>
+            <option value="soon" id="opt-status-soon">Planifié / En développement (9)</option>
           </select>
         </div>
       </div>
@@ -1062,11 +1081,13 @@
             <div class="relative">
               <select id="finder-sector" onchange="updateAssistantRecommendation()" class="w-full appearance-none pl-4 pr-10 py-3.5 rounded-2xl bg-white border border-slate-200 text-sm font-semibold text-ink-900 shadow-sm focus:outline-none focus:ring-2 focus:ring-cobalt-600">
                 <option value="dentaire">Cabinet dentaire / Clinique dentaire</option>
-                <option value="medical">Cabinet médical / Spécialiste / Opticien</option>
+                <option value="medical">Cabinet médical / Spécialiste</option>
+                <option value="optique">Opticien lunetier / Boutique optique</option>
+                <option value="education">Crèche / École privée / Centre de formation</option>
                 <option value="finance">Cabinet comptable / PME (Facturation &amp; TVA)</option>
                 <option value="commerce">Commerce / Dépôt / Point de vente POS</option>
                 <option value="immobilier">Agence immobilière / Syndic / Entreprise BTP</option>
-                <option value="services">Cabinet d'avocats / Garage auto / École privée</option>
+                <option value="services">Cabinet d'avocats / Garage auto</option>
                 <option value="surmesure">Autre activité (Besoin spécifique sur-mesure)</option>
               </select>
               <svg class="w-4 h-4 text-ink-500 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" /></svg>
@@ -1105,7 +1126,7 @@
           Un socle commun de performance et de souveraineté
         </h2>
         <p class="text-ink-600 text-sm sm:text-base">
-          Toutes nos applications — qu'il s'agisse de <strong>DentaNova Pro</strong> aujourd'hui ou de nos prochains logiciels — reposent sur la même exigence d'ingénierie.
+          Toutes nos applications — qu'il s'agisse de <strong>DentaNova Pro</strong>, <strong>MedNova Pro</strong>, <strong>OpticNova Pro</strong>, <strong>EduNova School</strong> ou de nos prochains logiciels — reposent sur la même exigence d'ingénierie.
         </p>
       </div>
 
@@ -1152,7 +1173,7 @@
             Un seul interlocuteur pour toute la gamme NovaSuite
           </h2>
           <p class="text-ink-600 text-sm sm:text-base leading-relaxed mb-6">
-            Que vous souhaitiez démarrer votre essai de 30 jours sur <strong>DentaNova Pro v2.2.0</strong> ou <strong>MedNova Pro v2.0.2</strong>, demander à être informé de la sortie d'un autre logiciel métier, ou commander une application sur-mesure, préparez votre demande WhatsApp en un clic.
+            Que vous souhaitiez démarrer votre essai de 30 jours sur <strong>DentaNova Pro v2.2.0</strong>, <strong>MedNova Pro v2.0.2</strong>, <strong>OpticNova Pro v1.0.2</strong> ou <strong>EduNova School v1.0.0</strong>, demander à être informé de la sortie d'un autre logiciel métier, ou commander une application sur-mesure, préparez votre demande WhatsApp en un clic.
           </p>
           <div class="space-y-3 text-sm text-ink-800 font-medium">
             <div class="flex items-center gap-3">
@@ -1330,7 +1351,7 @@
           <span id="brochure-modal-title" class="font-display font-bold text-sm text-ink-900">Brochure Commerciale Officielle • DentaNova Pro v2.2.0</span>
         </div>
         <div class="flex items-center gap-2">
-          <button id="brochure-print-btn" type="button" onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
+          <button id="brochure-print-btn" type="button" onclick="printBrochureModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
             <svg class="w-4 h-4 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
             <span>Imprimer / Enregistrer PDF</span>
           </button>
@@ -1609,7 +1630,7 @@
 
         <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
           <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
-          <p class="font-extrabold text-petrol-900">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>+216 23 646 943</span></p>
+          <p class="font-extrabold text-petrol-900">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>+216 23 646 943</span></p>
         </div>
       </div>
 
@@ -1704,7 +1725,7 @@
         status: "available",
         statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
-        featured: false,
+        featured: true,
         icon: "doctor",
         accentBg: "bg-[#064E3B]",
         accentLight: "bg-emerald-50",
@@ -2064,7 +2085,7 @@
       },
       duo: {
         label: "Duo (2 PC)",
-        subtitle: "Formule Duo (2 PC) : Docteur + Secrétaire synchronisés en LAN (< 41 DT/mois en Annuel — TV & PWA inclus).",
+        subtitle: "Formule Duo (2 PC) : 2 postes synchronisés en temps réel en LAN (< 41 DT/mois en Annuel — Écran TV /tv & Tablette PWA inclus).",
         plans: [
           { name: "Essai Découverte", duration: "30 jours • Sans CB", price: "0 DT", monthly: "Mode Démo 1-clic inclus", badge: "Essai 30j", highlight: false },
           { name: "Trimestriel", duration: "3 mois (90 jours)", price: "165 DT", monthly: "55 DT / mois", badge: null, highlight: false },
@@ -2117,6 +2138,26 @@
         domain: "Santé & Médical",
         isDirectDownload: true
       },
+      optique: {
+        badge: "Solution Recommandée • Pôle Santé (Disponible v1.0.2)",
+        title: "OpticNova Pro v1.0.2 — Suite Opticiens Lunetiers",
+        desc: "100 % hors-ligne LAN (< 30 ms), Ordonnances OD/OG pas 0,25 + Transposition cylindre +/- en 1 clic, Devis A/B/C, Atelier Kanban 5 colonnes, Stock montures/verres/lentilles (lots J-60), CNAM 200 DT, TVA mixte 7 % & 19 % + El Fatoora TEIF 1.8.8, Écran /tv, PWA & .optibackup AES-256.",
+        appId: "opticnova",
+        appName: "OpticNova Pro",
+        domainKey: "sante",
+        domain: "Santé & Médical",
+        isDirectDownload: true
+      },
+      education: {
+        badge: "Solution Recommandée • Pôle Éducation (Disponible v1.0.0)",
+        title: "EduNova School v1.0.0 — Suite Scolaire & Formation",
+        desc: "100 % hors-ligne LAN (< 30 ms), Élèves illimités, Remise fratrie auto (0%/10%/20%), Échéanciers DT millimes, Relances & Absences WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8, Bulletins FR/AR RTL signés QR, Enseignants/Vacations, /tv, /pwa & .edubackup AES-256.",
+        appId: "edunova",
+        appName: "EduNova School",
+        domainKey: "services",
+        domain: "Services & Éducation",
+        isDirectDownload: true
+      },
       finance: {
         badge: "Solution Recommandée • Pôle Finance & Comptabilité • En développement",
         title: "ComptaNova Pro & FactuNova Express",
@@ -2148,9 +2189,9 @@
         isDirectDownload: false
       },
       services: {
-        badge: "Solution Recommandée • Pôle Services & Éducation • Planifié",
-        title: "CabiNova Legal, AutoNova Garage & EduNova School",
-        desc: "Applications métiers dédiées avec base locale SQLite WAL chiffrée AES-256, impressions PDF à votre logo et rappels WhatsApp en 1 clic.",
+        badge: "Solution Recommandée • Pôle Services & Juridique • Planifié",
+        title: "CabiNova Legal & AutoNova Garage",
+        desc: "Applications métiers dédiées avec base locale SQLite WAL chiffrée AES-256, impressions PDF à votre logo et rappels WhatsApp en 1 clic (0 DT).",
         appId: "cabinova",
         appName: "CabiNova Legal",
         domainKey: "services",
@@ -2324,6 +2365,12 @@
           } else if (app.id === "mednova" && ASSISTANT_MAP.medical) {
             ASSISTANT_MAP.medical.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
             ASSISTANT_MAP.medical.title = `MedNova Pro ${cleanTag} — Suite Médicale Multi-Spécialités`;
+          } else if (app.id === "opticnova" && ASSISTANT_MAP.optique) {
+            ASSISTANT_MAP.optique.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
+            ASSISTANT_MAP.optique.title = `OpticNova Pro ${cleanTag} — Suite Opticiens Lunetiers`;
+          } else if (app.id === "edunova" && ASSISTANT_MAP.education) {
+            ASSISTANT_MAP.education.badge = `Solution Recommandée • Pôle Éducation (Disponible ${cleanTag})`;
+            ASSISTANT_MAP.education.title = `EduNova School ${cleanTag} — Suite Scolaire & Formation`;
           }
 
           catalogUpdated = true;
@@ -2360,6 +2407,17 @@
       } else {
         window.open(url, "_blank", "noopener,noreferrer");
       }
+    }
+
+    function formatCardTitleHtml(name, highlightLastWord) {
+      const cleanName = String(name || "NovaSuite").trim();
+      if (!highlightLastWord) return escapeHtml(cleanName);
+      const parts = cleanName.split(/\s+/);
+      if (parts.length > 1) {
+        const lastWord = parts.pop();
+        return `${escapeHtml(parts.join(" "))} <span class="text-gold-600">${escapeHtml(lastWord)}</span>`;
+      }
+      return escapeHtml(cleanName);
     }
 
     // =========================================================
@@ -2449,7 +2507,7 @@
                 </div>
                 <div class="min-w-0">
                   <h3 class="font-display font-extrabold text-lg text-ink-900 leading-snug">
-                    ${isFeatured ? `DentaNova <span class="text-gold-600">Pro</span>` : escapeHtml(app.name)}
+                    ${formatCardTitleHtml(app.name, isFeatured)}
                   </h3>
                   <p class="text-xs font-medium text-ink-500 mt-0.5 leading-snug">${escapeHtml(app.tagline)}</p>
                 </div>
@@ -2893,8 +2951,14 @@
     }
 
     function getShowcaseApps() {
+      const order = ["dentanova", "mednova", "opticnova", "edunova"];
       const available = APPS_CATALOG.filter(app => app.visible !== false && app.status === "available");
       return available.sort((a, b) => {
+        const ia = order.indexOf(a.id);
+        const ib = order.indexOf(b.id);
+        if (ia !== -1 || ib !== -1) {
+          return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+        }
         if (Boolean(a.featured) !== Boolean(b.featured)) return a.featured ? -1 : 1;
         return 0;
       });
@@ -3198,23 +3262,25 @@
       const appVer = activeApp && activeApp.version ? ` ${activeApp.version}` : "";
       const data = PRICING_DATA[currentTier];
 
-      const activeBtnBgClasses = ["bg-petrol-900", "bg-[#064E3B]", "bg-[#1E1B4B]", "bg-cobalt-700", "bg-ink-900", "bg-immo-700", "bg-services-700"];
       document.querySelectorAll(".tier-btn").forEach(btn => {
-        btn.classList.remove(...activeBtnBgClasses, "text-white", "shadow-sm", "font-bold");
-        btn.classList.add("text-ink-700", "hover:bg-white", "font-semibold");
+        btn.className = "tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-ink-700 hover:bg-white transition-all";
         btn.setAttribute("aria-selected", "false");
       });
       const activeBtn = document.getElementById(`tier-btn-${currentTier}`);
       if (activeBtn) {
-        activeBtn.classList.add(theme.tierActiveBg, "text-white", "shadow-sm", "font-bold");
-        activeBtn.classList.remove("text-ink-700", "hover:bg-white", "font-semibold");
+        activeBtn.className = `tier-btn px-3 py-1.5 rounded-lg text-xs font-bold ${theme.tierActiveBg} text-white shadow-sm transition-all`;
         activeBtn.setAttribute("aria-selected", "true");
       }
 
       const subtitleEl = document.getElementById("tier-subtitle");
       if (subtitleEl) {
         subtitleEl.className = `text-xs font-medium mb-4 ${theme.tierSubtitleText}`;
-        subtitleEl.textContent = data.subtitle;
+        if (currentTier === "clinique") {
+          const profile = buildShowcaseProfile(activeApp);
+          subtitleEl.textContent = `Formule ${profile.tier4Label} PC : De 4 à 6 postes simultanés + Écran TV (/tv) & Tablettes PWA offerts (Poste + : +45/+80/+140/+350 DT).`;
+        } else {
+          subtitleEl.textContent = data.subtitle;
+        }
       }
 
       const container = document.getElementById("pricing-cards");
@@ -3263,6 +3329,16 @@
         all: "DME 360°, 8 Packs Spécialités, Bilans Bio, Chambre Noire DICOM, Ordonnances FR/AR, Écran TV (/tv) & Tablette PWA en LAN.",
         fiscal: "CNAM 3 filières & 24 APCI, bordereaux 60j + medecins.txt, Notes d'Honoraires (DT/millimes), Clôture Z, Rétrocession & XML TEIF 1.8.8.",
         speed: "Recherche FTS5 (< 30 ms), secret médical renforcé (touche F9 + RBAC) et sauvegardes chiffrées AES-256-GCM sur Drive/OneDrive."
+      },
+      optique: {
+        all: "Clients 360° & Familles, Ordonnances OD/OG +/-, Devis A/B/C, Atelier Kanban 5 colonnes, Stock montures/verres/lentilles & WhatsApp 0 DT.",
+        fiscal: "TVA mixte 7 % & 19 % sur la même facture, Timbre, RAS, CNAM 200 DT / 60j, assurances TN, Clôture Z & XML El Fatoora TEIF 1.8.8.",
+        speed: "Douchette USB & FTS5 (< 30 ms), étiquettes branches, Écran /tv, Companion PWA & sauvegardes .optibackup AES-256-GCM."
+      },
+      education: {
+        all: "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%), Appel quotidien WhatsApp 0 DT, Emploi du temps & Bulletins FR/AR RTL.",
+        fiscal: "Échéanciers 100 % millimes DT, Reçus numérotés, Dépenses, Vacations enseignants, Clôture Z SHA-256 & XML El Fatoora TEIF 1.8.8.",
+        speed: "Recherche FTS5 (< 30 ms FR/AR), Mode Démo 20 élèves, Écran /tv, Companion /pwa, RBAC multi-rôles & .edubackup AES-256-GCM."
       },
       finance: {
         all: "Tenue comptable en DT & millimes, devis Multi-Options, bons de livraison, suivi des impayés et Clôture Z multi-postes.",
@@ -3757,7 +3833,7 @@
 
         <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
           <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
-          <p class="font-extrabold text-[#064E3B]">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+          <p class="font-extrabold text-[#064E3B]">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
         </div>
       `;
     }
@@ -3765,63 +3841,152 @@
     function renderOpticnovaBrochureHtml(app) {
       const ver = app && app.version ? app.version : "v1.0.2";
       const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
-        { title: "01. Clients 360° & Familles", desc: "Recherche instantanée FTS5 (< 30 ms), regroupement familial et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
-        { title: "02. Optométrie OD/OG & Transposition", desc: "Ordonnances VL/VP/VI/Progressif pas 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/J-7) et galerie essayage 4 photos." },
-        { title: "03. Ventes 30s & Devis A/B/C", desc: "Vente express TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C convertibles en commande en 1 clic." },
-        { title: "04. Atelier Kanban 5 Colonnes", desc: "Suivi visuel (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF et WhatsApp « Lunettes prêtes » (0 DT)." },
-        { title: "05. Stock, Lots J-60 & Étiquettes Branches", desc: "Montures, solaires, verres, lentilles (lots & alertes J-60), fournisseurs/verriers, douchette USB et étiquettes codes-barres spéciales branches." },
-        { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA mixte 7 % & 19 %, Timbre, RAS, Avoirs, CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
+        { title: "01. Clients 360° & Familles", desc: "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
+        { title: "02. Optométrie OD/OG & Transposition", desc: "Ordonnances VL/VP/VI/Progressif pas 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos." },
+        { title: "03. Ventes 30s & Devis A/B/C", desc: "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic." },
+        { title: "04. Atelier Kanban 5 Colonnes", desc: "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)." },
+        { title: "05. Stock, Lots J-60 & Étiquettes Branches", desc: "Montures, solaires, verres, lentilles (lots & alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches." },
+        { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
       ];
       return `
-        <div class="bg-gradient-to-br from-[#0F0D2E] via-[#1E1B4B] to-[#0891B2] text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-500">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <p class="text-[11px] font-bold uppercase tracking-widest text-cyan-300 mb-1">NovaSuite — Pôle Santé &amp; Médical • Opticiens Lunetiers 100% Tunisie</p>
-              <h2 class="font-display font-extrabold text-2xl sm:text-3xl">OpticNova Pro ${escapeHtml(ver)}</h2>
-              <p class="text-xs sm:text-sm text-indigo-100 mt-2 leading-relaxed max-w-2xl">Suite opticiens lunetiers 100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5), ordonnances OD/OG, transposition +/- en 1 clic, devis A/B/C, Atelier Kanban 5 colonnes, CNAM 200 DT, TVA mixte 7 % &amp; 19 %, XML El Fatoora TEIF 1.8.8, écran /tv, PWA mobile et sauvegardes AES-256-GCM.</p>
+        <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-400" style="background: linear-gradient(135deg, #1E1B4B 0%, #312E81 55%, #0891B2 100%);">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+            <div class="flex items-start gap-3.5">
+              <div class="w-14 h-14 rounded-2xl p-2.5 flex items-center justify-center shadow-md shrink-0 border border-sky-300/40" style="background: linear-gradient(135deg, #312E81 0%, #4F46E5 55%, #0891B2 100%);">
+                ${SHOWCASE_ICONS.opticnova}
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-cyan-200 mb-1">NovaSuite — Pôle Santé • Version Officielle ${escapeHtml(ver)} • 100 % Tunisie</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">OpticNova <span class="text-gold-400">Pro</span></h2>
+                <p class="text-xs sm:text-sm text-indigo-100 mt-1">La suite complète pour opticiens lunetiers pensée à 100 % pour la Tunisie</p>
+              </div>
             </div>
-            <div class="shrink-0 bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-center">
-              <p class="text-[10px] uppercase tracking-wider text-cyan-200 font-bold">Essai Intégral</p>
-              <p class="font-display font-extrabold text-2xl text-gold-400">30j • 0 DT</p>
-              <p class="text-[10px] text-indigo-100">Windows 10/11 x64</p>
+            <div class="bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-left sm:text-right shrink-0">
+              <p class="text-[10px] uppercase tracking-wider text-cyan-200 font-bold">WhatsApp &amp; Téléphone Direct</p>
+              <p class="font-display font-extrabold text-base sm:text-lg text-gold-400 whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</p>
+              <p class="text-[11px] text-slate-100">Windows 10 / 11 (64 bits)</p>
             </div>
           </div>
+          <p class="text-xs sm:text-sm text-indigo-50/95 leading-relaxed">
+            100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5), ordonnances OD/OG pas 0,25 avec transposition +/- en 1 clic, devis A/B/C, Atelier Kanban 5 colonnes, stock montures/verres/lentilles (lots J-60 &amp; étiquettes branches), CNAM 200 DT / 60j, TVA mixte 7 % &amp; 19 %, XML El Fatoora TEIF 1.8.8, écran /tv, PWA mobile et sauvegardes .optibackup AES-256-GCM.
+          </p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
-          ${specs.map(s => `<div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200/90">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-700">Performance LAN</p>
+            <p class="font-display font-extrabold text-lg text-[#1E1B4B] mt-0.5">&lt; 30 ms</p>
+            <p class="text-[11px] text-ink-600">SQLite WAL + FTS5</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200/90">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-700">Essai Intégral</p>
+            <p class="font-display font-extrabold text-lg text-[#1E1B4B] mt-0.5">30 Jours (0 DT)</p>
+            <p class="text-[11px] text-ink-600">Mode Démo 1-clic inclus</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-cobalt-50/80 border border-cobalt-200/80">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-cobalt-700">Inclus à 0 DT</p>
+            <p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">TV /tv + PWA</p>
+            <p class="text-[11px] text-ink-600">WhatsApp &amp; Douchette USB</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-gold-50/80 border border-gold-200/80">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-gold-700">Économie sur 3 ans</p>
+            <p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Jusqu'à -70 %</p>
+            <p class="text-[11px] text-ink-600">Sans abonnement captif</p>
+          </div>
         </div>
-        <div class="rounded-2xl border border-slate-200 overflow-hidden text-xs">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="bg-[#1E1B4B] text-white">
-                <th class="p-3 font-bold">Formule Officielle (DT)</th>
-                <th class="p-3 font-bold text-center">Solo (1)</th>
-                <th class="p-3 font-bold text-center">Duo (2)</th>
-                <th class="p-3 font-bold text-center">Équipe (3)</th>
-                <th class="p-3 font-bold text-center">Chaîne (4–6)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200">
-              <tr class="bg-indigo-50/50">
-                <td class="p-3 font-bold text-[#1E1B4B]">Annuel (Recommandé)</td>
-                <td class="p-3 text-center font-extrabold">390 DT/an</td>
-                <td class="p-3 text-center font-extrabold">490 DT/an</td>
-                <td class="p-3 text-center font-extrabold">590 DT/an</td>
-                <td class="p-3 text-center font-extrabold">950 DT/an</td>
-              </tr>
-              <tr>
-                <td class="p-3 font-bold text-ink-900">Licence À Vie (1 paiement)</td>
-                <td class="p-3 text-center font-bold">1 150 DT</td>
-                <td class="p-3 text-center font-bold">1 450 DT</td>
-                <td class="p-3 text-center font-bold">1 690 DT</td>
-                <td class="p-3 text-center font-bold">2 690 DT</td>
-              </tr>
-            </tbody>
-          </table>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#1E1B4B] mb-3">1. Les 6 Points Forts Décisifs</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">1. Transposition +/- 1 clic</p><p class="text-ink-600 leading-relaxed">Calcul instantané cylindre positif/négatif au pas de 0,25 sans erreur.</p></div>
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">2. Devis Comparatifs A/B/C</p><p class="text-ink-600 leading-relaxed">Présentez Éco, Confort &amp; Premium côte à côte et convertissez en 1 clic.</p></div>
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">3. Atelier Kanban 5 Colonnes</p><p class="text-ink-600 leading-relaxed">Traçabilité complète du bon verrier à la remise client + WhatsApp 0 DT.</p></div>
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">4. Stock &amp; Lots Lentilles J-60</p><p class="text-ink-600 leading-relaxed">Douchette USB (&lt; 30 ms), alertes péremption et étiquettes spéciales branches.</p></div>
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">5. TVA Mixte 7 % &amp; 19 %</p><p class="text-ink-600 leading-relaxed">Verres, montures, timbre, RAS et export El Fatoora XML TEIF 1.8.8 natifs.</p></div>
+            <div class="p-3.5 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">6. FR / AR RTL &amp; AES-256</p><p class="text-ink-600 leading-relaxed">Mode sombre, équipe RBAC, écran /tv, PWA et .optibackup AES-256-GCM.</p></div>
+          </div>
         </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#1E1B4B] mb-3">2. Les 6 Modules Complets Inclus dès la Formule Solo</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+            ${specs.map(s => `<div class="p-4 rounded-2xl bg-surface border border-slate-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#1E1B4B] mb-3">3. Comparatif Marché &amp; Coût Total sur 3 Ans (TCO — Boutique Duo 2 PC)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-ink-900 text-white">
+                  <th class="py-2.5 px-3.5 font-bold">Critère décisif</th>
+                  <th class="py-2.5 px-3.5 font-bold text-cyan-300">OpticNova Pro ${escapeHtml(ver)}</th>
+                  <th class="py-2.5 px-3.5 font-bold">Solutions Cloud SaaS</th>
+                  <th class="py-2.5 px-3.5 font-bold">Logiciels Optique classiques</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="py-2 px-3.5 font-semibold">Hors-ligne &amp; réseau LAN (&lt; 30 ms)</td><td class="py-2 px-3.5 font-bold text-indigo-700">OUI — 100 % autonome (WAL)</td><td class="py-2 px-3.5 text-ink-600">NON — Coupé sans Internet</td><td class="py-2 px-3.5 text-ink-600">LIM — Monoposte ou lent</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">Ordonnances OD/OG &amp; Transposition +/-</td><td class="py-2 px-3.5 font-bold text-indigo-700">OUI — 1 clic + Essayage 4 photos</td><td class="py-2 px-3.5 text-ink-600">OPT — Module facturé</td><td class="py-2 px-3.5 text-ink-600">LIM — Saisie manuelle</td></tr>
+                <tr><td class="py-2 px-3.5 font-semibold">Atelier Kanban + WhatsApp « Prêt »</td><td class="py-2 px-3.5 font-bold text-indigo-700">OUI — 5 colonnes + 0 DT</td><td class="py-2 px-3.5 text-ink-600">OPT — Crédits SMS payants</td><td class="py-2 px-3.5 text-ink-600">NON — Absent</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">TVA mixte 7%/19%, CNAM 200 DT &amp; TEIF 1.8.8</td><td class="py-2 px-3.5 font-bold text-indigo-700">OUI — Natif Tunisie 2026</td><td class="py-2 px-3.5 text-ink-600">OPT — Paramétrage complexe</td><td class="py-2 px-3.5 text-ink-600">LIM — Interfaces datées</td></tr>
+                <tr><td class="py-2 px-3.5 font-semibold">Sauvegarde AES-256 &amp; Lecture Seule à vie</td><td class="py-2 px-3.5 font-bold text-indigo-700">OUI — .optibackup souverain</td><td class="py-2 px-3.5 text-ink-600">NON — Serveur tiers captif</td><td class="py-2 px-3.5 text-ink-600">NON — Copie manuelle risquée</td></tr>
+                <tr class="bg-indigo-50"><td class="py-2.5 px-3.5 font-extrabold text-[#1E1B4B]">Coût total estimé sur 3 ans (Duo 2 PC)</td><td class="py-2.5 px-3.5 font-extrabold text-[#1E1B4B]">1 450 DT (À vie) / 1 470 DT (Annuel)</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">3 200 – 5 200 DT / 3 ans</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">2 400 – 4 000 DT / 3 ans</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#1E1B4B] mb-3">4. Grille Tarifaire Officielle Transparente — Tunisie (DT)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-[#1E1B4B] text-white">
+                  <th class="py-3 px-4 font-bold">Formule</th>
+                  <th class="py-3 px-4 font-bold">Solo (1 PC)</th>
+                  <th class="py-3 px-4 font-bold">Duo ★ (2 PC)</th>
+                  <th class="py-3 px-4 font-bold">Équipe (3 PC)</th>
+                  <th class="py-3 px-4 font-bold">Chaîne (4–6 PC)</th>
+                  <th class="py-3 px-4 font-bold">Poste +</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="bg-indigo-50/70"><td class="py-2.5 px-4 font-bold text-indigo-800">Essai Découverte (30 j)</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold text-indigo-800">Inclus</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Trimestriel (3 mois)</td><td class="py-2.5 px-4">135 DT</td><td class="py-2.5 px-4">165 DT</td><td class="py-2.5 px-4">195 DT</td><td class="py-2.5 px-4">315 DT</td><td class="py-2.5 px-4">+45 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Semestriel (6 mois)</td><td class="py-2.5 px-4">240 DT</td><td class="py-2.5 px-4">295 DT</td><td class="py-2.5 px-4">350 DT</td><td class="py-2.5 px-4">570 DT</td><td class="py-2.5 px-4">+80 DT</td></tr>
+                <tr class="bg-gold-50/80"><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">Annuel ★ PHARE</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">390 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">490 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">590 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">950 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">+140 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">À vie (Perpétuelle)</td><td class="py-2.5 px-4 font-bold">1 150 DT</td><td class="py-2.5 px-4 font-bold">1 450 DT</td><td class="py-2.5 px-4 font-bold">1 690 DT</td><td class="py-2.5 px-4 font-bold">2 690 DT</td><td class="py-2.5 px-4 font-bold">+350 DT</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="text-[11px] text-ink-600 mt-3 space-y-1">
+            <li>• <strong>Installation &amp; configuration réseau LAN offertes à distance</strong> pour toute formule Annuelle ou À vie.</li>
+            <li>• <strong>Licence À vie sereine :</strong> aucune coupure ni limitation dès l'An 2 (Pack Maintenance &amp; MAJ optionnel : Solo 190 DT • Duo 240 DT • Équipe 290 DT • Chaîne 450 DT/an).</li>
+            <li>• <strong>Règlement en Dinars Tunisiens (DT) :</strong> virement bancaire ou postal, paiement mobile <strong>D17 / Flouci</strong> ou chèque (reçu officiel systématique, sans carte bancaire internationale).</li>
+            <li>• <strong>Parrainage Confrère :</strong> +2 mois gratuits pour le parrain et -10 % sur la première licence du filleul.</li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-indigo-50 border-l-4 border-[#4F46E5]">
+            <p class="font-display font-extrabold text-sm text-[#1E1B4B] mb-1.5">Garantie Mode Lecture Seule à vie : vos dossiers à 100 %</p>
+            <p class="text-ink-700 leading-relaxed">Aucune donnée client ou ordonnance n'est jamais effacée ni bloquée. À l'issue de l'essai de 30 jours ou d'un abonnement, votre base reste consultable et exportable à vie en <strong>Mode Lecture Seule</strong>.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-surface border border-slate-200">
+            <p class="font-display font-extrabold text-sm text-ink-900 mb-1.5">Démarrer en 3 minutes (Essai Gratuit 30 Jours)</p>
+            <ol class="text-ink-700 space-y-1 list-decimal pl-4">
+              <li><strong>Installez &amp; personnalisez :</strong> lancez OpticNova Pro ${escapeHtml(ver)} et importez le logo de votre boutique.</li>
+              <li><strong>Testez 30 jours (0 DT) :</strong> activez le Mode Démo 1-clic et testez l'atelier Kanban &amp; la douchette.</li>
+              <li><strong>Activez en 2 minutes :</strong> envoyez votre Code Machine par WhatsApp pour recevoir votre clé NOVA1 Ed25519.</li>
+            </ol>
+          </div>
+        </div>
+
         <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
           <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
-          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
         </div>
       `;
     }
@@ -3829,63 +3994,152 @@
     function renderEdunovaBrochureHtml(app) {
       const ver = app && app.version ? app.version : "v1.0.0";
       const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
-        { title: "01. Élèves Illimités, Familles & Fratrie", desc: "Inscriptions multi-niveaux (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie auto (0%/10%/20%) et attestations QR." },
-        { title: "02. Échéanciers DT, Caisse & Reçus", desc: "Millimes entiers, scolarité + cantine + transport + clubs, paiements partiels/complets, reçus numérotés et relances WhatsApp 1 clic (0 DT)." },
-        { title: "03. Clôture Z SHA-256 & TEIF 1.8.8", desc: "Journal des dépenses, Clôture Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP." },
+        { title: "01. Élèves Illimités, Familles & Fratrie", desc: "Inscriptions multi-niveaux (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie auto (0%/10%/20%) et attestations QR Ed25519." },
+        { title: "02. Échéanciers DT, Caisse & Reçus", desc: "Millimes entiers, scolarité + cantine + transport + clubs, paiements partiels/complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)." },
+        { title: "03. Clôture Z SHA-256 & TEIF 1.8.8", desc: "Journal des dépenses, Clôture de Caisse Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP." },
         { title: "04. Appel Quotidien & Emploi du Temps", desc: "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)." },
         { title: "05. Notes, Moyennes & Bulletins FR/AR RTL", desc: "Notes /20 par trimestre et matière (coefficients), moyennes pondérées, rang et bulletins bilingues FR/AR (RTL) avec QR d'authenticité." },
-        { title: "06. Vacations, Sécurité & Réseau LAN", desc: "Enseignants permanents et vacataires (heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 20 élèves et sauvegardes .edubackup AES-256-GCM." }
+        { title: "06. Vacations, Sécurité & Réseau LAN", desc: "Enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 20 élèves et sauvegardes .edubackup AES-256-GCM." }
       ];
       return `
-        <div class="bg-gradient-to-br from-[#1E1B4B] via-[#3730A3] to-[#059669] text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-500">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div>
-              <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-200 mb-1">NovaSuite — Pôle Services &amp; Éducation • 100% Tunisie</p>
-              <h2 class="font-display font-extrabold text-2xl sm:text-3xl">EduNova School ${escapeHtml(ver)}</h2>
-              <p class="text-xs sm:text-sm text-indigo-100 mt-2 leading-relaxed max-w-2xl">Suite de gestion pour crèches, écoles privées et centres de formation — 100 % hors-ligne LAN (&lt; 30 ms SQLite WAL + FTS5), élèves illimités, remise fratrie auto, échéanciers DT, relances &amp; absences WhatsApp 0 DT, Clôture Z SHA-256, El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR, vacations, écran /tv, companion /pwa et sauvegardes .edubackup AES-256-GCM.</p>
+        <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-400" style="background: linear-gradient(135deg, #1E1B4B 0%, #3730A3 55%, #059669 100%);">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+            <div class="flex items-start gap-3.5">
+              <div class="w-14 h-14 rounded-2xl p-2.5 flex items-center justify-center shadow-md shrink-0 border border-emerald-300/40" style="background: linear-gradient(135deg, #3730A3 0%, #4F46E5 55%, #059669 100%);">
+                ${SHOWCASE_ICONS.edunova}
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-200 mb-1">NovaSuite — Pôle Services &amp; Éducation • Version Officielle ${escapeHtml(ver)} • 100 % Tunisie</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">EduNova <span class="text-gold-400">School</span></h2>
+                <p class="text-xs sm:text-sm text-indigo-100 mt-1">Crèches, Écoles Privées &amp; Centres de Formation — Prix fixe par poste, élèves illimités</p>
+              </div>
             </div>
-            <div class="shrink-0 bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-center">
-              <p class="text-[10px] uppercase tracking-wider text-emerald-200 font-bold">Essai Intégral</p>
-              <p class="font-display font-extrabold text-2xl text-gold-400">30j • 0 DT</p>
-              <p class="text-[10px] text-indigo-100">Windows 10/11 x64</p>
+            <div class="bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-left sm:text-right shrink-0">
+              <p class="text-[10px] uppercase tracking-wider text-emerald-200 font-bold">WhatsApp &amp; Téléphone Direct</p>
+              <p class="font-display font-extrabold text-base sm:text-lg text-gold-400 whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</p>
+              <p class="text-[11px] text-slate-100">Windows 10 / 11 (64 bits)</p>
             </div>
           </div>
+          <p class="text-xs sm:text-sm text-indigo-50/95 leading-relaxed">
+            100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5), élèves illimités sans frais par élève, remise fratrie automatique, échéanciers DT en millimes, relances &amp; alertes absences WhatsApp 0 DT, Clôture Z SHA-256, El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants/vacations, écran /tv, companion /pwa et sauvegardes .edubackup AES-256-GCM.
+          </p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
-          ${specs.map(s => `<div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200/90">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-700">Performance LAN</p>
+            <p class="font-display font-extrabold text-lg text-[#1E1B4B] mt-0.5">&lt; 30 ms</p>
+            <p class="text-[11px] text-ink-600">SQLite WAL + FTS5</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/90">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Essai Intégral</p>
+            <p class="font-display font-extrabold text-lg text-[#064E3B] mt-0.5">30 Jours (0 DT)</p>
+            <p class="text-[11px] text-ink-600">Mode Démo (20 élèves)</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-indigo-50/80 border border-indigo-200/80">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-700">Zéro frais / élève</p>
+            <p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Élèves Illimités</p>
+            <p class="text-[11px] text-ink-600">TV /tv, PWA &amp; WhatsApp 0 DT</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-gold-50/80 border border-gold-200/80">
+            <p class="text-[10px] font-bold uppercase tracking-wider text-gold-700">Économie sur 3 ans</p>
+            <p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Jusqu'à -75 %</p>
+            <p class="text-[11px] text-ink-600">vs facturation par élève</p>
+          </div>
         </div>
-        <div class="rounded-2xl border border-slate-200 overflow-hidden text-xs">
-          <table class="w-full text-left border-collapse">
-            <thead>
-              <tr class="bg-[#3730A3] text-white">
-                <th class="p-3 font-bold">Formule Officielle (DT) — Élèves Illimités</th>
-                <th class="p-3 font-bold text-center">Solo (1)</th>
-                <th class="p-3 font-bold text-center">Duo (2)</th>
-                <th class="p-3 font-bold text-center">Équipe (3)</th>
-                <th class="p-3 font-bold text-center">Campus (4–6)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200">
-              <tr class="bg-emerald-50/60">
-                <td class="p-3 font-bold text-[#1E1B4B]">Annuel (Recommandé)</td>
-                <td class="p-3 text-center font-extrabold">390 DT/an</td>
-                <td class="p-3 text-center font-extrabold">490 DT/an</td>
-                <td class="p-3 text-center font-extrabold">590 DT/an</td>
-                <td class="p-3 text-center font-extrabold">950 DT/an</td>
-              </tr>
-              <tr>
-                <td class="p-3 font-bold text-ink-900">Licence À Vie (1 paiement)</td>
-                <td class="p-3 text-center font-bold">1 150 DT</td>
-                <td class="p-3 text-center font-bold">1 450 DT</td>
-                <td class="p-3 text-center font-bold">1 690 DT</td>
-                <td class="p-3 text-center font-bold">2 690 DT</td>
-              </tr>
-            </tbody>
-          </table>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#3730A3] mb-3">1. Les 6 Points Forts Décisifs</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">1. Élèves Illimités &amp; Fratrie</p><p class="text-ink-600 leading-relaxed">Prix fixe par poste et remise fratrie automatique (0 % / 10 % / 20 %).</p></div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">2. Échéanciers DT &amp; WhatsApp</p><p class="text-ink-600 leading-relaxed">Mensuel/trimestriel/annuel + cantine/transport/clubs &amp; relances 0 DT.</p></div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">3. Clôture Z SHA-256 &amp; TEIF</p><p class="text-ink-600 leading-relaxed">Millimes entiers, reçus numérotés et export XML El Fatoora TEIF 1.8.8.</p></div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">4. Appel &amp; Alerte Absence</p><p class="text-ink-600 leading-relaxed">Appel par classe et alerte parent WhatsApp instantanée sans API payante.</p></div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">5. Bulletins FR / AR RTL</p><p class="text-ink-600 leading-relaxed">Moyennes pondérées, classement &amp; bulletins bilingues signés QR Ed25519.</p></div>
+            <div class="p-3.5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80"><p class="font-display font-bold text-[#1E1B4B] mb-1">6. Vacations &amp; AES-256</p><p class="text-ink-600 leading-relaxed">Paie enseignants, équipe multi-rôles, mode sombre et .edubackup chiffré.</p></div>
+          </div>
         </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#3730A3] mb-3">2. Les 6 Modules Complets Inclus dès la Formule Solo</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+            ${specs.map(s => `<div class="p-4 rounded-2xl bg-surface border border-slate-200/80"><p class="font-display font-bold text-sm text-[#1E1B4B] mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#3730A3] mb-3">3. Comparatif Marché &amp; Coût Total sur 3 Ans (TCO — École Duo 2 PC)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-ink-900 text-white">
+                  <th class="py-2.5 px-3.5 font-bold">Critère décisif</th>
+                  <th class="py-2.5 px-3.5 font-bold text-emerald-300">EduNova School ${escapeHtml(ver)}</th>
+                  <th class="py-2.5 px-3.5 font-bold">Plateformes facturées / élève</th>
+                  <th class="py-2.5 px-3.5 font-bold">Cloud internationales</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="py-2 px-3.5 font-semibold">Nombre d'élèves inclus</td><td class="py-2 px-3.5 font-bold text-emerald-700">ILLIMITÉ (0 DT / élève)</td><td class="py-2 px-3.5 text-ink-600">Facturation par tranche/élève</td><td class="py-2 px-3.5 text-ink-600">Abonnement mensuel par élève</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">Hors-ligne &amp; réseau LAN (&lt; 30 ms)</td><td class="py-2 px-3.5 font-bold text-emerald-700">OUI — 100 % autonome (WAL)</td><td class="py-2 px-3.5 text-ink-600">NON — Coupé sans Internet</td><td class="py-2 px-3.5 text-ink-600">NON — 100 % Cloud</td></tr>
+                <tr><td class="py-2 px-3.5 font-semibold">Relances &amp; Absences WhatsApp</td><td class="py-2 px-3.5 font-bold text-emerald-700">OUI — 0 DT en 1 clic</td><td class="py-2 px-3.5 text-ink-600">OPT — Crédits SMS facturés</td><td class="py-2 px-3.5 text-ink-600">OPT — API tierce payante</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">Bulletins FR/AR RTL &amp; TEIF 1.8.8</td><td class="py-2 px-3.5 font-bold text-emerald-700">OUI — QR Ed25519 + DT millimes</td><td class="py-2 px-3.5 text-ink-600">LIM — Arabe/TEIF optionnels</td><td class="py-2 px-3.5 text-ink-600">NON — Hors normes Tunisie</td></tr>
+                <tr><td class="py-2 px-3.5 font-semibold">Sauvegarde AES-256 &amp; Lecture Seule à vie</td><td class="py-2 px-3.5 font-bold text-emerald-700">OUI — .edubackup souverain</td><td class="py-2 px-3.5 text-ink-600">NON — Serveur tiers captif</td><td class="py-2 px-3.5 text-ink-600">NON — Serveur tiers captif</td></tr>
+                <tr class="bg-emerald-50"><td class="py-2.5 px-3.5 font-extrabold text-[#1E1B4B]">Coût total estimé sur 3 ans (Duo 2 PC)</td><td class="py-2.5 px-3.5 font-extrabold text-[#064E3B]">1 450 DT (À vie) / 1 470 DT (Annuel)</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">3 600 – 7 200 DT / 3 ans</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">4 800 – 9 000 DT / 3 ans</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#3730A3] mb-3">4. Grille Tarifaire Officielle Transparente — Tunisie (DT)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-[#3730A3] text-white">
+                  <th class="py-3 px-4 font-bold">Formule (Élèves Illimités)</th>
+                  <th class="py-3 px-4 font-bold">Solo (1 PC)</th>
+                  <th class="py-3 px-4 font-bold">Duo ★ (2 PC)</th>
+                  <th class="py-3 px-4 font-bold">Équipe (3 PC)</th>
+                  <th class="py-3 px-4 font-bold">Campus (4–6 PC)</th>
+                  <th class="py-3 px-4 font-bold">Poste +</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="bg-emerald-50/70"><td class="py-2.5 px-4 font-bold text-emerald-800">Essai Découverte (30 j)</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold text-emerald-800">Inclus</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Trimestriel (3 mois)</td><td class="py-2.5 px-4">135 DT</td><td class="py-2.5 px-4">165 DT</td><td class="py-2.5 px-4">195 DT</td><td class="py-2.5 px-4">315 DT</td><td class="py-2.5 px-4">+45 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Semestriel (6 mois)</td><td class="py-2.5 px-4">240 DT</td><td class="py-2.5 px-4">295 DT</td><td class="py-2.5 px-4">350 DT</td><td class="py-2.5 px-4">570 DT</td><td class="py-2.5 px-4">+80 DT</td></tr>
+                <tr class="bg-gold-50/80"><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">Annuel ★ PHARE</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">390 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">490 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">590 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">950 DT</td><td class="py-2.5 px-4 font-extrabold text-[#1E1B4B]">+140 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">À vie (Perpétuelle)</td><td class="py-2.5 px-4 font-bold">1 150 DT</td><td class="py-2.5 px-4 font-bold">1 450 DT</td><td class="py-2.5 px-4 font-bold">1 690 DT</td><td class="py-2.5 px-4 font-bold">2 690 DT</td><td class="py-2.5 px-4 font-bold">+350 DT</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="text-[11px] text-ink-600 mt-3 space-y-1">
+            <li>• <strong>Installation &amp; configuration réseau LAN offertes à distance</strong> pour toute formule Annuelle ou À vie.</li>
+            <li>• <strong>Licence À vie sereine :</strong> aucune coupure ni limitation dès l'An 2 (Pack Maintenance &amp; MAJ optionnel : Solo 190 DT • Duo 240 DT • Équipe 290 DT • Campus 450 DT/an).</li>
+            <li>• <strong>Règlement en Dinars Tunisiens (DT) :</strong> virement bancaire ou postal, paiement mobile <strong>D17 / Flouci</strong> ou chèque (reçu officiel systématique, sans carte bancaire internationale).</li>
+            <li>• <strong>Parrainage Établissement :</strong> +2 mois gratuits pour le parrain et -10 % sur la première licence du filleul.</li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-emerald-50 border-l-4 border-[#059669]">
+            <p class="font-display font-extrabold text-sm text-[#1E1B4B] mb-1.5">Garantie Mode Lecture Seule à vie : vos archives à 100 %</p>
+            <p class="text-ink-700 leading-relaxed">Aucune fiche élève, note ou quittance n'est jamais effacée ni prise en otage. À l'issue de l'essai de 30 jours ou d'un abonnement, votre base reste consultable et exportable à vie en <strong>Mode Lecture Seule</strong>.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-surface border border-slate-200">
+            <p class="font-display font-extrabold text-sm text-ink-900 mb-1.5">Démarrer en 3 minutes (Essai Gratuit 30 Jours)</p>
+            <ol class="text-ink-700 space-y-1 list-decimal pl-4">
+              <li><strong>Installez &amp; personnalisez :</strong> lancez EduNova School ${escapeHtml(ver)}, choisissez la langue FR/AR et importez le logo de votre école.</li>
+              <li><strong>Testez 30 jours (0 DT) :</strong> activez le Mode Démo 1-clic (20 élèves tunisiens &amp; fratries préchargés).</li>
+              <li><strong>Activez en 2 minutes :</strong> envoyez votre Code Machine par WhatsApp pour recevoir votre clé NOVA1 Ed25519.</li>
+            </ol>
+          </div>
+        </div>
+
         <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
           <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
-          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+          <p class="font-extrabold text-[#1E1B4B]">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
         </div>
       `;
     }
@@ -3943,10 +4197,16 @@
           }
         }
       } else {
-        const ver = app && app.version ? app.version : "v2.0.2";
-        if (titleEl) titleEl.textContent = `Brochure Commerciale Officielle • ${app ? app.name : "MedNova Pro"} ${ver}`;
-        if (dotEl) dotEl.className = "w-2.5 h-2.5 rounded-full bg-[#059669]";
-        if (printBtn) printBtn.className = "inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#064E3B] hover:bg-[#047857] text-white text-xs font-bold shadow-sm transition-colors";
+        const brochureStyles = {
+          mednova: { dot: "bg-[#059669]", btn: "bg-[#064E3B] hover:bg-[#047857]" },
+          opticnova: { dot: "bg-[#4F46E5]", btn: "bg-[#1E1B4B] hover:bg-[#312E81]" },
+          edunova: { dot: "bg-[#3730A3]", btn: "bg-[#3730A3] hover:bg-[#4338CA]" }
+        };
+        const st = brochureStyles[targetId] || { dot: "bg-sante-600", btn: "bg-petrol-900 hover:bg-petrol-800" };
+        const ver = app && app.version ? app.version : "";
+        if (titleEl) titleEl.textContent = `Brochure Commerciale Officielle • ${app ? app.name : targetId}${ver ? " " + ver : ""}`;
+        if (dotEl) dotEl.className = `w-2.5 h-2.5 rounded-full ${st.dot}`;
+        if (printBtn) printBtn.className = `inline-flex items-center gap-2 px-4 py-2 rounded-xl ${st.btn} text-white text-xs font-bold shadow-sm transition-colors`;
         if (dentaPane) dentaPane.classList.add("hidden");
         if (dynamicPane) {
           dynamicPane.innerHTML = BROCHURE_RENDERERS[targetId](app);
@@ -3960,6 +4220,20 @@
       document.body.style.overflow = "hidden";
       const closeBtn = modal.querySelector("button[aria-label='Fermer la brochure']");
       if (closeBtn) closeBtn.focus();
+    }
+
+    function printBrochureModal() {
+      const prevOverflow = document.body.style.overflow;
+      document.body.style.overflow = "";
+      const restore = () => {
+        const modal = document.getElementById("brochure-modal");
+        if (modal && !modal.classList.contains("hidden")) {
+          document.body.style.overflow = prevOverflow || "hidden";
+        }
+        window.removeEventListener("afterprint", restore);
+      };
+      window.addEventListener("afterprint", restore);
+      setTimeout(() => window.print(), 40);
     }
 
     function closeBrochureModal() {
@@ -3981,7 +4255,7 @@
       "Santé & Médical": [
         "DentaNova Pro v2.2.0 (Essai gratuit 30j / Activation)",
         "MedNova Pro v2.0.2 (Essai gratuit 30j / Activation)",
-        "OpticNova Pro (Être informé de la sortie)"
+        "OpticNova Pro v1.0.2 (Essai gratuit 30j / Activation)"
       ],
       "Finance & Comptabilité": [
         "ComptaNova Pro (Être informé de la sortie)",
