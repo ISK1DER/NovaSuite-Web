@@ -1,348 +1,429 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:09:53.693Z",
-  "apps": [
-    {
-      "id": "dentanova",
-      "name": "DentaNova Pro",
-      "version": "v2.2.0",
-      "domain": "sante",
-      "domainLabel": "Santé & Médical",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": true,
-      "tagline": "Suite Dentaire Tout-en-Un • 100% Tunisie (DT • CNAM • El Fatoora TEIF 1.8.8)",
-      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), Imagerie 2D/3D (DICOM & STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM & El Fatoora XML TEIF 1.8.8, Scanner Archives Mobile OCR FR/AR (remplissage automatique + conservation photo), Écran TV Salle d’Attente (/tv), Tablette PWA et sauvegarde Cloud chiffrée AES-256.",
-      "features": [
-        "Odontogramme FDI 5 faces (O/M/D/V/L), Paro 6 sites & Devis Multi-Options (A/B/C)",
-        "Bridge Imagerie 2D/3D : Chambre Noire (#090D16), DICOM (.dcm), 3D (.stl/.obj/.ply) & RVG",
-        "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), CNAM DCH & XML TEIF 1.8.8 El Fatoora",
-        "Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo), Écran TV (/tv) & Tablette PWA (0 DT)"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/DentaNova-Pro/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/DentaNova-Pro#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
-    },
-    {
-      "id": "mednova",
-      "name": "MedNova Pro",
-      "version": "v2.0.3",
-      "domain": "sante",
-      "domainLabel": "Santé & Médical",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": true,
-      "tagline": "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
-      "summary": "100% hors-ligne en réseau local LAN (< 30 ms SQLite WAL + FTS5), 8 Pôles cliniques & 8 Packs Spécialités (Pédiatrie OMS/vaccins, Gynéco DDR/DPA, Cardio, Dermato Avant/Après, ORL, Ophtalmo), Chambre Noire DICOM (#090D16), Ordonnances FR/AR (450+ DPM/PCT + Papier Vierge A5/A4 + QR Ed25519), Scanner Archives Mobile OCR FR/AR (auto-remplissage + conservation photo), CNAM 3 filières & 24 APCI (60j, medecins.txt), XML TEIF 1.8.8 El Fatoora, Écran TV (/tv), Tablette PWA, Mode Démo 15 dossiers et sauvegarde Cloud AES-256.",
-      "features": [
-        "DME 360° & 8 Packs Spécialités (Pédiatrie OMS, Gynéco, Cardio, Dermato, ORL, Ophtalmo) + Constantes/Bio",
-        "Chambre Noire DICOM (#090D16), Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo) & PWA LAN (0 DT)",
-        "Prescripteur 450+ DPM/PCT FR/AR, Papier Vierge A5/A4, Aperçu intégré, Certificats FR/AR & QR Ed25519",
-        "CNAM 3 filières, 24 APCI, bordereaux 60j/medecins.txt, El Fatoora TEIF 1.8.8, Écran TV (/tv) & Cloud AES-256"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/MedNova-Pro#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)"
-    },
-    {
-      "id": "opticnova",
-      "name": "OpticNova Pro",
-      "version": "v1.0.3",
-      "domain": "sante",
-      "domainLabel": "Santé & Médical",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": true,
-      "tagline": "Opticiens lunetiers • 100% Tunisie (OD/OG • Transposition +/- • CNAM 200 DT • TEIF 1.8.8)",
-      "summary": "Suite opticiens lunetiers 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : ordonnances OD/OG pas 0,25 avec transposition cylindre +/- en 1 clic, devis multi-options A/B/C, Atelier Kanban 5 colonnes, stock montures/verres/lentilles (lots J-60 & étiquettes branches), CNAM 200 DT (règle 2 ans + bordereaux 60j), TVA mixte 7% & 19% + El Fatoora TEIF 1.8.8, Écran Boutique (/tv), Companion PWA (/pwa) et sauvegardes chiffrées AES-256.",
-      "features": [
-        "Clients 360° & Familles, Ordonnances OD/OG pas 0,25, Transposition +/- 1 clic & Essayage 4 photos",
-        "Ventes 30s, Devis Multi-Options A/B/C, Atelier Kanban 5 colonnes & WhatsApp « Lunettes prêtes » (0 DT)",
-        "Stock montures/verres/lentilles (lots J-60), Étiquettes branches & Douchette USB (< 30 ms)",
-        "TVA mixte 7% & 19% + Timbre + RAS, CNAM 200 DT / 60j, Clôture Z, TEIF 1.8.8 & AES-256"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/OpticNova-Pro#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
-      "modalSpecs": [
-        {
-          "title": "01. Clients 360° & Familles",
-          "desc": "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)."
-        },
-        {
-          "title": "02. Optométrie OD/OG & Transposition",
-          "desc": "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos."
-        },
-        {
-          "title": "03. Ventes 30s & Devis A/B/C",
-          "desc": "Vente express avec calcul automatique TVA mixte 7 % & 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic."
-        },
-        {
-          "title": "04. Atelier Kanban 5 Colonnes",
-          "desc": "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)."
-        },
-        {
-          "title": "05. Stock, Lots J-60 & Étiquettes Branches",
-          "desc": "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (< 30 ms) et étiquettes codes-barres spéciales branches."
-        },
-        {
-          "title": "06. Caisse DT, CNAM, TEIF & Sécurité",
-          "desc": "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM."
-        }
-      ]
-    },
-    {
-      "id": "edunova",
-      "name": "EduNova School",
-      "version": "v1.0.1",
-      "domain": "services",
-      "domainLabel": "Services & Éducation",
-      "status": "available",
-      "statusLabel": "Disponible • Windows 10/11 x64",
-      "visible": true,
-      "featured": true,
-      "tagline": "Crèches, Écoles Privées & Centres de Formation • 100% Tunisie (Élèves illimités • FR/AR RTL)",
-      "summary": "Suite scolaire et formation 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : élèves illimités, familles et remise fratrie automatique, échéanciers DT en millimes (mensuel/trimestriel/annuel + cantine/transport/clubs), reçus numérotés, relances impayés et alertes absences WhatsApp 0 DT, Clôture Z SHA-256, XML El Fatoora TEIF 1.8.8, bulletins FR/AR RTL signés QR Ed25519, enseignants et vacations, écran /tv, companion /pwa et sauvegardes chiffrées .edubackup AES-256-GCM.",
-      "features": [
-        "Élèves illimités, Familles, Remise fratrie auto (0%/10%/20%) & Recherche FTS5 (< 30 ms FR/AR)",
-        "Échéanciers DT millimes, Reçus, Relances WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8 XML",
-        "Appel quotidien WhatsApp 0 DT, Emploi du temps, Notes /20, Moyennes, Rang & Bulletins FR/AR RTL",
-        "Enseignants & Vacations, Équipe multi-rôles, /tv, /pwa, Mode Démo 20 élèves & .edubackup AES-256"
-      ],
-      "hasBrochure": true,
-      "downloadUrl": "https://github.com/ISK1DER/EduNova-School/releases/latest",
-      "readmeUrl": "https://github.com/ISK1DER/EduNova-School#readme",
-      "offer": "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
-      "modalSpecs": [
-        {
-          "title": "01. Élèves Illimités, Familles & Fratrie",
-          "desc": "Inscriptions rapides (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie automatique (0%/10%/20%) et attestations signées QR Ed25519."
-        },
-        {
-          "title": "02. Échéanciers DT, Caisse & Reçus",
-          "desc": "Calculs exacts en millimes entiers, scolarité + cantine + transport + clubs, paiements partiels ou complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)."
-        },
-        {
-          "title": "03. Clôture Z SHA-256 & TEIF 1.8.8",
-          "desc": "Journal des dépenses, Clôture de Caisse Z scellée SHA-256 et export comptable El Fatoora XML TEIF 1.8.8 + CSV en archive ZIP prête à transmettre."
-        },
-        {
-          "title": "04. Appel Quotidien & Emploi du Temps",
-          "desc": "Appel journalier par classe (Présent/Absent/Retard/Excusé), alerte parent immédiate sur WhatsApp (0 DT) et affichage emploi du temps sur écran TV (/tv)."
-        },
-        {
-          "title": "05. Notes, Moyennes & Bulletins FR/AR RTL",
-          "desc": "Saisie des notes /20 par trimestre et matière (coefficients), calcul automatique des moyennes pondérées et rang, bulletins bilingues FR/AR (RTL) avec QR d'authenticité."
-        },
-        {
-          "title": "06. Vacations, Sécurité & Réseau LAN",
-          "desc": "Gestion des enseignants permanents et vacataires (calcul auto des heures en DT), comptes équipe multi-rôles, mode sombre, Mode Démo 1-clic (20 élèves) et sauvegardes .edubackup AES-256-GCM."
-        }
-      ]
-    },
-    {
-      "id": "caissenova",
-      "name": "CaisseNova POS",
-      "version": "",
-      "domain": "commerce",
-      "domainLabel": "Commerce & Retail",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Point de vente tactile ultra-rapide SQLite WAL hors-ligne",
-      "summary": "Encaissement instantané sur écran tactile ou douchette codes-barres, impression tickets thermiques, gestion des remises et Clôture de Caisse Z journalière sans dépendance Internet.",
-      "features": [
-        "Base SQLite WAL haute vitesse (< 30 ms) : zéro latence au comptoir",
-        "Tickets thermiques, remises & séparation rôles Gérant/Caissier",
-        "Clôture de Caisse Z détaillée & sauvegarde Cloud AES-256"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "stocknova",
-      "name": "StockNova Pro",
-      "version": "",
-      "domain": "commerce",
-      "domainLabel": "Commerce & Retail",
-      "status": "in_development",
-      "statusLabel": "En développement",
-      "visible": true,
-      "featured": false,
-      "tagline": "Gestion commerciale multi-dépôts, lots, péremptions & inventaires",
-      "summary": "Gérez vos dépôts multiples, numéros de lot, dates de péremption, commandes fournisseurs et alertes de rupture en temps réel (< 30 ms SQLite WAL).",
-      "features": [
-        "Gestion multi-dépôts, numéros de lot & dates de péremption",
-        "Alertes automatiques de seuil minimum & rupture",
-        "Inventaires rapides codes-barres & valorisation du stock en DT"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "comptanova",
-      "name": "ComptaNova Pro",
-      "version": "",
-      "domain": "finance",
-      "domainLabel": "Finance & Comptabilité",
-      "status": "in_development",
-      "statusLabel": "En développement",
-      "visible": true,
-      "featured": false,
-      "tagline": "Comptabilité générale, TVA, RAS 3%/10% & XML TEIF 1.8.8 El Fatoora",
-      "summary": "Comptabilité précise en Dinars (DT) et millimes : grand livre, balances, suivi TVA 7%/19%, certificats de retenue à la source, facturation XML TEIF 1.8.8 El Fatoora et exports comptables CSV + ZIP.",
-      "features": [
-        "Calculs exacts en Dinars (DT) et millimes sans erreur d’arrondi",
-        "TVA, retenue à la source (3% / 10%), timbre fiscal & XML TEIF 1.8.8",
-        "Grand livre, balances, Clôture Z & export comptable CSV + ZIP"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "factunova",
-      "name": "FactuNova Express",
-      "version": "",
-      "domain": "finance",
-      "domainLabel": "Finance & Comptabilité",
-      "status": "in_development",
-      "statusLabel": "En développement",
-      "visible": true,
-      "featured": false,
-      "tagline": "Devis Multi-Options, bons de livraison, facturation TEIF & impayés",
-      "summary": "Éditez des devis Multi-Options (A/B/C) au logo de votre entreprise, convertissez-les en BL ou factures électroniques XML TEIF 1.8.8 en 1 clic, et suivez les paiements par tranches.",
-      "features": [
-        "Conversion Devis Multi-Options → BL → Facture XML TEIF 1.8.8",
-        "Paiements par tranches, suivi impayés & relances WhatsApp (0 DT)",
-        "PDF personnalisés avec votre logo, cachet & QR de vérification"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "paienova",
-      "name": "PaieNova RH",
-      "version": "",
-      "domain": "finance",
-      "domainLabel": "Finance & Comptabilité",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Gestion de paie tunisienne, bulletins PDF, congés & états CNSS",
-      "summary": "Automatisez le calcul mensuel des salaires, primes, retenues, congés payés et éditez vos bulletins de paie PDF et états récapitulatifs trimestriels CNSS.",
-      "features": [
-        "Calcul des bulletins de paie en DT & millimes",
-        "Suivi des congés, absences, avances et prêts",
-        "États récapitulatifs trimestriels CNSS & export CSV/Excel"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "chantinova",
-      "name": "ChantiNova BTP",
-      "version": "",
-      "domain": "immobilier",
-      "domainLabel": "Immobilier & BTP",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Devis quantitatifs, suivi dépenses chantier & situations de travaux",
-      "summary": "Chiffrez vos projets par lot, suivez les achats matériaux, les sous-traitants et éditez vos situations d’avancement en Dinars (DT).",
-      "features": [
-        "Devis quantitatifs & estimatifs par corps d’état",
-        "Suivi des dépenses matériaux & main-d’œuvre par chantier",
-        "Situations de travaux & décomptes financiers PDF"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "immonova",
-      "name": "ImmoNova Pro",
-      "version": "",
-      "domain": "immobilier",
-      "domainLabel": "Immobilier & BTP",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Agences immobilières, mandats, quittances PDF & rappels WhatsApp",
-      "summary": "Pilotez votre portefeuille de biens, éditez les contrats et quittances de loyer PDF à votre logo, suivez les charges syndic et relancez les locataires sur WhatsApp en 1 clic.",
-      "features": [
-        "Portefeuille biens, mandats & pipeline CRM acquéreurs",
-        "Quittances de loyer PDF & suivi des impayés en DT",
-        "Rappels d’échéance locataires WhatsApp en 1 clic (0 DT)"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "autonova",
-      "name": "AutoNova Garage",
-      "version": "",
-      "domain": "services",
-      "domainLabel": "Services & Éducation",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Garages et centres auto : ordres de réparation, historique & pièces",
-      "summary": "Suivez l’historique complet par immatriculation, générez vos ordres de réparation et devis PDF, gérez les pièces détachées et prévenez le client par WhatsApp.",
-      "features": [
-        "Fiche véhicule par immatriculation, kilométrage & historique",
-        "Ordres de réparation, devis & factures pièces/main-d’œuvre",
-        "Notification WhatsApp 1 clic dès véhicule prêt (0 DT)"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    },
-    {
-      "id": "cabinova",
-      "name": "CabiNova Legal",
-      "version": "",
-      "domain": "services",
-      "domainLabel": "Services & Éducation",
-      "status": "planned",
-      "statusLabel": "Planifié",
-      "visible": true,
-      "featured": false,
-      "tagline": "Cabinets d’avocats et huissiers : affaires, audiences & honoraires DT",
-      "summary": "Gérez vos dossiers d’affaires, calendriers d’audiences, pièces numérisées WIA/TWAIN, notes d’honoraires en DT et archives locales chiffrées AES-256.",
-      "features": [
-        "Calendrier des audiences, délais & alertes de procédure",
-        "Suivi des provisions, honoraires en DT & reçus PDF",
-        "Base 100 % locale avec chiffrement AES-256-GCM & touche F9"
-      ],
-      "hasBrochure": false,
-      "downloadUrl": null,
-      "offer": "Être informé de la sortie",
-      "modalSpecs": []
-    }
-  ]
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-21T14:33:56.222Z",
+    "apps":  [
+                 {
+                     "id":  "dentanova",
+                     "name":  "DentaNova Pro",
+                     "version":  "v2.2.0",
+                     "domain":  "sante",
+                     "domainLabel":  "Santé \u0026 Médical",
+                     "status":  "available",
+                     "statusLabel":  "Disponible • Windows 10/11 x64",
+                     "visible":  true,
+                     "featured":  true,
+                     "tagline":  "Suite Dentaire Tout-en-Un • 100% Tunisie (DT • CNAM • El Fatoora TEIF 1.8.8)",
+                     "summary":  "100% hors-ligne en réseau local LAN (\u003c 30 ms SQLite WAL + FTS5), Imagerie 2D/3D (DICOM \u0026 STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM \u0026 El Fatoora XML TEIF 1.8.8, Scanner Archives Mobile OCR FR/AR (remplissage automatique + conservation photo), Écran TV Salle d’Attente (/tv), Tablette PWA et sauvegarde Cloud chiffrée AES-256.",
+                     "features":  [
+                                      "Odontogramme FDI 5 faces (O/M/D/V/L), Paro 6 sites \u0026 Devis Multi-Options (A/B/C)",
+                                      "Bridge Imagerie 2D/3D : Chambre Noire (#090D16), DICOM (.dcm), 3D (.stl/.obj/.ply) \u0026 RVG",
+                                      "Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), CNAM DCH \u0026 XML TEIF 1.8.8 El Fatoora",
+                                      "Scanner Archives Mobile OCR FR/AR (auto-remplissage + photo), Écran TV (/tv) \u0026 Tablette PWA (0 DT)"
+                                  ],
+                     "hasBrochure":  true,
+                     "downloadUrl":  "https://github.com/ISK1DER/DentaNova-Pro/releases/latest",
+                     "readmeUrl":  "https://github.com/ISK1DER/DentaNova-Pro#readme",
+                     "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
+                     "pwaMode":  "dental",
+                     "hasTvScreen":  true,
+                     "keyModules":  [
+                                        "Réseau LAN Multi-Postes",
+                                        "Écran TV (/tv)",
+                                        "PWA Companion QR (/pwa)",
+                                        "Scan OCR \u0026 Remplissage Auto",
+                                        "CNAM",
+                                        "El Fatoora TEIF 1.8.8",
+                                        "Bilingue FR/AR RTL",
+                                        "Mode Sombre"
+                                    ]
+                 },
+                 {
+                     "id":  "mednova",
+                     "name":  "MedNova Pro",
+                     "version":  "v2.1.0",
+                     "domain":  "sante",
+                     "domainLabel":  "Santé \u0026 Médical",
+                     "status":  "available",
+                     "statusLabel":  "Disponible • Windows 10/11 x64",
+                     "visible":  true,
+                     "featured":  true,
+                     "tagline":  "Suite Médicale Multi-Spécialités • 100% Tunisie (DT • CNAM 24 APCI • El Fatoora TEIF 1.8.8)",
+                     "summary":  "100% hors-ligne en réseau local LAN (\u003c 30 ms SQLite WAL + FTS5), 8 Pôles cliniques \u0026 8 Packs Spécialités (Pédiatrie OMS/vaccins, Gynéco DDR/DPA, Cardio, Dermato Avant/Après, ORL, Ophtalmo), Chambre Noire DICOM (#090D16), Ordonnances FR/AR (450+ DPM/PCT + Papier Vierge A5/A4 + QR Ed25519), Scanner Archives Mobile OCR FR/AR (auto-remplissage + conservation photo), CNAM 3 filières \u0026 24 APCI (60j, medecins.txt), XML TEIF 1.8.8 El Fatoora, Écran TV (/tv), Tablette PWA installable avec QR Code LAN (?pin=), Support tickets persistants, Mode Démo 15 dossiers et sauvegarde à chaud \u0026 Cloud AES-256.",
+                     "features":  [
+                                      "DME 360° \u0026 8 Packs Spécialités (Pédiatrie OMS, Gynéco, Cardio, Dermato, ORL, Ophtalmo) + Constantes/Bio",
+                                      "Chambre Noire DICOM (#090D16), Scanner Archives OCR FR/AR (auto-remplissage + photo) \u0026 PWA QR LAN (0 DT)",
+                                      "Prescripteur 450+ DPM/PCT FR/AR, Papier Vierge A5/A4, Aperçu intégré, Certificats FR/AR \u0026 QR Ed25519",
+                                      "CNAM 3 filières, 24 APCI, TEIF 1.8.8, Écran TV (/tv), Support persistant \u0026 Sauvegarde Cloud AES-256 à chaud"
+                                  ],
+                     "hasBrochure":  true,
+                     "downloadUrl":  "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
+                     "readmeUrl":  "https://github.com/ISK1DER/MedNova-Pro#readme",
+                     "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
+                     "branding":  {
+                                      "primary":  "#064E3B",
+                                      "accent":  "#059669"
+                                  },
+                     "pwaMode":  "medical",
+                     "hasTvScreen":  true,
+                     "keyModules":  [
+                                        "Réseau LAN Multi-Postes",
+                                        "Écran TV (/tv)",
+                                        "PWA Companion QR (/pwa)",
+                                        "Scan OCR \u0026 Remplissage Auto",
+                                        "Sauvegarde Cloud AES-256 \u0026 Rescue",
+                                        "CNAM",
+                                        "El Fatoora TEIF 1.8.8",
+                                        "Bilingue FR/AR RTL",
+                                        "Mode Sombre"
+                                    ]
+                 },
+                 {
+                     "id":  "opticnova",
+                     "name":  "OpticNova Pro",
+                     "version":  "v1.1.0",
+                     "domain":  "sante",
+                     "domainLabel":  "Santé \u0026 Médical",
+                     "status":  "available",
+                     "statusLabel":  "Disponible • Windows 10/11 x64",
+                     "visible":  true,
+                     "featured":  true,
+                     "tagline":  "Opticiens lunetiers • 100% Tunisie (OD/OG • Transposition +/- • CNAM 200 DT • TEIF 1.8.8)",
+                     "summary":  "Suite opticiens lunetiers 100% hors-ligne LAN (\u003c 30 ms SQLite WAL + FTS5) : ordonnances OD/OG pas 0,25 avec transposition cylindre +/- en 1 clic, devis multi-options A/B/C, Atelier Kanban 5 colonnes, stock montures/verres/lentilles (lots J-60 \u0026 étiquettes branches), CNAM 200 DT (règle 2 ans + bordereaux 60j), TVA mixte 7% \u0026 19% + El Fatoora TEIF 1.8.8, Écran Boutique (/tv), Companion PWA installable QR LAN (essayage 4 photos \u0026 suivi atelier live), OCR auto-remplissage, Support persistant et sauvegardes à chaud \u0026 Cloud AES-256.",
+                     "features":  [
+                                      "Clients 360° \u0026 Familles, Ordonnances OD/OG pas 0,25, Transposition +/- 1 clic \u0026 Essayage 4 photos PWA",
+                                      "Ventes 30s, Devis Multi-Options A/B/C, Atelier Kanban 5 colonnes, suivi PWA live \u0026 WhatsApp (0 DT)",
+                                      "Stock montures/verres/lentilles (lots J-60), Étiquettes branches, OCR auto-remplissage \u0026 Douchette USB",
+                                      "TVA mixte 7% \u0026 19% + Timbre + RAS, CNAM 200 DT / 60j, TEIF 1.8.8, Support persistant \u0026 Cloud AES-256"
+                                  ],
+                     "hasBrochure":  true,
+                     "downloadUrl":  "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
+                     "readmeUrl":  "https://github.com/ISK1DER/OpticNova-Pro#readme",
+                     "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
+                     "modalSpecs":  [
+                                        {
+                                            "title":  "01. Clients 360° \u0026 Familles",
+                                            "desc":  "Recherche instantanée FTS5 (\u003c 30 ms), regroupement familial parents/enfants et suivi automatique d\u0027éligibilité CNAM 200 DT (règle 2 ans)."
+                                        },
+                                        {
+                                            "title":  "02. Optométrie OD/OG \u0026 Transposition",
+                                            "desc":  "Ordonnances VL/VP/VI/Progressif au pas de 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos."
+                                        },
+                                        {
+                                            "title":  "03. Ventes 30s \u0026 Devis A/B/C",
+                                            "desc":  "Vente express avec calcul automatique TVA mixte 7 % \u0026 19 %, devis comparatifs Multi-Options A/B/C (Éco, Confort, Premium) convertibles en commande en 1 clic."
+                                        },
+                                        {
+                                            "title":  "04. Atelier Kanban 5 Colonnes",
+                                            "desc":  "Suivi visuel complet (À commander → Verres commandés → Montage → Contrôle → Prêt / Livré), bons verriers PDF, fiches atelier et WhatsApp « Lunettes prêtes » (0 DT)."
+                                        },
+                                        {
+                                            "title":  "05. Stock, Lots J-60 \u0026 Étiquettes Branches",
+                                            "desc":  "Montures, solaires, verres, lentilles (alertes péremption J-60), fournisseurs/verriers, douchette USB (\u003c 30 ms) et étiquettes codes-barres spéciales branches."
+                                        },
+                                        {
+                                            "title":  "06. Caisse DT, CNAM, TEIF \u0026 Sécurité",
+                                            "desc":  "TVA 7 % \u0026 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM."
+                                        }
+                                    ],
+                     "branding":  {
+                                      "primary":  "#1E1B4B",
+                                      "accent":  "#0891B2",
+                                      "secondary":  "#4F46E5",
+                                      "surface":  "#EEF2FF"
+                                  },
+                     "pwaMode":  "optic",
+                     "hasTvScreen":  true,
+                     "keyModules":  [
+                                        "Réseau LAN Multi-Postes",
+                                        "Écran TV (/tv)",
+                                        "PWA Companion QR (/pwa)",
+                                        "Scan OCR \u0026 Remplissage Auto",
+                                        "Sauvegarde Cloud AES-256 \u0026 Rescue",
+                                        "CNAM",
+                                        "El Fatoora TEIF 1.8.8",
+                                        "Bilingue FR/AR RTL",
+                                        "Mode Sombre"
+                                    ]
+                 },
+                 {
+                     "id":  "edunova",
+                     "name":  "EduNova Pro",
+                     "version":  "v1.1.0",
+                     "domain":  "services",
+                     "domainLabel":  "Services \u0026 Éducation",
+                     "status":  "available",
+                     "statusLabel":  "Disponible • Windows 10/11 x64",
+                     "visible":  true,
+                     "featured":  true,
+                     "tagline":  "Crèches, Écoles Privées, Facultés LMD \u0026 Centres de Formation • 100% Tunisie (4 Cycles • 10 Modules • FR/AR RTL)",
+                     "summary":  "Plateforme éducative multi-niveaux 100% hors-ligne LAN (\u003c 30 ms SQLite WAL + FTS5) : 4 cycles (Crèche, Primaire/Collège/Lycée, Faculté LMD ECTS/PFE, Centre de Formation) et 10 modules complets — apprenants illimités, cartes QR Code PDF, remise fratrie auto, cahier de liaison crèche \u0026 personnes autorisées, emplois du temps avec détection de conflits, billets d\u0027entrée, transport scolaire (circuits bus), bulletins FR/AR par lots avec rang, relevés LMD/ECTS, attestations de formation, scolarité DT en millimes, OCR auto-remplissage, Clôture Z SHA-256, TEIF 1.8.8, diffusions WhatsApp 0 DT, Companion PWA Éducation QR LAN (/pwa), Support persistant et sauvegardes à chaud \u0026 Cloud AES-256.",
+                     "features":  [
+                                      "4 Cycles Tunisie : Crèche (cahier liaison), Scolaire, Faculté LMD (UE/ECTS/PFE) \u0026 Centre de Formation",
+                                      "10 Modules : Cartes QR PDF, Conflits EDT, Bus, Billets d\u0027entrée \u0026 Bulletins FR/AR par lots avec rang",
+                                      "Scolarité DT millimes, Fratrie auto, OCR auto-remplissage, Clôture Z SHA-256, TEIF 1.8.8 \u0026 WhatsApp 0 DT",
+                                      "PWA Éducation QR LAN (/pwa), Formateurs/Honoraires, RBAC \u0026 Audit, Support persistant \u0026 Cloud AES-256"
+                                  ],
+                     "hasBrochure":  true,
+                     "downloadUrl":  "https://github.com/ISK1DER/EduNova-School/releases/latest",
+                     "readmeUrl":  "https://github.com/ISK1DER/EduNova-School#readme",
+                     "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo multi-cycles • Apprenants illimités (Annuel \u0026 À vie)",
+                     "modalSpecs":  [
+                                        {
+                                            "title":  "01. Crèche \u0026 Jardin d\u0027enfants",
+                                            "desc":  "Sections, cahier de liaison journalier (repas, sieste, humeur, soins, note parents), suivi allergies/santé et registre sécurisé des personnes autorisées à récupérer l\u0027enfant."
+                                        },
+                                        {
+                                            "title":  "02. École Primaire, Collège \u0026 Lycée",
+                                            "desc":  "Classes, matières/coefficients, appel quotidien \u0026 billets d\u0027entrée imprimables, incidents/félicitations, transport scolaire (circuits bus), cantine, clubs et bulletins FR/AR par lots avec rang."
+                                        },
+                                        {
+                                            "title":  "03. Faculté / Institut Supérieur (LMD)",
+                                            "desc":  "Départements, filières, Unités d\u0027Enseignement (UE), crédits ECTS, saisie CC/Examen/Rattrapage, relevés officiels LMD/ECTS et suivi complet des stages \u0026 PFE."
+                                        },
+                                        {
+                                            "title":  "04. Centre de Formation Professionnelle",
+                                            "desc":  "Catalogue de formations, sessions/cohortes, inscriptions et paiements par tranches, formateurs vacataires, fiches d\u0027honoraires et attestations PDF avec QR."
+                                        },
+                                        {
+                                            "title":  "05. Caisse DT, OCR Auto \u0026 WhatsApp 0 DT",
+                                            "desc":  "Apprenants illimités, remise fratrie auto (0%/10%/20%), reçus numérotés, scan OCR remplissage auto, campagnes WhatsApp groupées 0 DT, Clôture Z SHA-256 et TEIF 1.8.8 XML."
+                                        },
+                                        {
+                                            "title":  "06. Emploi du temps, PWA Éducation \u0026 Cloud",
+                                            "desc":  "Détection automatique des conflits d\u0027horaires (classe/prof/salle), cartes apprenants QR, PWA mobile installable (/pwa QR LAN : appel, notes, incidents, QR élève), RBAC, audit, Support persistant et sauvegardes Cloud AES-256."
+                                        }
+                                    ],
+                     "branding":  {
+                                      "primary":  "#1E3A8A",
+                                      "accent":  "#0EA5E9"
+                                  },
+                     "pwaMode":  "education",
+                     "hasTvScreen":  false,
+                     "keyModules":  [
+                                        "Réseau LAN Multi-Postes",
+                                        "PWA Companion QR (/pwa)",
+                                        "Scan OCR \u0026 Remplissage Auto",
+                                        "Sauvegarde Cloud AES-256 \u0026 Rescue",
+                                        "El Fatoora TEIF 1.8.8",
+                                        "Bilingue FR/AR RTL",
+                                        "Mode Sombre"
+                                    ]
+                 },
+                 {
+                     "id":  "caissenova",
+                     "name":  "CaisseNova POS",
+                     "version":  "",
+                     "domain":  "commerce",
+                     "domainLabel":  "Commerce \u0026 Retail",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Point de vente tactile ultra-rapide SQLite WAL hors-ligne",
+                     "summary":  "Encaissement instantané sur écran tactile ou douchette codes-barres, impression tickets thermiques, gestion des remises et Clôture de Caisse Z journalière sans dépendance Internet.",
+                     "features":  [
+                                      "Base SQLite WAL haute vitesse (\u003c 30 ms) : zéro latence au comptoir",
+                                      "Tickets thermiques, remises \u0026 séparation rôles Gérant/Caissier",
+                                      "Clôture de Caisse Z détaillée \u0026 sauvegarde Cloud AES-256"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "stocknova",
+                     "name":  "StockNova Pro",
+                     "version":  "",
+                     "domain":  "commerce",
+                     "domainLabel":  "Commerce \u0026 Retail",
+                     "status":  "in_development",
+                     "statusLabel":  "En développement",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Gestion commerciale multi-dépôts, lots, péremptions \u0026 inventaires",
+                     "summary":  "Gérez vos dépôts multiples, numéros de lot, dates de péremption, commandes fournisseurs et alertes de rupture en temps réel (\u003c 30 ms SQLite WAL).",
+                     "features":  [
+                                      "Gestion multi-dépôts, numéros de lot \u0026 dates de péremption",
+                                      "Alertes automatiques de seuil minimum \u0026 rupture",
+                                      "Inventaires rapides codes-barres \u0026 valorisation du stock en DT"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "comptanova",
+                     "name":  "ComptaNova Pro",
+                     "version":  "",
+                     "domain":  "finance",
+                     "domainLabel":  "Finance \u0026 Comptabilité",
+                     "status":  "in_development",
+                     "statusLabel":  "En développement",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Comptabilité générale, TVA, RAS 3%/10% \u0026 XML TEIF 1.8.8 El Fatoora",
+                     "summary":  "Comptabilité précise en Dinars (DT) et millimes : grand livre, balances, suivi TVA 7%/19%, certificats de retenue à la source, facturation XML TEIF 1.8.8 El Fatoora et exports comptables CSV + ZIP.",
+                     "features":  [
+                                      "Calculs exacts en Dinars (DT) et millimes sans erreur d’arrondi",
+                                      "TVA, retenue à la source (3% / 10%), timbre fiscal \u0026 XML TEIF 1.8.8",
+                                      "Grand livre, balances, Clôture Z \u0026 export comptable CSV + ZIP"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "factunova",
+                     "name":  "FactuNova Express",
+                     "version":  "",
+                     "domain":  "finance",
+                     "domainLabel":  "Finance \u0026 Comptabilité",
+                     "status":  "in_development",
+                     "statusLabel":  "En développement",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Devis Multi-Options, bons de livraison, facturation TEIF \u0026 impayés",
+                     "summary":  "Éditez des devis Multi-Options (A/B/C) au logo de votre entreprise, convertissez-les en BL ou factures électroniques XML TEIF 1.8.8 en 1 clic, et suivez les paiements par tranches.",
+                     "features":  [
+                                      "Conversion Devis Multi-Options → BL → Facture XML TEIF 1.8.8",
+                                      "Paiements par tranches, suivi impayés \u0026 relances WhatsApp (0 DT)",
+                                      "PDF personnalisés avec votre logo, cachet \u0026 QR de vérification"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "paienova",
+                     "name":  "PaieNova RH",
+                     "version":  "",
+                     "domain":  "finance",
+                     "domainLabel":  "Finance \u0026 Comptabilité",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Gestion de paie tunisienne, bulletins PDF, congés \u0026 états CNSS",
+                     "summary":  "Automatisez le calcul mensuel des salaires, primes, retenues, congés payés et éditez vos bulletins de paie PDF et états récapitulatifs trimestriels CNSS.",
+                     "features":  [
+                                      "Calcul des bulletins de paie en DT \u0026 millimes",
+                                      "Suivi des congés, absences, avances et prêts",
+                                      "États récapitulatifs trimestriels CNSS \u0026 export CSV/Excel"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "chantinova",
+                     "name":  "ChantiNova BTP",
+                     "version":  "",
+                     "domain":  "immobilier",
+                     "domainLabel":  "Immobilier \u0026 BTP",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Devis quantitatifs, suivi dépenses chantier \u0026 situations de travaux",
+                     "summary":  "Chiffrez vos projets par lot, suivez les achats matériaux, les sous-traitants et éditez vos situations d’avancement en Dinars (DT).",
+                     "features":  [
+                                      "Devis quantitatifs \u0026 estimatifs par corps d’état",
+                                      "Suivi des dépenses matériaux \u0026 main-d’œuvre par chantier",
+                                      "Situations de travaux \u0026 décomptes financiers PDF"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "immonova",
+                     "name":  "ImmoNova Pro",
+                     "version":  "",
+                     "domain":  "immobilier",
+                     "domainLabel":  "Immobilier \u0026 BTP",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Agences immobilières, mandats, quittances PDF \u0026 rappels WhatsApp",
+                     "summary":  "Pilotez votre portefeuille de biens, éditez les contrats et quittances de loyer PDF à votre logo, suivez les charges syndic et relancez les locataires sur WhatsApp en 1 clic.",
+                     "features":  [
+                                      "Portefeuille biens, mandats \u0026 pipeline CRM acquéreurs",
+                                      "Quittances de loyer PDF \u0026 suivi des impayés en DT",
+                                      "Rappels d’échéance locataires WhatsApp en 1 clic (0 DT)"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "autonova",
+                     "name":  "AutoNova Garage",
+                     "version":  "",
+                     "domain":  "services",
+                     "domainLabel":  "Services \u0026 Éducation",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Garages et centres auto : ordres de réparation, historique \u0026 pièces",
+                     "summary":  "Suivez l’historique complet par immatriculation, générez vos ordres de réparation et devis PDF, gérez les pièces détachées et prévenez le client par WhatsApp.",
+                     "features":  [
+                                      "Fiche véhicule par immatriculation, kilométrage \u0026 historique",
+                                      "Ordres de réparation, devis \u0026 factures pièces/main-d’œuvre",
+                                      "Notification WhatsApp 1 clic dès véhicule prêt (0 DT)"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 },
+                 {
+                     "id":  "cabinova",
+                     "name":  "CabiNova Legal",
+                     "version":  "",
+                     "domain":  "services",
+                     "domainLabel":  "Services \u0026 Éducation",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Cabinets d’avocats et huissiers : affaires, audiences \u0026 honoraires DT",
+                     "summary":  "Gérez vos dossiers d’affaires, calendriers d’audiences, pièces numérisées WIA/TWAIN, notes d’honoraires en DT et archives locales chiffrées AES-256.",
+                     "features":  [
+                                      "Calendrier des audiences, délais \u0026 alertes de procédure",
+                                      "Suivi des provisions, honoraires en DT \u0026 reçus PDF",
+                                      "Base 100 % locale avec chiffrement AES-256-GCM \u0026 touche F9"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ]
+                 }
+             ]
 }
