@@ -28,7 +28,7 @@
     {
       "id": "mednova",
       "name": "MedNova Pro",
-      "version": "v2.0.2",
+      "version": "v2.0.3",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
@@ -51,7 +51,7 @@
     {
       "id": "opticnova",
       "name": "OpticNova Pro",
-      "version": "v1.0.2",
+      "version": "v1.0.3",
       "domain": "sante",
       "domainLabel": "Santé & Médical",
       "status": "available",
@@ -100,7 +100,7 @@
     {
       "id": "edunova",
       "name": "EduNova School",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "domain": "services",
       "domainLabel": "Services & Éducation",
       "status": "available",
