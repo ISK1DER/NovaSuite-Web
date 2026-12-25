@@ -291,7 +291,7 @@
           Écosystème NovaSuite • 6 Pôles Métiers
         </span>
         <span class="text-slate-200">
-          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • <strong>4 Disponibles :</strong> DentaNova Pro v2.2.0, MedNova Pro v2.1.0, OpticNova Pro v1.1.0 &amp; EduNova Pro v1.1.0 (Essai 30j gratuit).
+          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • <strong>5 Disponibles :</strong> DentaNova Pro v2.2.2, MedNova Pro v2.1.2, OpticNova Pro v1.1.2, EduNova Pro v1.1.2 &amp; ComptaNova Pro v1.0.0 (Essai 30j gratuit).
         </span>
       </div>
       <div class="flex items-center gap-3 text-slate-300 shrink-0">
@@ -1793,28 +1793,37 @@
       {
         id: "comptanova",
         name: "ComptaNova Pro",
-        version: "",
+        version: "v1.0.0",
         domain: "finance",
         domainLabel: "Finance & Comptabilité",
-        status: "in_development",
-        statusLabel: "En développement",
+        status: "available",
+        statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
-        featured: false,
+        featured: true,
         icon: "chart",
         accentBg: "bg-cobalt-600",
         accentLight: "bg-cobalt-50",
         accentText: "text-cobalt-700",
-        accentBorder: "border-slate-200",
-        tagline: "Comptabilité générale, TVA, RAS 3%/10% & XML TEIF 1.8.8 El Fatoora",
-        summary: "Comptabilité précise en Dinars (DT) et millimes : grand livre, balances, suivi TVA 7%/19%, certificats de retenue à la source, facturation XML TEIF 1.8.8 El Fatoora et exports comptables CSV + ZIP.",
+        accentBorder: "border-cobalt-200",
+        tagline: "Comptabilité Multi-Normes (TN SCE • FR PCG/FEC • IFRS) • Trésorerie & Fiscalité",
+        summary: "Suite comptable complète 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) : Multi-référentiels (TN SCE millimes DT, FR PCG 2025/FEC 18 col. EUR, IFRS, Trésorerie), 10 modules complets, saisie 100% clavier, lettrage & écarts de change, balance âgée WhatsApp, rapprochement bancaire PDF, TEJ/Employeur/TEIF 1.8.8, Liasse F6001–F6006, SIG/CAF, exports Excel .xlsx & PDF, analytique/budgets, immobilisations, clôture N→N+1 SHA-256, GED/PWA & .comptabackup AES-256.",
         features: [
-          "Calculs exacts en Dinars (DT) et millimes sans erreur d'arrondi",
-          "TVA, retenue à la source (3% / 10%), timbre fiscal & XML TEIF 1.8.8",
-          "Grand livre, balances, Clôture Z & export comptable CSV + ZIP"
+          "Multi-normes : TN SCE 1997 (DT millimes), FR PCG 2025 (EUR centimes), IFRS (IAS 21) & Trésorerie",
+          "Saisie 100% clavier, mapping SCE↔PCG↔IFRS, lettrage & écarts de change (756/656, 766/666), Balance Âgée WhatsApp",
+          "Pack TN (Mensuelle, RAS/TEJ XML, Employeur 1–7, TEIF 1.8.8) & Pack FR (FEC 18 col. DGFiP + validateur, CA3)",
+          "Liasse F6001–F6006, PCG+SIG/CAF, Excel .xlsx, Analytique/Budgets, Immos, Clôture N→N+1, GED/PWA & AES-256"
         ],
-        modalSpecs: [],
-        offer: "Être informé de la sortie",
-        downloadUrl: null,
+        modalSpecs: [
+          { title: "01. Multi-Référentiels & Mapping", desc: "Plans complets TN_SCE (FR/AR), FR_PCG 2025, INT_IFRS, SIMPLE_CASH et import CSV/JSON (SYSCOHADA/CGNC/SCF) avec balance convertie multi-devises." },
+          { title: "02. Saisie Haute Vitesse & Portefeuille Cabinet", desc: "Grille 100% clavier (F2/F4/F6/Ctrl+D/Ctrl+S), calculateur TVA TN/FR, modèles récurrents, contre-passation auto et suivi mensuel multi-dossiers." },
+          { title: "03. Tiers, Lettrage & Trésorerie 30/60/90j", desc: "Lettrage auto/manuel avec écarts de change (756/656 & 766/666), Balance Âgée + WhatsApp 0 DT, rapprochement CSV/OFX PDF et effets 413/403." },
+          { title: "04. Pack Fiscal Tunisie & Pack Fiscal France", desc: "TN : Déclaration Mensuelle, RAS QR + XML TEJ, Employeur Annexes 1–7, El Fatoora TEIF 1.8.8. FR : Export & Validateur FEC 18 col. DGFiP et TVA CA3." },
+          { title: "05. États Financiers, Excel .xlsx & Analytique", desc: "Grand Livre, Balance 6 col., Liasse TN F6001–F6006 + XML, Bilan/CR PCG + SIG/CAF, IFRS converti, exports .xlsx natifs, analytique et budgets." },
+          { title: "06. Immos, Clôture N→N+1, GED & Sécurité", desc: "Amortissements linéaire/dégressif, audit révision /100, clôture SHA-256 + À-Nouveaux N+1, GED/PWA, imports Sage/FEC/NovaSuite et .comptabackup AES-256." }
+        ],
+        offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (TN + FR + Trésorerie)",
+        downloadUrl: "https://github.com/ISK1DER/ComptaNova-Pro/releases/latest",
+        readmeUrl: "https://github.com/ISK1DER/ComptaNova-Pro#readme",
         hasBrochure: false
       },
       {
@@ -2159,14 +2168,14 @@
         isDirectDownload: true
       },
       finance: {
-        badge: "Solution Recommandée • Pôle Finance & Comptabilité • En développement",
-        title: "ComptaNova Pro & FactuNova Express",
-        desc: "Gestion précise en Dinars (DT) et millimes : TVA 7%/19%, retenue à la source 3%/10%, devis Multi-Options, facturation XML TEIF 1.8.8 El Fatoora et exports CSV + ZIP.",
+        badge: "Solution Recommandée • Pôle Finance (Disponible v1.0.0)",
+        title: "ComptaNova Pro v1.0.0 — Comptabilité Multi-Normes & Fiscalité",
+        desc: "100 % hors-ligne LAN (< 30 ms), TN SCE (millimes DT, TEJ, Employeur 1–7, TEIF 1.8.8, Liasse F6001–F6006), FR PCG 2025 (FEC 18 col. DGFiP, CA3, SIG/CAF), IFRS, Trésorerie 30/60/90j, Excel .xlsx, Clôture N→N+1 & .comptabackup AES-256.",
         appId: "comptanova",
         appName: "ComptaNova Pro",
         domainKey: "finance",
         domain: "Finance & Comptabilité",
-        isDirectDownload: false
+        isDirectDownload: true
       },
       commerce: {
         badge: "Solution Recommandée • Pôle Commerce & Retail • En développement",
