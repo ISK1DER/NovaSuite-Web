@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-25T15:16:29.307Z",
+    "generatedAt":  "2026-12-25T16:03:01.156Z",
     "apps":  [
                  {
                      "id":  "dentanova",
                      "name":  "DentaNova Pro",
-                     "version":  "v2.2.1",
+                     "version":  "v2.2.2",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -45,7 +45,7 @@
                  {
                      "id":  "mednova",
                      "name":  "MedNova Pro",
-                     "version":  "v2.1.1",
+                     "version":  "v2.1.2",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -85,7 +85,7 @@
                  {
                      "id":  "opticnova",
                      "name":  "OpticNova Pro",
-                     "version":  "v1.1.1",
+                     "version":  "v1.1.2",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -153,7 +153,7 @@
                  {
                      "id":  "edunova",
                      "name":  "EduNova Pro",
-                     "version":  "v1.1.1",
+                     "version":  "v1.1.2",
                      "domain":  "services",
                      "domainLabel":  "Services \u0026 Éducation",
                      "status":  "available",
