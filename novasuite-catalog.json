@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-25T20:47:58.189Z",
+    "generatedAt":  "2026-12-26T09:55:31.838Z",
     "apps":  [
                  {
                      "id":  "dentanova",
                      "name":  "DentaNova Pro",
-                     "version":  "v2.2.2",
+                     "version":  "v2.2.3",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -23,6 +23,7 @@
                      "hasBrochure":  true,
                      "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
                      "downloadUrl":  "https://github.com/ISK1DER/DentaNova-Pro/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/DentaNova-Pro/releases/latest/download/DentaNova-Pro-Setup-2.2.3.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/DentaNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#0f766e",
@@ -93,7 +94,7 @@
                  {
                      "id":  "comptanova",
                      "name":  "ComptaNova Pro",
-                     "version":  "v1.0.0",
+                     "version":  "v1.0.1",
                      "domain":  "finance",
                      "domainLabel":  "Finance \u0026 Comptabilité",
                      "status":  "available",
@@ -108,12 +109,13 @@
                                       "Pack TN (Mensuelle, RAS/TEJ XML, Employeur 1–7, TEIF 1.8.8) \u0026 Pack FR (FEC 18 col. DGFiP + validateur, CA3)",
                                       "Liasse F6001–F6006, PCG+SIG/CAF, Excel .xlsx, Analytique/Budgets, Immos, Clôture N→N+1, GED/PWA \u0026 AES-256"
                                   ],
-                     "hasBrochure":  false,
+                     "hasBrochure":  true,
                      "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (TN + FR + Trésorerie)",
                      "modalSpecs":  [
 
                                     ],
                      "downloadUrl":  "https://github.com/ISK1DER/ComptaNova-Pro/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/ComptaNova-Pro/releases/latest/download/ComptaNova-Pro-Setup-1.0.1.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/ComptaNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#1E3A8A",
@@ -180,35 +182,11 @@
                                     ]
                  },
                  {
-                     "id":  "chantinova",
-                     "name":  "ChantiNova BTP",
-                     "version":  "",
-                     "domain":  "immobilier",
-                     "domainLabel":  "Immobilier \u0026 BTP",
-                     "status":  "planned",
-                     "statusLabel":  "Planifié",
-                     "visible":  true,
-                     "featured":  false,
-                     "tagline":  "Devis quantitatifs, suivi dépenses chantier \u0026 situations de travaux",
-                     "summary":  "Chiffrez vos projets par lot, suivez les achats matériaux, les sous-traitants et éditez vos situations d’avancement en Dinars (DT).",
-                     "features":  [
-                                      "Devis quantitatifs \u0026 estimatifs par corps d’état",
-                                      "Suivi des dépenses matériaux \u0026 main-d’œuvre par chantier",
-                                      "Situations de travaux \u0026 décomptes financiers PDF"
-                                  ],
-                     "hasBrochure":  false,
-                     "downloadUrl":  null,
-                     "offer":  "Être informé de la sortie",
-                     "modalSpecs":  [
-
-                                    ]
-                 },
-                 {
                      "id":  "immonova",
                      "name":  "ImmoNova Pro",
                      "version":  "",
                      "domain":  "immobilier",
-                     "domainLabel":  "Immobilier \u0026 BTP",
+                     "domainLabel":  "Immobilier \u0026 Voyages",
                      "status":  "planned",
                      "statusLabel":  "Planifié",
                      "visible":  true,
@@ -230,7 +208,7 @@
                  {
                      "id":  "mednova",
                      "name":  "MedNova Pro",
-                     "version":  "v2.1.2",
+                     "version":  "v2.1.3",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -248,6 +226,7 @@
                      "hasBrochure":  true,
                      "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
                      "downloadUrl":  "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/MedNova-Pro/releases/latest/download/MedNova-Pro-Setup-2.1.3.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/MedNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#064E3B",
@@ -270,7 +249,7 @@
                  {
                      "id":  "opticnova",
                      "name":  "OpticNova Pro",
-                     "version":  "v1.1.2",
+                     "version":  "v1.1.3",
                      "domain":  "sante",
                      "domainLabel":  "Santé \u0026 Médical",
                      "status":  "available",
@@ -288,6 +267,7 @@
                      "hasBrochure":  true,
                      "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
                      "downloadUrl":  "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/OpticNova-Pro/releases/latest/download/OpticNova-Pro-Setup-1.1.3.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/OpticNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#1E1B4B",
@@ -310,35 +290,11 @@
                                     ]
                  },
                  {
-                     "id":  "autonova",
-                     "name":  "AutoNova Garage",
-                     "version":  "",
-                     "domain":  "services",
-                     "domainLabel":  "Services \u0026 Éducation",
-                     "status":  "planned",
-                     "statusLabel":  "Planifié",
-                     "visible":  true,
-                     "featured":  false,
-                     "tagline":  "Garages et centres auto : ordres de réparation, historique \u0026 pièces",
-                     "summary":  "Suivez l’historique complet par immatriculation, générez vos ordres de réparation et devis PDF, gérez les pièces détachées et prévenez le client par WhatsApp.",
-                     "features":  [
-                                      "Fiche véhicule par immatriculation, kilométrage \u0026 historique",
-                                      "Ordres de réparation, devis \u0026 factures pièces/main-d’œuvre",
-                                      "Notification WhatsApp 1 clic dès véhicule prêt (0 DT)"
-                                  ],
-                     "hasBrochure":  false,
-                     "downloadUrl":  null,
-                     "offer":  "Être informé de la sortie",
-                     "modalSpecs":  [
-
-                                    ]
-                 },
-                 {
                      "id":  "edunova",
                      "name":  "EduNova Pro",
-                     "version":  "v1.1.2",
+                     "version":  "v1.1.3",
                      "domain":  "services",
-                     "domainLabel":  "Services \u0026 Éducation",
+                     "domainLabel":  "Mobilité \u0026 Éducation",
                      "status":  "available",
                      "statusLabel":  "Disponible • Windows 10/11 x64",
                      "visible":  true,
@@ -354,6 +310,7 @@
                      "hasBrochure":  true,
                      "offer":  "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel \u0026 À vie)",
                      "downloadUrl":  "https://github.com/ISK1DER/EduNova-School/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/EduNova-School/releases/latest/download/EduNova-School-Setup-1.1.3.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/EduNova-School#readme",
                      "branding":  {
                                       "primary":  "#1E3A8A",
@@ -370,6 +327,90 @@
                                         "Bilingue FR/AR RTL",
                                         "Mode Sombre"
                                     ]
+                 },
+                 {
+                     "id":  "voyagenova-pro",
+                     "name":  "VoyageNova Pro",
+                     "version":  "",
+                     "domain":  "immobilier",
+                     "domainLabel":  "Immobilier \u0026 Voyages",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Agences de Voyages, Billetterie, Omra \u0026 Hajj • 100% Tunisie (Rooming List • Vouchers • TEIF 1.8.8)",
+                     "summary":  "Pilotez vos groupes Omra \u0026 Hajj (passeports/visas, Rooming List La Mecque/Médine, badges pèlerins PDF, paiements par tranches DT) et votre agence de voyages (billetterie, hôtels, Vouchers PDF, TVA sur marge, XML TEIF 1.8.8, commissions \u0026 rappels WhatsApp 0 DT).",
+                     "features":  [
+                                      "Module Omra \u0026 Hajj : groupes, passeports/visas (alertes expiration), Rooming List (Quad/Triple/Double) \u0026 badges pèlerins PDF",
+                                      "Billetterie aérienne, hôtels, voyages organisés, Vouchers PDF \u0026 suivi fournisseurs/compagnies",
+                                      "Paiements par tranches DT, TVA sur marge, Timbre, XML TEIF 1.8.8 \u0026 rappels départs WhatsApp (0 DT)"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ],
+                     "branding":  {
+                                      "primary":  "#065F46",
+                                      "accent":  "#D97706"
+                                  }
+                 },
+                 {
+                     "id":  "rentnova-pro",
+                     "name":  "RentNova Pro",
+                     "version":  "",
+                     "domain":  "services",
+                     "domainLabel":  "Mobilité \u0026 Éducation",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Agences de Location de Voitures \u0026 Flottes • Planning Temps Réel, État des Lieux Photo PWA \u0026 Rentabilité",
+                     "summary":  "Planning flotte visuel temps réel (réservations, prolongations 1-clic, liste noire), contrats FR/AR + état des lieux photo PWA (/pwa) avec scan CIN/Permis, gestion cautions/contraventions, alertes entretien/leasing et facturation TVA 19 % + TEIF 1.8.8.",
+                     "features":  [
+                                      "Planning flotte visuel temps réel : disponibilités, réservations, prolongations 1-clic \u0026 liste noire clients",
+                                      "Contrats location PDF (FR/AR), scan CIN/Permis, état des lieux photo PWA (/pwa), cautions \u0026 contraventions",
+                                      "Alertes vidange/assurance/vignette/visite technique/leasing, TVA 19 % + TEIF 1.8.8 \u0026 bénéfice net par véhicule"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ],
+                     "branding":  {
+                                      "primary":  "#1E1B4B",
+                                      "accent":  "#4F46E5"
+                                  }
+                 },
+                 {
+                     "id":  "drivenova-pro",
+                     "name":  "DriveNova Pro",
+                     "version":  "",
+                     "domain":  "services",
+                     "domainLabel":  "Mobilité \u0026 Éducation",
+                     "status":  "planned",
+                     "statusLabel":  "Planifié",
+                     "visible":  true,
+                     "featured":  false,
+                     "tagline":  "Auto-Écoles : Dossiers Candidats, Planning Moniteurs/Voitures, Examens ATTT \u0026 Caisse DT",
+                     "summary":  "Gérez vos dossiers candidats (permis B, A, C, D..., CIN, visite médicale, carnet de conduite numérique), le planning moniteurs/véhicules, les convocations \u0026 taux de réussite ATTT, les paiements par tranches DT, rappels WhatsApp (0 DT) et Clôture Z.",
+                     "features":  [
+                                      "Dossiers candidats (B, A, C, D...), pièces administratives, heures de Code/Conduite \u0026 carnet numérique",
+                                      "Planning visuel moniteurs/véhicules, listes \u0026 convocations examens ATTT et taux de réussite",
+                                      "Paiements par tranches DT, reçus PDF, impayés, rappels séances/examens WhatsApp (0 DT) \u0026 Clôture Z"
+                                  ],
+                     "hasBrochure":  false,
+                     "downloadUrl":  null,
+                     "offer":  "Être informé de la sortie",
+                     "modalSpecs":  [
+
+                                    ],
+                     "branding":  {
+                                      "primary":  "#0F172A",
+                                      "accent":  "#0284C7"
+                                  }
                  }
              ]
 }

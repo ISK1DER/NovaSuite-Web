@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NovaSuite — Éditeur de Logiciels Métiers Multi-Domaines en Tunisie</title>
-  <meta name="description" content="NovaSuite conçoit une gamme complète de logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : Santé (DentaNova Pro v2.2.0, MedNova Pro v2.1.0, OpticNova Pro v1.1.0), Services & Éducation (EduNova Pro v1.1.0), Finance, Commerce et Immobilier." />
+  <meta name="description" content="NovaSuite conçoit une gamme complète de logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : Santé, Finance Multi-Normes, Commerce, Immobilier & Voyages, Mobilité & Éducation." />
   <link rel="canonical" href="https://novasuite-apps.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="NovaSuite" />
   <meta property="og:url" content="https://novasuite-apps.com/" />
   <meta property="og:title" content="NovaSuite — Éditeur de Logiciels Métiers Multi-Domaines en Tunisie" />
-  <meta property="og:description" content="Logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : DentaNova Pro v2.2.0, MedNova Pro v2.1.0, OpticNova Pro v1.1.0, EduNova Pro v1.1.0, Finance, Commerce & Immobilier." />
+  <meta property="og:description" content="Logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : Santé, Finance Multi-Normes, Commerce, Immobilier & Voyages, Mobilité & Éducation." />
 
   <!-- Favicon SVG Haute Définition (Grille Modulaire 3 Carrés + Étoile Polaire NovaSuite) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='nsBg' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230B173D'/%3E%3Cstop offset='52%25' stop-color='%230B3B4E'/%3E%3Cstop offset='100%25' stop-color='%230D9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23nsBg)'/%3E%3Crect x='11' y='11' width='17' height='17' rx='4.5' stroke='%235EEAD4' stroke-width='3.6' fill='none'/%3E%3Crect x='36' y='11' width='17' height='17' rx='4.5' stroke='%237DD3FC' stroke-width='3.6' fill='none'/%3E%3Crect x='11' y='36' width='17' height='17' rx='4.5' stroke='%23FBBF24' stroke-width='3.6' fill='none'/%3E%3Cpath d='M44.5 34.5C44.5 41.2 46.8 43.5 53.5 43.5C46.8 43.5 44.5 45.8 44.5 52.5C44.5 45.8 42.2 43.5 35.5 43.5C42.2 43.5 44.5 41.2 44.5 34.5Z' fill='%23FFFFFF'/%3E%3Ccircle cx='51.5' cy='35.5' r='2' fill='%235EEAD4'/%3E%3C/svg%3E" />
@@ -290,8 +290,8 @@
         <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-cobalt-600/30 text-sky-300 border border-sky-400/30">
           Écosystème NovaSuite • 6 Pôles Métiers
         </span>
-        <span class="text-slate-200">
-          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier, Services) • <strong>5 Disponibles :</strong> DentaNova Pro v2.2.2, MedNova Pro v2.1.2, OpticNova Pro v1.1.2, EduNova Pro v1.1.2 &amp; ComptaNova Pro v1.0.0 (Essai 30j gratuit).
+        <span id="top-banner-summary" class="text-slate-200">
+          <strong>13 solutions</strong> (Santé, Finance, Commerce, Immobilier &amp; Voyages, Mobilité &amp; Éducation) • Chargement des versions synchronisées...
         </span>
       </div>
       <div class="flex items-center gap-3 text-slate-300 shrink-0">
@@ -354,7 +354,7 @@
               <div class="bg-white rounded-3xl shadow-2xl border border-slate-200/90 p-5">
                 <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 px-2">
                   <span class="text-xs font-bold uppercase tracking-wider text-ink-400">Sélectionnez une catégorie métier</span>
-                  <a href="#catalogue" onclick="navigateToDomain('all')" class="text-xs font-bold text-cobalt-600 hover:underline">Voir tout le catalogue (13) &rarr;</a>
+                  <a href="#catalogue" onclick="navigateToDomain('all')" class="text-xs font-bold text-cobalt-600 hover:underline">Voir tout le catalogue (<span data-domain-count="all">13</span>) &rarr;</a>
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                   <a href="#catalogue" onclick="navigateToDomain('sante')" class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-sante-50/60 hover:bg-sante-50 border border-sante-100/80 transition-colors group/item">
@@ -364,22 +364,22 @@
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-sante-700">1. Santé &amp; Médical</p>
-                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">3 Dispo</span>
+                        <span data-mega-badge="sante" class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full whitespace-nowrap">3 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro v2.2.0, MedNova Pro v2.1.0, OpticNova Pro v1.1.0</p>
+                      <p data-mega-apps="sante" class="text-xs text-ink-500 mt-0.5 leading-relaxed">DentaNova Pro, MedNova Pro, OpticNova Pro</p>
                     </div>
                   </a>
 
-                  <a href="#catalogue" onclick="navigateToDomain('finance')" class="flex items-start gap-3.5 p-3.5 rounded-2xl hover:bg-cobalt-50/80 border border-transparent hover:border-cobalt-100 transition-colors group/item">
-                    <div class="w-10 h-10 rounded-xl bg-cobalt-100 text-cobalt-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <a href="#catalogue" onclick="navigateToDomain('finance')" class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-cobalt-50/60 hover:bg-cobalt-50 border border-cobalt-100/80 transition-colors group/item">
+                    <div class="w-10 h-10 rounded-xl bg-cobalt-600 text-white flex items-center justify-center shrink-0 mt-0.5">
                       <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
                     </div>
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-cobalt-700">2. Finance &amp; Comptabilité</p>
-                        <span class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full">En dev</span>
+                        <span data-mega-badge="finance" class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full whitespace-nowrap">1 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">ComptaNova Pro, FactuNova Express, PaieNova RH</p>
+                      <p data-mega-apps="finance" class="text-xs text-ink-500 mt-0.5 leading-relaxed">ComptaNova Pro, FactuNova Express, PaieNova RH</p>
                     </div>
                   </a>
 
@@ -390,9 +390,9 @@
                     <div>
                       <div class="flex items-center gap-2">
                         <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-gold-700">3. Commerce &amp; Retail</p>
-                        <span class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full">En dev</span>
+                        <span data-mega-badge="commerce" class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full whitespace-nowrap">En dev</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">StockNova Pro (Multi-Dépôts), CaisseNova POS</p>
+                      <p data-mega-apps="commerce" class="text-xs text-ink-500 mt-0.5 leading-relaxed">StockNova Pro (Multi-Dépôts), CaisseNova POS</p>
                     </div>
                   </a>
 
@@ -402,10 +402,10 @@
                     </div>
                     <div>
                       <div class="flex items-center gap-2">
-                        <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-immo-700">4. Immobilier &amp; BTP</p>
-                        <span class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full">Planifié</span>
+                        <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-immo-700">4. Immobilier &amp; Voyages</p>
+                        <span data-mega-badge="immobilier" class="text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full whitespace-nowrap">Planifié</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">ImmoNova Pro (Agences &amp; Syndic), ChantiNova BTP</p>
+                      <p data-mega-apps="immobilier" class="text-xs text-ink-500 mt-0.5 leading-relaxed">ImmoNova Pro, VoyageNova Pro (Omra &amp; Hajj)</p>
                     </div>
                   </a>
 
@@ -415,10 +415,10 @@
                     </div>
                     <div>
                       <div class="flex items-center gap-2">
-                        <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-services-700">5. Services, Juridique &amp; Éducation</p>
-                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">1 Dispo</span>
+                        <p class="font-display font-bold text-sm text-ink-900 group-hover/item:text-services-700">5. Mobilité &amp; Éducation</p>
+                        <span data-mega-badge="services" class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full whitespace-nowrap">1 Dispo</span>
                       </div>
-                      <p class="text-xs text-ink-500 mt-0.5 leading-relaxed">EduNova Pro v1.1.0, CabiNova Legal, AutoNova Garage</p>
+                      <p data-mega-apps="services" class="text-xs text-ink-500 mt-0.5 leading-relaxed">EduNova Pro, RentNova Pro, DriveNova Pro</p>
                     </div>
                   </a>
 
@@ -436,16 +436,19 @@
             </div>
           </div>
 
-          <a href="#poles-metiers" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors">6 Pôles Métiers</a>
-          <a href="#produit-phare" class="text-sm font-medium text-ink-600 hover:text-sante-700 transition-colors">Produits Phares</a>
-          <a href="#assistant" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors">Assistant Choix</a>
-          <a href="#socle-commun" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors">Architecture</a>
+          <button type="button" onclick="navigateToAvailableApps()" class="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-700 hover:text-emerald-800 transition-colors whitespace-nowrap">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+            <span id="nav-available-label">Logiciels Dispo (5)</span>
+          </button>
+          <a href="#poles-metiers" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors whitespace-nowrap">6 Pôles Métiers</a>
+          <a href="#assistant" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors whitespace-nowrap">Assistant Choix</a>
+          <a href="#socle-commun" class="text-sm font-medium text-ink-600 hover:text-cobalt-600 transition-colors whitespace-nowrap">Architecture</a>
         </nav>
 
         <!-- Actions Droite -->
         <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
-          <a href="#catalogue" onclick="navigateToDomain('all')" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-surface hover:bg-slate-100 text-ink-800 border border-slate-200 text-xs font-bold transition-colors">
-            <span>Catalogue (13)</span>
+          <a href="#catalogue" onclick="navigateToDomain('all')" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-surface hover:bg-slate-100 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
+            <span>Catalogue (<span data-domain-count="all">13</span>)</span>
           </a>
 
           <a href="https://wa.me/21623646943?text=Bonjour%20NovaSuite%2C%20je%20souhaite%20découvrir%20vos%20solutions%20logicielles." data-wa-link data-wa-text="Bonjour NovaSuite, je souhaite découvrir vos solutions logicielles." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm shadow-emerald-600/20 transition-all duration-200 hover:-translate-y-0.5 btn-shimmer">
@@ -480,10 +483,10 @@
           <span class="w-2.5 h-2.5 rounded-full bg-gold-600 shrink-0"></span> <span>3. Commerce &amp; Retail</span>
         </a>
         <a href="#catalogue" onclick="navigateToDomain('immobilier'); closeMobileMenu()" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold text-immo-700 bg-immo-50/80 border border-immo-100">
-          <span class="w-2.5 h-2.5 rounded-full bg-immo-600 shrink-0"></span> <span>4. Immobilier &amp; BTP</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-immo-600 shrink-0"></span> <span>4. Immobilier &amp; Voyages</span>
         </a>
         <a href="#catalogue" onclick="navigateToDomain('services'); closeMobileMenu()" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold text-services-700 bg-services-50/80 border border-services-100">
-          <span class="w-2.5 h-2.5 rounded-full bg-services-600 shrink-0"></span> <span>5. Services &amp; Éducation</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-services-600 shrink-0"></span> <span>5. Mobilité &amp; Éducation</span>
         </a>
         <a href="#sur-mesure" onclick="closeMobileMenu()" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-semibold text-ink-800 bg-slate-100 border border-slate-200/80">
           <span class="w-2.5 h-2.5 rounded-full bg-ink-900 shrink-0"></span> <span>6. Sur-Mesure &amp; Intégration</span>
@@ -491,10 +494,10 @@
       </div>
 
       <div class="pt-3 border-t border-slate-100 flex flex-col gap-1">
-        <a href="#poles-metiers" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Architecture des 6 Pôles</a>
-        <a href="#produit-phare" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-sante-700 hover:bg-sante-50">Produits Phares (4 Disponibles)</a>
+        <button type="button" onclick="navigateToAvailableApps(); closeMobileMenu()" class="text-left px-3 py-3 rounded-xl text-sm font-bold text-emerald-700 hover:bg-emerald-50" id="mobile-available-label">Logiciels Dispo (5)</button>
+        <a href="#poles-metiers" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">6 Pôles Métiers</a>
         <a href="#assistant" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Assistant Choix Logiciel</a>
-        <a href="#socle-commun" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Socle Technologique Commun</a>
+        <a href="#socle-commun" onclick="closeMobileMenu()" class="px-3 py-3 rounded-xl text-sm font-semibold text-ink-700 hover:bg-surface">Architecture</a>
         <a href="https://wa.me/21623646943?text=Bonjour%20NovaSuite%2C%20je%20souhaite%20découvrir%20vos%20logiciels%20métiers." data-wa-link data-wa-text="Bonjour NovaSuite, je souhaite découvrir vos logiciels métiers." target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl mt-3 shadow-md">
           <span>WhatsApp Direct : <span data-phone-display>+216 23 646 943</span></span>
         </a>
@@ -514,33 +517,33 @@
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
 
-        <!-- Colonne Gauche : Vision Multi-Domaines NovaSuite -->
+        <!-- Colonne Gauche : Vision Multi-Domaines NovaSuite (100% dynamique) -->
         <div class="lg:col-span-6 min-w-0 text-center lg:text-left flex flex-col justify-between reveal-up">
           <div>
             <div class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-white border border-slate-200/90 shadow-sm text-ink-800 text-xs sm:text-sm font-semibold mb-5 max-w-full">
               <span class="flex h-2 w-2 rounded-full bg-cobalt-600 shrink-0"></span>
-              <span class="truncate">Éditeur Multi-Sectoriel • Santé • Finance • Commerce • Immobilier • Services</span>
+              <span class="truncate">Éditeur Multi-Sectoriel • Santé • Finance • Commerce • Immobilier &amp; Voyages • Mobilité &amp; Éducation</span>
             </div>
 
             <h1 class="font-display font-extrabold hero-fluid-title text-ink-900 tracking-tight mb-5">
               Une suite unifiée de <span class="text-transparent bg-clip-text bg-gradient-to-r from-cobalt-700 via-sante-600 to-petrol-900">logiciels métiers souverains</span> pour chaque secteur.
             </h1>
 
-            <p class="text-sm sm:text-base lg:text-[17px] text-ink-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-7">
-              <strong>NovaSuite</strong> conçoit des applications Windows 10/11 ultra-rapides (<strong>&lt; 30 ms</strong> en réseau local LAN), 100 % fonctionnelles sans Internet et conformes aux normes tunisiennes (<strong>DT, CNAM, El Fatoora TEIF 1.8.8</strong>). Découvrez nos 4 logiciels déjà disponibles : <strong>DentaNova Pro v2.2.0</strong>, <strong>MedNova Pro v2.1.0</strong>, <strong>OpticNova Pro v1.1.0</strong> et <strong>EduNova Pro v1.1.0</strong>.
+            <p id="hero-subtitle-dynamic" class="text-sm sm:text-base lg:text-[17px] text-ink-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-7">
+              <strong>NovaSuite</strong> conçoit des applications Windows 10/11 ultra-rapides (<strong>&lt; 30 ms</strong> en réseau local LAN), 100 % fonctionnelles sans Internet et conformes aux normes tunisiennes (<strong>DT, CNAM, El Fatoora TEIF 1.8.8</strong>). Découvrez nos <strong id="hero-available-count-text">5 logiciels déjà disponibles</strong>.
             </p>
 
             <!-- Boutons d'action équilibrés -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5 max-w-xl mx-auto lg:mx-0 mb-7">
-              <a href="#poles-metiers" class="w-full inline-flex items-center justify-center gap-2.5 bg-cobalt-600 hover:bg-cobalt-700 text-white font-semibold text-sm px-5 py-3.5 rounded-2xl shadow-lg shadow-cobalt-600/20 transition-all duration-200 hover:-translate-y-0.5 btn-shimmer">
+              <a href="#poles-metiers" class="w-full inline-flex items-center justify-center gap-2.5 bg-cobalt-600 hover:bg-cobalt-700 text-white font-semibold text-sm px-5 py-3.5 rounded-2xl shadow-lg shadow-cobalt-600/20 transition-all duration-200 hover:-translate-y-0.5 btn-shimmer whitespace-nowrap">
                 <span>Explorer les 6 Pôles Métiers</span>
                 <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
               </a>
 
-              <a href="#produit-phare" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-sante-50 text-ink-800 hover:text-sante-700 border border-slate-200 hover:border-sante-300 font-semibold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition-all duration-200 hover:-translate-y-0.5">
-                <span class="w-2 h-2 rounded-full bg-sante-600 shrink-0"></span>
-                <span>Découvrir nos 4 Logiciels Dispo</span>
-              </a>
+              <button type="button" onclick="navigateToAvailableApps()" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-emerald-50 text-ink-800 hover:text-emerald-700 border border-slate-200 hover:border-emerald-300 font-semibold text-sm px-5 py-3.5 rounded-2xl shadow-sm transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+                <span id="hero-cta-available">Découvrir nos 5 Logiciels Dispo</span>
+              </button>
             </div>
           </div>
 
@@ -553,13 +556,13 @@
               <p class="text-xs text-ink-600 mt-0.5">Catégories métiers dédiées</p>
             </div>
             <div>
-              <p class="font-display font-extrabold text-xl sm:text-2xl text-ink-900">
-                <span class="stat-counter" data-target="13" data-suffix=" Apps">13 Apps</span>
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-ink-900 whitespace-nowrap">
+                <span id="hero-stat-avail-total">5 Dispo / 13 Apps</span>
               </p>
-              <p class="text-xs text-ink-600 mt-0.5">Catalogue évolutif unifié</p>
+              <p class="text-xs text-ink-600 mt-0.5">Prêtes à télécharger</p>
             </div>
             <div>
-              <p class="font-display font-extrabold text-xl sm:text-2xl text-sante-700">
+              <p class="font-display font-extrabold text-xl sm:text-2xl text-sante-700 whitespace-nowrap">
                 <span class="stat-counter" data-target="30" data-prefix="< " data-suffix=" ms">&lt; 30 ms</span>
               </p>
               <p class="text-xs text-ink-600 mt-0.5">Moteur SQLite WAL &amp; LAN</p>
@@ -573,199 +576,32 @@
           </div>
         </div>
 
-        <!-- Colonne Droite : Aperçu Interactif Multi-Applications (Santé / Finance / Commerce) -->
+        <!-- Colonne Droite : Hub Interactif Multi-Applications NovaSuite (100% dynamique depuis novasuite-catalog.json) -->
         <div class="lg:col-span-6 min-w-0 flex flex-col justify-between reveal-up" style="transition-delay: 120ms;">
-          <div class="flex-1 flex flex-col rounded-3xl sm:rounded-[2rem] border border-slate-200/90 shadow-editorial overflow-hidden bg-white">
-            <!-- Barre de fenêtre avec sélecteur de pôle -->
-            <div class="bg-ink-900 px-4 sm:px-6 py-4 text-white flex flex-wrap items-center justify-between gap-3">
-              <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-                <span id="preview-window-title" class="text-xs font-bold text-slate-200 ml-2">NovaSuite Santé • DentaNova Pro v2.2.0</span>
+          <div id="hero-hub-card" class="flex-1 flex flex-col rounded-3xl sm:rounded-[2rem] border border-slate-200/90 shadow-editorial overflow-hidden bg-white">
+            <!-- Barre de fenêtre avec titre dynamique et onglets/pilules cliquables pour toutes les apps dispo -->
+            <div class="bg-ink-900 px-4 sm:px-5 py-3.5 text-white flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-400 shrink-0"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400 shrink-0"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+                  <span id="hero-hub-title" class="text-xs font-bold text-slate-200 ml-1.5 truncate">NovaSuite • 5 Logiciels Prêts à Télécharger</span>
+                </div>
+                <span id="hero-hub-counter" class="text-[10px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 px-2.5 py-0.5 rounded-full whitespace-nowrap shrink-0">
+                  Essai 30j • 0 DT
+                </span>
               </div>
 
-              <div class="flex items-center bg-white/10 p-1 rounded-xl text-xs font-semibold overflow-x-auto no-scrollbar" role="tablist" aria-label="Aperçu par pôle métier">
-                <button type="button" role="tab" aria-selected="true" onclick="switchHeroPreview('sante')" id="tab-preview-sante" class="px-3 py-1 rounded-lg bg-sante-600 text-white shadow-sm transition-all whitespace-nowrap">Santé</button>
-                <button type="button" role="tab" aria-selected="false" onclick="switchHeroPreview('finance')" id="tab-preview-finance" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white transition-all whitespace-nowrap">Finance</button>
-                <button type="button" role="tab" aria-selected="false" onclick="switchHeroPreview('commerce')" id="tab-preview-commerce" class="px-3 py-1 rounded-lg text-slate-300 hover:text-white transition-all whitespace-nowrap">Commerce</button>
-              </div>
+              <!-- Onglets / pilules générés dynamiquement pour toutes les apps disponibles -->
+              <div id="hero-hub-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="Sélectionner un logiciel disponible"></div>
             </div>
 
-            <!-- VUE 1 : PÔLE SANTÉ — DENTANOVA PRO v2.2.0 -->
-            <div id="hero-view-sante" class="flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4 panel-animate">
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <div class="flex items-start gap-3">
-                  <!-- Logo officiel DentaNova Pro -->
-                  <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sante-500 to-sante-700 p-2 flex items-center justify-center shadow-md shrink-0 border border-teal-300/30 mt-0.5">
-                    <svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                      <path d="M12.5 8.5C9.5 8.5 7.5 10.8 7.5 14C7.5 16.8 8.7 19.2 9.4 22.3C10 25 10.7 28 12.4 28C13.9 28 14.4 24.4 16 24.4C17.6 24.4 18.1 28 19.6 28C21.3 28 22 25 22.6 22.3C23.3 19.2 24.5 16.8 24.5 14C24.5 10.8 22.5 8.5 19.5 8.5C17.8 8.5 16.9 9.4 16 9.4C15.1 9.4 14.2 8.5 12.5 8.5Z" fill="#FFFFFF"/>
-                      <path d="M26.5 6.5C26.5 8.5 27.2 9.2 29.2 9.2C27.2 9.2 26.5 9.9 26.5 11.9C26.5 9.9 25.8 9.2 23.8 9.2C25.8 9.2 26.5 8.5 26.5 6.5Z" fill="#FBBF24"/>
-                    </svg>
-                  </div>
-                  <div>
-                    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-sante-700 bg-sante-50 border border-sante-100 px-2.5 py-1 rounded-full">
-                      Pôle 1 : Santé &amp; Médical • Disponible v2.2.0
-                    </span>
-                    <h3 class="font-display font-extrabold text-xl text-ink-900 mt-1">DentaNova <span class="text-gold-600">Pro</span> v2.2.0</h3>
-                  </div>
-                </div>
-                <button type="button" onclick="triggerDirectDownload('dentanova')" class="px-3.5 py-2 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold transition-colors">
-                  Télécharger (.exe)
-                </button>
-              </div>
+            <!-- Corps interactif rendu dynamiquement pour l'app sélectionnée -->
+            <div id="hero-hub-body" class="flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4"></div>
 
-              <!-- Ruban indicateurs temps réel -->
-              <div class="grid grid-cols-3 gap-2.5 bg-petrol-950 text-white rounded-2xl p-3.5">
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-teal-300 font-bold">Recherche FTS5</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">&lt; 30 ms</p>
-                  <p class="text-[10px] text-slate-300">50 000+ patients</p>
-                </div>
-                <div class="border-x border-white/10 px-2.5">
-                  <p class="text-[10px] uppercase tracking-wider text-gold-400 font-bold">Fiscalité &amp; CNAM</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">TEIF 1.8.8</p>
-                  <p class="text-[10px] text-slate-300">DCH &amp; DT/millimes</p>
-                </div>
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-sky-300 font-bold">TV &amp; Tablette</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">0 DT Inclus</p>
-                  <p class="text-[10px] text-slate-300">/tv vocal &amp; PWA</p>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-sante-700">Odontogramme &amp; 3D</p>
-                  <p class="text-[11px] text-ink-600 mt-1">5 faces FDI, Paro 6 sites, DICOM &amp; STL Chambre Noire.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-petrol-800">Ordonnances FR/AR</p>
-                  <p class="text-[11px] text-ink-600 mt-1">450+ DPM/PCT, alertes allergies &amp; QR signé Ed25519.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-emerald-700">Caisse &amp; Clôture Z</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Tranches, relances WhatsApp (0 DT) &amp; bénéfice net.</p>
-                </div>
-              </div>
-
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-sante-50/80 border border-sante-100 rounded-2xl px-4 py-3 text-xs">
-                <span class="font-semibold text-ink-800">Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic inclus</span>
-                <a href="#produit-phare" class="text-sante-700 font-bold underline underline-offset-4 hover:text-petrol-900 shrink-0">
-                  Fiche complète &amp; tarifs &rarr;
-                </a>
-              </div>
-            </div>
-
-            <!-- VUE 2 : PÔLE FINANCE — COMPTANOVA PRO -->
-            <div id="hero-view-finance" class="hidden flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4 panel-animate">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-cobalt-700 bg-cobalt-50 border border-cobalt-100 px-2.5 py-1 rounded-full">
-                    Pôle 2 : Finance &amp; Comptabilité • En développement
-                  </span>
-                  <h3 class="font-display font-extrabold text-xl text-ink-900 mt-1.5">ComptaNova Pro &amp; FactuNova</h3>
-                </div>
-                <button type="button" onclick="openWhatsAppModal('Finance & Comptabilité', 'ComptaNova Pro', 'notify')" class="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold transition-colors">
-                  Être informé
-                </button>
-              </div>
-
-              <div class="grid grid-cols-3 gap-2.5 bg-ink-900 text-white rounded-2xl p-3.5">
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-sky-300 font-bold">Précision Devise</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">DT &amp; Millimes</p>
-                  <p class="text-[10px] text-slate-300">Zéro écart d'arrondi</p>
-                </div>
-                <div class="border-x border-white/10 px-2.5">
-                  <p class="text-[10px] uppercase tracking-wider text-gold-400 font-bold">Déclarations</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">TVA &amp; RAS</p>
-                  <p class="text-[10px] text-slate-300">Taux 3 % / 10 %</p>
-                </div>
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-teal-300 font-bold">El Fatoora</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">TEIF 1.8.8</p>
-                  <p class="text-[10px] text-slate-300">Export XML &amp; ZIP</p>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-cobalt-700">Devis Multi-Options</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Conversion Devis &rarr; BL &rarr; Facture en 1 clic.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-ink-900">Grand Livre &amp; Balances</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Journaux achats, ventes, banque, caisse &amp; avoirs.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-emerald-700">Clôture Z &amp; Audit</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Contrôle de trésorerie et export comptable CSV.</p>
-                </div>
-              </div>
-
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-cobalt-50/80 border border-cobalt-100 rounded-2xl px-4 py-3 text-xs">
-                <span class="font-semibold text-ink-800">Feuille de route NovaSuite • Inscrivez-vous pour être informé dès la sortie</span>
-                <button type="button" onclick="navigateToDomain('finance'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-cobalt-700 font-bold underline underline-offset-4 shrink-0">
-                  Voir les 3 apps Finance &rarr;
-                </button>
-              </div>
-            </div>
-
-            <!-- VUE 3 : PÔLE COMMERCE — STOCKNOVA PRO -->
-            <div id="hero-view-commerce" class="hidden flex-1 p-5 sm:p-6 flex flex-col justify-between gap-4 panel-animate">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-gold-700 bg-gold-50 border border-gold-100 px-2.5 py-1 rounded-full">
-                    Pôle 3 : Commerce &amp; Retail • En développement
-                  </span>
-                  <h3 class="font-display font-extrabold text-xl text-ink-900 mt-1.5">StockNova Pro &amp; CaisseNova POS</h3>
-                </div>
-                <button type="button" onclick="openWhatsAppModal('Commerce & Retail', 'StockNova Pro', 'notify')" class="px-3.5 py-2 rounded-xl bg-gold-600 hover:bg-gold-700 text-white text-xs font-bold transition-colors">
-                  Être informé
-                </button>
-              </div>
-
-              <div class="grid grid-cols-3 gap-2.5 bg-ink-900 text-white rounded-2xl p-3.5">
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-gold-400 font-bold">Comptoir POS</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">&lt; 30 ms</p>
-                  <p class="text-[10px] text-slate-300">Zéro latence tactile</p>
-                </div>
-                <div class="border-x border-white/10 px-2.5">
-                  <p class="text-[10px] uppercase tracking-wider text-teal-300 font-bold">Traçabilité</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">Lots &amp; Dépôts</p>
-                  <p class="text-[10px] text-slate-300">Alertes péremption</p>
-                </div>
-                <div>
-                  <p class="text-[10px] uppercase tracking-wider text-sky-300 font-bold">Continuité</p>
-                  <p class="font-display font-extrabold text-sm sm:text-base mt-0.5">100 % LAN</p>
-                  <p class="text-[10px] text-slate-300">Sans coupure Internet</p>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-gold-700">Multi-Dépôts &amp; Lots</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Traçabilité lots, péremptions et alertes seuil minimum.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-ink-900">Caisse Tactile LAN</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Encaissement &lt; 30 ms, codes-barres et Clôture Z.</p>
-                </div>
-                <div class="bg-surface p-3.5 rounded-2xl border border-slate-100">
-                  <p class="text-xs font-bold text-emerald-700">Relances WhatsApp</p>
-                  <p class="text-[11px] text-ink-600 mt-1">Bons de livraison, devis et rappels d'échéances en 1 clic.</p>
-                </div>
-              </div>
-
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-gold-50/80 border border-gold-100 rounded-2xl px-4 py-3 text-xs">
-                <span class="font-semibold text-ink-800">Feuille de route NovaSuite • Inscrivez-vous pour être informé dès la sortie</span>
-                <button type="button" onclick="navigateToDomain('commerce'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-gold-700 font-bold underline underline-offset-4 shrink-0">
-                  Voir les apps Commerce &rarr;
-                </button>
-              </div>
-            </div>
+            <!-- Pied de carte Multi-Apps : badges cliquables de TOUTES les apps disponibles -->
+            <div id="hero-hub-footer" class="bg-surface/90 border-t border-slate-200/80 px-4 sm:px-5 py-3 flex flex-wrap items-center gap-2"></div>
           </div>
 
           <!-- Bandeau d'architecture souveraine intégré sous la fenêtre d'aperçu -->
@@ -805,39 +641,39 @@
         <button type="button" onclick="navigateToDomain('sante'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border-2 border-sante-500/30 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-sante-600 text-white flex items-center justify-center shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-sante-600 text-white flex items-center justify-center shadow-sm shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
               </div>
-              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">3 Disponibles (DentaNova, MedNova &amp; OpticNova)</span>
+              <span data-pole-badge="sante" class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full whitespace-nowrap">3 Dispo</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-sante-700 transition-colors">1. Santé &amp; Médical</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
               Dossiers cliniques FTS5 (&lt; 30 ms), 8 Packs Spécialités, imagerie 2D/3D DICOM &amp; STL, ordonnances FR/AR (450+ DPM/PCT), CNAM 24 APCI et Écran TV salle d'attente.
             </p>
           </div>
-          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-sante-700">
-            <span>DentaNova Pro v2.2.0, MedNova Pro v2.1.0, OpticNova v1.1.0</span>
-            <span>Explorer &rarr;</span>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-bold text-sante-700">
+            <span data-pole-apps="sante" class="truncate">DentaNova Pro, MedNova Pro, OpticNova Pro</span>
+            <span class="whitespace-nowrap shrink-0">Explorer &rarr;</span>
           </div>
         </button>
 
         <!-- Pôle 2 : Finance & Comptabilité -->
-        <button type="button" onclick="navigateToDomain('finance'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border border-slate-200/90 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 60ms;">
+        <button type="button" onclick="navigateToDomain('finance'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border-2 border-cobalt-600/30 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 60ms;">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-cobalt-50 text-cobalt-700 border border-cobalt-100 flex items-center justify-center">
+              <div class="w-12 h-12 rounded-2xl bg-cobalt-600 text-white flex items-center justify-center shadow-sm shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
               </div>
-              <span class="text-[11px] font-semibold bg-cobalt-50 text-cobalt-700 px-3 py-1 rounded-full">3 Applications</span>
+              <span data-pole-badge="finance" class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full whitespace-nowrap">1 Dispo</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-cobalt-700 transition-colors">2. Finance &amp; Comptabilité</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
-              Comptabilité générale en DT &amp; millimes, TVA 7%/19%, retenue à la source 3%/10%, facturation XML TEIF 1.8.8 El Fatoora et paie CNSS.
+              Comptabilité <strong>Multi-Normes (SCE TN, PCG FR/FEC, IFRS)</strong>, TVA, RAS/TEJ, El Fatoora TEIF 1.8.8, Liasse F6001–F6006 et Paie CNSS.
             </p>
           </div>
-          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-cobalt-700">
-            <span>ComptaNova, FactuNova, PaieNova</span>
-            <span>Explorer &rarr;</span>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-bold text-cobalt-700">
+            <span data-pole-apps="finance" class="truncate">ComptaNova Pro, FactuNova Express, PaieNova RH</span>
+            <span class="whitespace-nowrap shrink-0">Explorer &rarr;</span>
           </div>
         </button>
 
@@ -845,59 +681,59 @@
         <button type="button" onclick="navigateToDomain('commerce'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border border-slate-200/90 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 120ms;">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-gold-50 text-gold-700 border border-gold-100 flex items-center justify-center">
+              <div class="w-12 h-12 rounded-2xl bg-gold-50 text-gold-700 border border-gold-100 flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
               </div>
-              <span class="text-[11px] font-semibold bg-gold-50 text-gold-700 px-3 py-1 rounded-full">2 Applications</span>
+              <span data-pole-badge="commerce" class="text-[11px] font-semibold bg-gold-50 text-gold-700 px-3 py-1 rounded-full whitespace-nowrap">2 Applications</span>
             </div>
             <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-gold-700 transition-colors">3. Commerce &amp; Retail</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
               Gestion commerciale multi-dépôts, traçabilité des lots et dates de péremption, encaissement tactile POS ultra-rapide et Clôture Z.
             </p>
           </div>
-          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-gold-700">
-            <span>StockNova Pro, CaisseNova POS</span>
-            <span>Explorer &rarr;</span>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-bold text-gold-700">
+            <span data-pole-apps="commerce" class="truncate">StockNova Pro, CaisseNova POS</span>
+            <span class="whitespace-nowrap shrink-0">Explorer &rarr;</span>
           </div>
         </button>
 
-        <!-- Pôle 4 : Immobilier & BTP -->
+        <!-- Pôle 4 : Immobilier & Voyages -->
         <button type="button" onclick="navigateToDomain('immobilier'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border border-slate-200/90 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 180ms;">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-immo-50 text-immo-700 border border-immo-100 flex items-center justify-center">
+              <div class="w-12 h-12 rounded-2xl bg-immo-50 text-immo-700 border border-immo-100 flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
               </div>
-              <span class="text-[11px] font-semibold bg-immo-50 text-immo-700 px-3 py-1 rounded-full">2 Applications</span>
+              <span data-pole-badge="immobilier" class="text-[11px] font-semibold bg-immo-50 text-immo-700 px-3 py-1 rounded-full whitespace-nowrap">2 Applications</span>
             </div>
-            <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-immo-700 transition-colors">4. Immobilier &amp; BTP</h3>
+            <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-immo-700 transition-colors">4. Immobilier &amp; Voyages</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
-              Portefeuilles de biens, mandats, quittances de loyer PDF, charges syndic, devis quantitatifs par lot et suivi financier des chantiers.
+              Agences immobilières &amp; syndic (quittances PDF, impayés), et agences de voyages, billetterie, Omra &amp; Hajj (Rooming List, visas, vouchers PDF).
             </p>
           </div>
-          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-immo-700">
-            <span>ImmoNova Pro, ChantiNova BTP</span>
-            <span>Explorer &rarr;</span>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-bold text-immo-700">
+            <span data-pole-apps="immobilier" class="truncate">ImmoNova Pro, VoyageNova Pro</span>
+            <span class="whitespace-nowrap shrink-0">Explorer &rarr;</span>
           </div>
         </button>
 
-        <!-- Pôle 5 : Services, Juridique & Éducation -->
+        <!-- Pôle 5 : Mobilité & Éducation -->
         <button type="button" onclick="navigateToDomain('services'); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'})" class="text-left bg-white rounded-3xl p-6 border-2 border-services-600/30 shadow-editorial hover:shadow-editorial-hover hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between reveal-up group" style="transition-delay: 240ms;">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <div class="w-12 h-12 rounded-2xl bg-services-600 text-white flex items-center justify-center shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-services-600 text-white flex items-center justify-center shadow-sm shrink-0">
                 <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
               </div>
-              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">1 Disponible (EduNova Pro)</span>
+              <span data-pole-badge="services" class="text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full whitespace-nowrap">1 Dispo</span>
             </div>
-            <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-services-700 transition-colors">5. Services, Juridique &amp; Éducation</h3>
+            <h3 class="font-display font-extrabold text-lg text-ink-900 group-hover:text-services-700 transition-colors">5. Mobilité &amp; Éducation</h3>
             <p class="text-xs sm:text-sm text-ink-600 mt-2 leading-relaxed">
-              Gestion scolaire &amp; crèches (EduNova Pro v1.1.0), dossiers d'affaires pour avocats et ordres de réparation garages automobiles.
+              Établissements scolaires &amp; formations (EduNova Pro), agences de location de voitures &amp; flottes (RentNova Pro) et auto-écoles ATTT (DriveNova Pro).
             </p>
           </div>
-          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-services-700">
-            <span>EduNova Pro v1.1.0, CabiNova, AutoNova</span>
-            <span>Explorer &rarr;</span>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between gap-2 text-xs font-bold text-services-700">
+            <span data-pole-apps="services" class="truncate">EduNova Pro, RentNova Pro, DriveNova Pro</span>
+            <span class="whitespace-nowrap shrink-0">Explorer &rarr;</span>
           </div>
         </button>
 
@@ -956,8 +792,8 @@
 
           <select id="status-filter" onchange="renderCatalog()" aria-label="Filtrer par statut" class="w-full sm:w-auto px-4 py-3 rounded-2xl bg-white border border-slate-200 text-sm font-semibold text-ink-800 shadow-sm focus:outline-none focus:ring-2 focus:ring-cobalt-600">
             <option value="all" id="opt-status-all">Tous les statuts (13)</option>
-            <option value="available" id="opt-status-available">Disponible maintenant (4)</option>
-            <option value="soon" id="opt-status-soon">Planifié / En développement (9)</option>
+            <option value="available" id="opt-status-available">Disponible maintenant (5)</option>
+            <option value="soon" id="opt-status-soon">Planifié / En développement (8)</option>
           </select>
         </div>
       </div>
@@ -977,10 +813,10 @@
           <span class="w-2.5 h-2.5 rounded-full bg-gold-600 shrink-0"></span> <span>Commerce &amp; Retail (<span data-domain-count="commerce">2</span>)</span>
         </button>
         <button type="button" role="tab" aria-selected="false" data-domain="immobilier" onclick="applyDomainFilter('immobilier')" class="domain-tab px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold bg-white text-ink-700 border border-slate-200 hover:border-immo-600 transition-all duration-200 flex items-center gap-2 whitespace-nowrap shrink-0">
-          <span class="w-2.5 h-2.5 rounded-full bg-immo-600 shrink-0"></span> <span>Immobilier &amp; BTP (<span data-domain-count="immobilier">2</span>)</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-immo-600 shrink-0"></span> <span>Immobilier &amp; Voyages (<span data-domain-count="immobilier">2</span>)</span>
         </button>
         <button type="button" role="tab" aria-selected="false" data-domain="services" onclick="applyDomainFilter('services')" class="domain-tab px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold bg-white text-ink-700 border border-slate-200 hover:border-services-600 transition-all duration-200 flex items-center gap-2 whitespace-nowrap shrink-0">
-          <span class="w-2.5 h-2.5 rounded-full bg-services-600 shrink-0"></span> <span>Services &amp; Éducation (<span data-domain-count="services">3</span>)</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-services-600 shrink-0"></span> <span>Mobilité &amp; Éducation (<span data-domain-count="services">3</span>)</span>
         </button>
       </div>
 
@@ -1023,7 +859,7 @@
               <span id="pricing-badge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-gold-700 bg-gold-50 px-3 py-1 rounded-full">
                 Grille Tarifaire Officielle • Tunisie (DT)
               </span>
-              <h3 id="pricing-app-title" class="font-display font-extrabold text-xl text-ink-900 mt-1.5">Tarifs DentaNova Pro v2.2.0</h3>
+              <h3 id="pricing-app-title" class="font-display font-extrabold text-xl text-ink-900 mt-1.5">Tarifs officiels NovaSuite</h3>
             </div>
 
             <div class="inline-flex flex-wrap gap-1.5 bg-surface p-1 rounded-xl border border-slate-200" role="tablist" aria-label="Sélectionner le nombre de postes">
@@ -1086,8 +922,8 @@
                 <option value="education">Crèche / École privée / Centre de formation</option>
                 <option value="finance">Cabinet comptable / PME (Facturation &amp; TVA)</option>
                 <option value="commerce">Commerce / Dépôt / Point de vente POS</option>
-                <option value="immobilier">Agence immobilière / Syndic / Entreprise BTP</option>
-                <option value="services">Cabinet d'avocats / Garage auto</option>
+                <option value="immobilier">Agence immobilière / Agence de voyages, Omra &amp; Hajj</option>
+                <option value="services">Agence de location de voitures / Auto-école</option>
                 <option value="surmesure">Autre activité (Besoin spécifique sur-mesure)</option>
               </select>
               <svg class="w-4 h-4 text-ink-500 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" /></svg>
@@ -1126,7 +962,7 @@
           Un socle commun de performance et de souveraineté
         </h2>
         <p class="text-ink-600 text-sm sm:text-base">
-          Toutes nos applications — qu'il s'agisse de <strong>DentaNova Pro</strong>, <strong>MedNova Pro</strong>, <strong>OpticNova Pro</strong>, <strong>EduNova Pro</strong> ou de nos prochains logiciels — reposent sur la même exigence d'ingénierie.
+          Toutes nos applications — qu'il s'agisse de <strong>DentaNova Pro</strong>, <strong>MedNova Pro</strong>, <strong>OpticNova Pro</strong>, <strong>ComptaNova Pro</strong>, <strong>EduNova Pro</strong> ou de nos prochains logiciels — reposent sur la même exigence d'ingénierie.
         </p>
       </div>
 
@@ -1172,8 +1008,8 @@
           <h2 class="font-display font-extrabold section-fluid-title text-ink-900 leading-tight mb-4">
             Un seul interlocuteur pour toute la gamme NovaSuite
           </h2>
-          <p class="text-ink-600 text-sm sm:text-base leading-relaxed mb-6">
-            Que vous souhaitiez démarrer votre essai de 30 jours sur <strong>DentaNova Pro v2.2.0</strong>, <strong>MedNova Pro v2.1.0</strong>, <strong>OpticNova Pro v1.1.0</strong> ou <strong>EduNova Pro v1.1.0</strong>, demander à être informé de la sortie d'un autre logiciel métier, ou commander une application sur-mesure, préparez votre demande WhatsApp en un clic.
+          <p id="contact-available-list" class="text-ink-600 text-sm sm:text-base leading-relaxed mb-6">
+            Que vous souhaitiez démarrer votre essai de 30 jours sur l'un de nos logiciels disponibles, demander à être informé de la sortie d'une prochaine application métier, ou commander une solution sur-mesure, préparez votre demande WhatsApp en un clic.
           </p>
           <div class="space-y-3 text-sm text-ink-800 font-medium">
             <div class="flex items-center gap-3">
@@ -1212,8 +1048,8 @@
                   <option value="Santé & Médical">1. Santé &amp; Médical</option>
                   <option value="Finance & Comptabilité">2. Finance &amp; Comptabilité</option>
                   <option value="Commerce & Retail">3. Commerce &amp; Retail</option>
-                  <option value="Immobilier & BTP">4. Immobilier &amp; BTP</option>
-                  <option value="Services & Éducation">5. Services &amp; Éducation</option>
+                  <option value="Immobilier & Voyages">4. Immobilier &amp; Voyages</option>
+                  <option value="Mobilité & Éducation">5. Mobilité &amp; Éducation</option>
                   <option value="Ingénierie Sur-Mesure">6. Sur-Mesure &amp; Intégration</option>
                 </select>
               </div>
@@ -1291,24 +1127,16 @@
             <li><a href="#catalogue" onclick="navigateToDomain('sante')" class="hover:text-sante-700 font-semibold text-ink-800">1. Santé &amp; Médical</a></li>
             <li><a href="#catalogue" onclick="navigateToDomain('finance')" class="hover:text-cobalt-700">2. Finance &amp; Comptabilité</a></li>
             <li><a href="#catalogue" onclick="navigateToDomain('commerce')" class="hover:text-gold-700">3. Commerce &amp; Retail</a></li>
-            <li><a href="#catalogue" onclick="navigateToDomain('immobilier')" class="hover:text-immo-700">4. Immobilier &amp; BTP</a></li>
-            <li><a href="#catalogue" onclick="navigateToDomain('services')" class="hover:text-services-700">5. Services &amp; Éducation</a></li>
+            <li><a href="#catalogue" onclick="navigateToDomain('immobilier')" class="hover:text-immo-700">4. Immobilier &amp; Voyages</a></li>
+            <li><a href="#catalogue" onclick="navigateToDomain('services')" class="hover:text-services-700">5. Mobilité &amp; Éducation</a></li>
             <li><a href="#sur-mesure" class="hover:text-ink-900">6. Sur-Mesure &amp; Intégration</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-ink-900 mb-4">Produits Phares</h4>
-          <ul class="space-y-2.5 text-sm text-ink-600">
-            <li><button type="button" onclick="focusShowcaseApp('dentanova')" class="hover:text-sante-700 font-semibold text-ink-800 text-left">DentaNova Pro v2.2.0</button></li>
-            <li><button type="button" onclick="focusShowcaseApp('mednova')" class="hover:text-emerald-700 font-semibold text-ink-800 text-left">MedNova Pro v2.1.0</button></li>
-            <li><button type="button" onclick="focusShowcaseApp('opticnova')" class="hover:text-indigo-700 font-semibold text-ink-800 text-left">OpticNova Pro v1.1.0</button></li>
-            <li><button type="button" onclick="focusShowcaseApp('edunova')" class="hover:text-indigo-700 font-semibold text-ink-800 text-left">EduNova Pro v1.1.0</button></li>
-            <li><button type="button" onclick="triggerDirectDownload(currentShowcaseAppId)" class="hover:text-sante-700 text-left">Télécharger (.exe — 30j)</button></li>
-            <li><button type="button" onclick="openBrochureModal('dentanova')" class="hover:text-sante-700 text-left">Brochure DentaNova (PDF)</button></li>
-            <li><button type="button" onclick="openBrochureModal('mednova')" class="hover:text-emerald-700 text-left">Brochure MedNova v2.1.0 (PDF)</button></li>
-            <li><button type="button" onclick="openBrochureModal('opticnova')" class="hover:text-indigo-700 text-left">Brochure OpticNova v1.1.0 (PDF)</button></li>
-            <li><button type="button" onclick="openBrochureModal('edunova')" class="hover:text-emerald-700 text-left">Brochure EduNova v1.1.0 (PDF)</button></li>
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-ink-900 mb-4">Logiciels Disponibles</h4>
+          <ul id="footer-flagship-links" class="space-y-2.5 text-sm text-ink-600">
+            <li><button type="button" onclick="navigateToAvailableApps()" class="hover:text-sante-700 font-semibold text-ink-800 text-left">Voir les logiciels disponibles</button></li>
             <li><a href="#sur-mesure" class="hover:text-cobalt-700">Logiciels Sur-Mesure</a></li>
           </ul>
         </div>
@@ -1348,7 +1176,7 @@
       <div class="sticky top-0 z-20 bg-white/95 backdrop-blur-md border-b border-slate-200 px-5 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-3 no-print">
         <div class="flex items-center gap-2.5">
           <span id="brochure-status-dot" class="w-2.5 h-2.5 rounded-full bg-sante-600"></span>
-          <span id="brochure-modal-title" class="font-display font-bold text-sm text-ink-900">Brochure Commerciale Officielle • DentaNova Pro v2.2.0</span>
+          <span id="brochure-modal-title" class="font-display font-bold text-sm text-ink-900">Brochure Commerciale Officielle • DentaNova Pro</span>
         </div>
         <div class="flex items-center gap-2">
           <button id="brochure-print-btn" type="button" onclick="printBrochureModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
@@ -1376,7 +1204,7 @@
               <div>
                 <div class="flex flex-wrap items-center gap-2 mb-1">
                   <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-teal-300">
-                    NovaSuite — Pôle Santé • Version Officielle v2.2.0 • 100 % Tunisie
+                    NovaSuite — Pôle Santé • Version Officielle <span data-denta-ver>v2.2.3</span> • 100 % Tunisie
                   </span>
                 </div>
                 <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
@@ -1422,7 +1250,7 @@
 
         <!-- Section 1 Brochure : 6 points forts décisifs -->
         <div>
-          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-petrol-900 mb-3">1. Les 6 Points Forts Décisifs de DentaNova Pro v2.2.0</h3>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-petrol-900 mb-3">1. Les 6 Points Forts Décisifs de DentaNova Pro <span data-denta-ver>v2.2.3</span></h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
             <div class="p-3.5 rounded-2xl bg-white border border-slate-200">
               <p class="font-display font-bold text-ink-900 mb-1">Autonomie 100 % LAN (&lt; 30 ms)</p>
@@ -1490,7 +1318,7 @@
               <thead>
                 <tr class="bg-ink-900 text-white">
                   <th class="py-2.5 px-3.5 font-bold">Critère décisif</th>
-                  <th class="py-2.5 px-3.5 font-bold text-teal-300">DentaNova Pro v2.2.0</th>
+                  <th class="py-2.5 px-3.5 font-bold text-teal-300">DentaNova Pro <span data-denta-ver>v2.2.3</span></th>
                   <th class="py-2.5 px-3.5 font-bold">Solutions Cloud SaaS</th>
                   <th class="py-2.5 px-3.5 font-bold">Desktop classiques</th>
                 </tr>
@@ -1621,7 +1449,7 @@
           <div class="p-4 rounded-2xl bg-surface border border-slate-200">
             <p class="font-display font-extrabold text-sm text-ink-900 mb-1.5">Démarrer en 3 minutes (Essai Gratuit 30 Jours)</p>
             <ol class="text-ink-700 space-y-1 list-decimal pl-4">
-              <li><strong>Téléchargez &amp; personnalisez :</strong> installez DentaNova Pro v2.2.0 et ajoutez le logo de votre cabinet dès le 1er écran.</li>
+              <li><strong>Téléchargez &amp; personnalisez :</strong> installez DentaNova Pro <span data-denta-ver>v2.2.3</span> et ajoutez le logo de votre cabinet dès le 1er écran.</li>
               <li><strong>Testez 30 jours (0 DT) :</strong> activez le Mode Démo 1-clic (15 dossiers tunisiens préchargés).</li>
               <li><strong>Activez en 2 minutes :</strong> envoyez votre Code Machine par WhatsApp pour recevoir votre clé Ed25519.</li>
             </ol>
@@ -1674,9 +1502,9 @@
       stock: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>`,
       caisse: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>`,
       immo: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>`,
-      btp: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/></svg>`,
-      legal: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/></svg>`,
-      auto: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>`,
+      travel: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>`,
+      car: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>`,
+      drive: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M3.8 15.5l5.9-2.2M20.2 15.5l-5.9-2.2"/></svg>`,
       school: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`
     };
 
@@ -1684,7 +1512,7 @@
       {
         id: "dentanova",
         name: "DentaNova Pro",
-        version: "v2.2.0",
+        version: "v2.2.3",
         domain: "sante",
         domainLabel: "Santé & Médical",
         status: "available",
@@ -1713,13 +1541,14 @@
           { title: "06. Tablette PWA Wi-Fi, Scanner OCR & Sécurité", desc: "Companion PWA sur LAN Wi-Fi prioritaire (PIN + JWT, photo fauteuil, signature, .ics), Scanner Archives Mobile Smart OCR (OCR local FR/AR + pré-remplissage fiche patient/facture/devis + conservation photo originale), reprise Archives Papier WIA/TWAIN + CSV/Excel, .dentapack, Cloud AES-256, touche F9 et Lecture Seule à vie." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (15 dossiers) • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: _FALLBACK_BIN,
+        downloadUrl: "https://github.com/ISK1DER/DentaNova-Pro/releases/download/v2.2.3/DentaNova-Pro-Setup-2.2.3.exe",
+        readmeUrl: "https://github.com/ISK1DER/DentaNova-Pro#readme",
         hasBrochure: true
       },
       {
         id: "mednova",
         name: "MedNova Pro",
-        version: "v2.1.0",
+        version: "v2.1.3",
         domain: "sante",
         domainLabel: "Santé & Médical",
         status: "available",
@@ -1750,14 +1579,14 @@
           { title: "08. Scanner Mobile OCR, Stock & Utilisateurs RBAC", desc: "Scanner Archives Mobile Smart OCR (capture caméra PWA + OCR local FR/AR + pré-remplissage fiche patient/facture/document + conservation photo originale), onglet dédié Utilisateurs & Rôles (Titulaire, Collaborateur, Aide-soignant, Secrétaire, Infirmier, Personnel + secret médical), Stock & Stérilisation, Import CSV, .medpack, Cloud AES-256 et F9." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (15 dossiers) • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/MedNova-Pro/releases/latest",
+        downloadUrl: "https://github.com/ISK1DER/MedNova-Pro/releases/download/v2.1.3/MedNova-Pro-Setup-2.1.3.exe",
         readmeUrl: "https://github.com/ISK1DER/MedNova-Pro#readme",
         hasBrochure: true
       },
       {
         id: "opticnova",
         name: "OpticNova Pro",
-        version: "v1.1.0",
+        version: "v1.1.3",
         domain: "sante",
         domainLabel: "Santé & Médical",
         status: "available",
@@ -1786,14 +1615,14 @@
           { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/OpticNova-Pro/releases/latest",
+        downloadUrl: "https://github.com/ISK1DER/OpticNova-Pro/releases/download/v1.1.3/OpticNova-Pro-Setup-1.1.3.exe",
         readmeUrl: "https://github.com/ISK1DER/OpticNova-Pro#readme",
         hasBrochure: true
       },
       {
         id: "comptanova",
         name: "ComptaNova Pro",
-        version: "v1.0.0",
+        version: "v1.0.1",
         domain: "finance",
         domainLabel: "Finance & Comptabilité",
         status: "available",
@@ -1822,9 +1651,9 @@
           { title: "06. Immos, Clôture N→N+1, GED & Sécurité", desc: "Amortissements linéaire/dégressif, audit révision /100, clôture SHA-256 + À-Nouveaux N+1, GED/PWA, imports Sage/FEC/NovaSuite et .comptabackup AES-256." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (TN + FR + Trésorerie)",
-        downloadUrl: "https://github.com/ISK1DER/ComptaNova-Pro/releases/latest",
+        downloadUrl: "https://github.com/ISK1DER/ComptaNova-Pro/releases/download/v1.0.1/ComptaNova-Pro-Setup-1.0.1.exe",
         readmeUrl: "https://github.com/ISK1DER/ComptaNova-Pro#readme",
-        hasBrochure: false
+        hasBrochure: true
       },
       {
         id: "factunova",
@@ -1939,7 +1768,7 @@
         name: "ImmoNova Pro",
         version: "",
         domain: "immobilier",
-        domainLabel: "Immobilier & BTP",
+        domainLabel: "Immobilier & Voyages",
         status: "planned",
         statusLabel: "Planifié",
         visible: true,
@@ -1962,26 +1791,27 @@
         hasBrochure: false
       },
       {
-        id: "chantinova",
-        name: "ChantiNova BTP",
+        id: "voyagenova-pro",
+        name: "VoyageNova Pro",
         version: "",
         domain: "immobilier",
-        domainLabel: "Immobilier & BTP",
+        domainLabel: "Immobilier & Voyages",
         status: "planned",
         statusLabel: "Planifié",
         visible: true,
         featured: false,
-        icon: "btp",
-        accentBg: "bg-immo-600",
-        accentLight: "bg-immo-50",
-        accentText: "text-immo-700",
-        accentBorder: "border-slate-200",
-        tagline: "Devis quantitatifs, suivi dépenses chantier & situations de travaux",
-        summary: "Chiffrez vos projets par lot, suivez les achats matériaux, les sous-traitants et éditez vos situations d'avancement en Dinars (DT).",
+        icon: "travel",
+        accentBg: "bg-[#065F46]",
+        accentLight: "bg-emerald-50",
+        accentText: "text-[#065F46]",
+        accentBorder: "border-emerald-200",
+        branding: { primary: "#065F46", accent: "#D97706" },
+        tagline: "Agences de Voyages, Billetterie, Omra & Hajj • Rooming List & TEIF 1.8.8",
+        summary: "Suite dédiée aux agences de voyages et opérateurs Omra & Hajj : groupes, passeports/visas (alertes expiration), Rooming List (La Mecque / Médine), vols/bus, badges pèlerins PDF, billetterie, vouchers PDF, TVA sur marge, TEIF 1.8.8 et rappels départs WhatsApp (0 DT).",
         features: [
-          "Devis quantitatifs & estimatifs par corps d'état",
-          "Suivi des dépenses matériaux & main-d'œuvre par chantier",
-          "Situations de travaux & décomptes financiers PDF"
+          "Omra & Hajj : groupes, visas, Rooming List (Quad/Triple/Double) & badges pèlerins PDF",
+          "Billetterie aérienne, hôtels, voyages organisés, vouchers PDF & suivi fournisseurs",
+          "Paiements par tranches en DT, TVA sur marge, Timbre, TEIF 1.8.8 & WhatsApp (0 DT)"
         ],
         modalSpecs: [],
         offer: "Être informé de la sortie",
@@ -1989,26 +1819,27 @@
         hasBrochure: false
       },
       {
-        id: "cabinova",
-        name: "CabiNova Legal",
+        id: "rentnova-pro",
+        name: "RentNova Pro",
         version: "",
         domain: "services",
-        domainLabel: "Services & Éducation",
+        domainLabel: "Mobilité & Éducation",
         status: "planned",
         statusLabel: "Planifié",
         visible: true,
         featured: false,
-        icon: "legal",
-        accentBg: "bg-services-600",
-        accentLight: "bg-services-50",
-        accentText: "text-services-700",
-        accentBorder: "border-slate-200",
-        tagline: "Cabinets d'avocats et huissiers : affaires, audiences & honoraires DT",
-        summary: "Gérez vos dossiers d'affaires, calendriers d'audiences, pièces numérisées WIA/TWAIN, notes d'honoraires en DT et archives locales chiffrées AES-256.",
+        icon: "car",
+        accentBg: "bg-[#1E1B4B]",
+        accentLight: "bg-indigo-50",
+        accentText: "text-[#1E1B4B]",
+        accentBorder: "border-indigo-200",
+        branding: { primary: "#1E1B4B", accent: "#4F46E5" },
+        tagline: "Agences de Location de Voitures & Flottes • État des lieux photo PWA",
+        summary: "Planning flotte visuel temps réel, réservations, prolongations 1-clic, liste noire clients, scan CIN/Permis, contrats FR/AR PDF, état des lieux photo PWA (/pwa), cautions/contraventions, alertes entretien/assurance/vignette/leasing et rentabilité par véhicule.",
         features: [
-          "Calendrier des audiences, délais & alertes de procédure",
-          "Suivi des provisions, honoraires en DT & reçus PDF",
-          "Base 100 % locale avec chiffrement AES-256-GCM & touche F9"
+          "Planning flotte visuel temps réel, prolongations 1-clic & liste noire clients",
+          "Contrats FR/AR PDF, schéma carrosserie + photos PWA (/pwa), cautions & contraventions",
+          "Alertes vidange/assurance/vignette/visite/leasing, TVA 19 % + TEIF 1.8.8 & marge nette"
         ],
         modalSpecs: [],
         offer: "Être informé de la sortie",
@@ -2016,26 +1847,27 @@
         hasBrochure: false
       },
       {
-        id: "autonova",
-        name: "AutoNova Garage",
+        id: "drivenova-pro",
+        name: "DriveNova Pro",
         version: "",
         domain: "services",
-        domainLabel: "Services & Éducation",
+        domainLabel: "Mobilité & Éducation",
         status: "planned",
         statusLabel: "Planifié",
         visible: true,
         featured: false,
-        icon: "auto",
-        accentBg: "bg-services-600",
-        accentLight: "bg-services-50",
-        accentText: "text-services-700",
-        accentBorder: "border-slate-200",
-        tagline: "Garages et centres auto : ordres de réparation, historique & pièces",
-        summary: "Suivez l'historique complet par immatriculation, générez vos ordres de réparation et devis PDF, gérez les pièces détachées et prévenez le client par WhatsApp.",
+        icon: "drive",
+        accentBg: "bg-[#0F172A]",
+        accentLight: "bg-sky-50",
+        accentText: "text-[#0284C7]",
+        accentBorder: "border-sky-200",
+        branding: { primary: "#0F172A", accent: "#0284C7" },
+        tagline: "Auto-Écoles : Code, Conduite, Examens ATTT & Caisse DT",
+        summary: "Dossiers candidats (permis B, A, C, D), pièces administratives, heures de Code & Conduite, carnet numérique, planning moniteurs/véhicules, convocations examens ATTT, paiements par tranches en DT, rappels WhatsApp (0 DT) et Clôture Z.",
         features: [
-          "Fiche véhicule par immatriculation, kilométrage & historique",
-          "Ordres de réparation, devis & factures pièces/main-d'œuvre",
-          "Notification WhatsApp 1 clic dès véhicule prêt (0 DT)"
+          "Dossiers candidats (B/A/C/D), visite médicale, heures Code/Conduite & carnet numérique",
+          "Planning moniteurs/voitures, convocations examens ATTT & taux de réussite",
+          "Paiements par tranches DT, reçus PDF, rappels WhatsApp (0 DT) & Clôture Z"
         ],
         modalSpecs: [],
         offer: "Être informé de la sortie",
@@ -2045,9 +1877,9 @@
       {
         id: "edunova",
         name: "EduNova Pro",
-        version: "v1.1.0",
+        version: "v1.1.3",
         domain: "services",
-        domainLabel: "Services & Éducation",
+        domainLabel: "Mobilité & Éducation",
         status: "available",
         statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
@@ -2074,7 +1906,7 @@
           { title: "06. Emploi du temps, PWA Éducation & Cloud", desc: "Détection automatique des conflits d'horaires, cartes apprenants QR, PWA mobile installable (/pwa QR LAN), RBAC, audit, Support persistant et Cloud AES-256." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/EduNova-School/releases/latest",
+        downloadUrl: "https://github.com/ISK1DER/EduNova-School/releases/download/v1.1.3/EduNova-School-Setup-1.1.3.exe",
         readmeUrl: "https://github.com/ISK1DER/EduNova-School#readme",
         hasBrochure: true
       }
@@ -2129,8 +1961,8 @@
 
     const ASSISTANT_MAP = {
       dentaire: {
-        badge: "Solution Recommandée • Pôle Santé (Disponible v2.2.0)",
-        title: "DentaNova Pro v2.2.0 — Suite Dentaire Tout-en-Un",
+        badge: "Solution Recommandée • Pôle Santé",
+        title: "DentaNova Pro — Suite Dentaire Tout-en-Un",
         desc: "100 % hors-ligne LAN (< 30 ms), Bridge Imagerie 2D/3D (DICOM & STL), Odontogramme FDI 5 faces, Ordonnances FR/AR (450+ DPM/PCT), CNAM & El Fatoora TEIF 1.8.8, Écran TV (/tv), Tablette PWA Wi-Fi & Scanner Archives Mobile Smart OCR inclus à 0 DT.",
         appId: "dentanova",
         domainKey: "sante",
@@ -2138,8 +1970,8 @@
         isDirectDownload: true
       },
       medical: {
-        badge: "Solution Recommandée • Pôle Santé (Disponible v2.1.0)",
-        title: "MedNova Pro v2.1.0 — Suite Médicale Multi-Spécialités",
+        badge: "Solution Recommandée • Pôle Santé",
+        title: "MedNova Pro — Suite Médicale Multi-Spécialités",
         desc: "100 % hors-ligne LAN (< 30 ms), DME 360° & 8 Packs Spécialités, Constantes & Bilans Bio, Chambre Noire DICOM, Ordonnances FR/AR (450+ DPM/PCT + QR Ed25519), CNAM 24 APCI (60j + medecins.txt), El Fatoora TEIF 1.8.8, Écran TV (/tv), Tablette PWA & Cloud AES-256.",
         appId: "mednova",
         appName: "MedNova Pro",
@@ -2148,8 +1980,8 @@
         isDirectDownload: true
       },
       optique: {
-        badge: "Solution Recommandée • Pôle Santé (Disponible v1.1.0)",
-        title: "OpticNova Pro v1.1.0 — Suite Opticiens Lunetiers",
+        badge: "Solution Recommandée • Pôle Santé",
+        title: "OpticNova Pro — Suite Opticiens Lunetiers",
         desc: "100 % hors-ligne LAN (< 30 ms), Ordonnances OD/OG pas 0,25 + Transposition cylindre +/- en 1 clic, Devis A/B/C, Atelier Kanban 5 colonnes, Stock montures/verres/lentilles (lots J-60), CNAM 200 DT, TVA mixte 7 % & 19 % + El Fatoora TEIF 1.8.8, Écran /tv, PWA & .optibackup AES-256.",
         appId: "opticnova",
         appName: "OpticNova Pro",
@@ -2158,18 +1990,18 @@
         isDirectDownload: true
       },
       education: {
-        badge: "Solution Recommandée • Pôle Éducation (Disponible v1.1.0)",
-        title: "EduNova Pro v1.1.0 — Suite Scolaire & Formation",
-        desc: "100 % hors-ligne LAN (< 30 ms), Élèves illimités, Remise fratrie auto (0%/10%/20%), Échéanciers DT millimes, Relances & Absences WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8, Bulletins FR/AR RTL signés QR, Enseignants/Vacations, /tv, /pwa & .edubackup AES-256.",
+        badge: "Solution Recommandée • Pôle Mobilité & Éducation",
+        title: "EduNova Pro — Suite Scolaire & Formation",
+        desc: "100 % hors-ligne LAN (< 30 ms), Élèves illimités, 4 Cycles Tunisie, Remise fratrie auto (0%/10%/20%), Échéanciers DT millimes, Relances & Absences WhatsApp 0 DT, Clôture Z SHA-256 & TEIF 1.8.8, Bulletins FR/AR RTL signés QR, /pwa & .edubackup AES-256.",
         appId: "edunova",
         appName: "EduNova Pro",
         domainKey: "services",
-        domain: "Services & Éducation",
+        domain: "Mobilité & Éducation",
         isDirectDownload: true
       },
       finance: {
-        badge: "Solution Recommandée • Pôle Finance (Disponible v1.0.0)",
-        title: "ComptaNova Pro v1.0.0 — Comptabilité Multi-Normes & Fiscalité",
+        badge: "Solution Recommandée • Pôle Finance",
+        title: "ComptaNova Pro — Comptabilité Multi-Normes & Fiscalité",
         desc: "100 % hors-ligne LAN (< 30 ms), TN SCE (millimes DT, TEJ, Employeur 1–7, TEIF 1.8.8, Liasse F6001–F6006), FR PCG 2025 (FEC 18 col. DGFiP, CA3, SIG/CAF), IFRS, Trésorerie 30/60/90j, Excel .xlsx, Clôture N→N+1 & .comptabackup AES-256.",
         appId: "comptanova",
         appName: "ComptaNova Pro",
@@ -2188,23 +2020,23 @@
         isDirectDownload: false
       },
       immobilier: {
-        badge: "Solution Recommandée • Pôle Immobilier & BTP • Planifié",
-        title: "ImmoNova Pro & ChantiNova BTP",
-        desc: "Portefeuilles de biens, quittances PDF, rappels loyers WhatsApp (0 DT), devis quantitatifs par lot et suivi financier des chantiers.",
-        appId: "immonova",
-        appName: "ImmoNova Pro",
+        badge: "Solution Recommandée • Pôle Immobilier & Voyages • Planifié",
+        title: "ImmoNova Pro & VoyageNova Pro",
+        desc: "Agences immobilières & syndic (quittances PDF, impayés), ou agences de voyages, billetterie, Omra & Hajj (Rooming List, visas, badges pèlerins PDF, TEIF 1.8.8 et WhatsApp 0 DT).",
+        appId: "voyagenova-pro",
+        appName: "VoyageNova Pro",
         domainKey: "immobilier",
-        domain: "Immobilier & BTP",
+        domain: "Immobilier & Voyages",
         isDirectDownload: false
       },
       services: {
-        badge: "Solution Recommandée • Pôle Services & Juridique • Planifié",
-        title: "CabiNova Legal & AutoNova Garage",
-        desc: "Applications métiers dédiées avec base locale SQLite WAL chiffrée AES-256, impressions PDF à votre logo et rappels WhatsApp en 1 clic (0 DT).",
-        appId: "cabinova",
-        appName: "CabiNova Legal",
+        badge: "Solution Recommandée • Pôle Mobilité & Éducation • Planifié",
+        title: "RentNova Pro & DriveNova Pro",
+        desc: "Location de voitures & flottes (planning, état des lieux photo PWA, cautions, alertes entretien) ou auto-écoles (permis B/A/C/D, Code/Conduite, examens ATTT, paiements DT & WhatsApp 0 DT).",
+        appId: "rentnova-pro",
+        appName: "RentNova Pro",
         domainKey: "services",
-        domain: "Services & Éducation",
+        domain: "Mobilité & Éducation",
         isDirectDownload: false
       },
       surmesure: {
@@ -2223,6 +2055,7 @@
     let currentSearch = "";
     let currentTier = "solo";
     let currentShowcaseAppId = "dentanova";
+    let currentHeroHubAppId = "dentanova";
     let lastFocusedElement = null;
     let toastTimer = null;
 
@@ -2302,11 +2135,345 @@
         DOMAIN_APPS_MAP[label] = byLabel[label];
       });
       populateSoftwareDropdown();
+      renderDynamicChrome();
     }
 
     // =========================================================
-    // 0. CONFIGURATION CONTACT & SYNC SILENCIEUSE
+    // 0. CONFIGURATION CONTACT, CHROME DYNAMIQUE & SYNC SILENCIEUSE
     // =========================================================
+    function formatAppWithVersion(app) {
+      return app.version ? `${app.name} ${app.version}` : app.name;
+    }
+
+    function getShortAppLabel(name) {
+      return String(name || "").replace(/\s+(Pro|POS|Express|RH)$/i, "").trim();
+    }
+
+    const HERO_HUB_PROFILES = {
+      dentanova: {
+        accentPill: "bg-sante-600 text-white",
+        badgeClass: "text-sante-700 bg-sante-50 border-sante-100",
+        barClass: "bg-petrol-950",
+        iconGradient: "from-sante-500 to-sante-700 border-teal-300/30",
+        btnClass: "bg-petrol-900 hover:bg-petrol-800",
+        metrics: [
+          { label: "Recherche FTS5", val: "< 30 ms", sub: "50 000+ patients", color: "text-teal-300" },
+          { label: "Fiscalité & CNAM", val: "TEIF 1.8.8", sub: "DCH & DT/millimes", color: "text-gold-400" },
+          { label: "TV & Tablette", val: "0 DT Inclus", sub: "/tv vocal & PWA", color: "text-sky-300" }
+        ],
+        points: [
+          { title: "Odontogramme & 3D", desc: "5 faces FDI, Paro 6 sites, DICOM & STL.", color: "text-sante-700" },
+          { title: "Ordonnances FR/AR", desc: "450+ DPM/PCT, allergies & QR Ed25519.", color: "text-petrol-800" },
+          { title: "Caisse & Clôture Z", desc: "Tranches, WhatsApp 0 DT & bénéfice net.", color: "text-emerald-700" }
+        ]
+      },
+      mednova: {
+        accentPill: "bg-emerald-600 text-white",
+        badgeClass: "text-emerald-700 bg-emerald-50 border-emerald-200",
+        barClass: "bg-[#064E3B]",
+        iconGradient: "from-emerald-500 to-emerald-700 border-emerald-300/30",
+        btnClass: "bg-[#064E3B] hover:bg-[#047857]",
+        metrics: [
+          { label: "Packs Spécialités", val: "8 Packs", sub: "Pédiatrie à Cardio", color: "text-emerald-300" },
+          { label: "CNAM & TEIF", val: "24 APCI", sub: "60j & TEIF 1.8.8", color: "text-gold-400" },
+          { label: "Imagerie & PWA", val: "DICOM + /tv", sub: "Chambre Noire", color: "text-sky-300" }
+        ],
+        points: [
+          { title: "DME 360° & Bio", desc: "Constantes, IMC, courbes OMS & alertes.", color: "text-emerald-700" },
+          { title: "Papier En-Tête", desc: "A5/A4 vierge + 450+ DPM/PCT FR/AR.", color: "text-[#064E3B]" },
+          { title: "RBAC & Secret", desc: "Multi-rôles, F9 & Cloud AES-256.", color: "text-teal-700" }
+        ]
+      },
+      opticnova: {
+        accentPill: "bg-indigo-600 text-white",
+        badgeClass: "text-indigo-700 bg-indigo-50 border-indigo-200",
+        barClass: "bg-[#1E1B4B]",
+        iconGradient: "from-indigo-500 to-sky-500 border-sky-300/30",
+        btnClass: "bg-[#1E1B4B] hover:bg-[#312E81]",
+        metrics: [
+          { label: "Optométrie", val: "OD/OG +/-", sub: "Transposition 1-clic", color: "text-cyan-300" },
+          { label: "CNAM & TVA", val: "200 DT", sub: "TVA mixte 7% / 19%", color: "text-gold-400" },
+          { label: "Atelier", val: "Kanban 5 col.", sub: "WhatsApp « Prêt »", color: "text-indigo-200" }
+        ],
+        points: [
+          { title: "Devis A/B/C", desc: "Éco/Confort/Premium convertis en 1 clic.", color: "text-indigo-700" },
+          { title: "Stock & Lots J-60", desc: "Lentilles, douchette USB & branches.", color: "text-[#0891B2]" },
+          { title: "Essayage PWA", desc: "Comparateur 4 photos & /tv boutique.", color: "text-[#1E1B4B]" }
+        ]
+      },
+      comptanova: {
+        accentPill: "bg-cobalt-600 text-white",
+        badgeClass: "text-cobalt-700 bg-cobalt-50 border-cobalt-200",
+        barClass: "bg-ink-900",
+        iconGradient: "from-cobalt-600 to-cobalt-800 border-sky-300/30",
+        btnClass: "bg-cobalt-700 hover:bg-cobalt-800",
+        metrics: [
+          { label: "Multi-Normes", val: "TN • FR • IFRS", sub: "SCE, PCG 2025, IAS 21", color: "text-sky-300" },
+          { label: "Fiscalité", val: "TEJ & FEC", sub: "TEIF 1.8.8 & 18 col.", color: "text-gold-400" },
+          { label: "Exports", val: "F6001–F6006", sub: "Excel .xlsx & PDF", color: "text-teal-300" }
+        ],
+        points: [
+          { title: "Saisie 100% clavier", desc: "F2/F4/Ctrl+S, lettrage & écarts change.", color: "text-cobalt-700" },
+          { title: "Trésorerie 30/60/90", desc: "Balance âgée WhatsApp & rapprochement.", color: "text-ink-900" },
+          { title: "Clôture N→N+1", desc: "SHA-256, immos, GED & AES-256.", color: "text-emerald-700" }
+        ]
+      },
+      edunova: {
+        accentPill: "bg-emerald-600 text-white",
+        badgeClass: "text-indigo-700 bg-indigo-50 border-indigo-200",
+        barClass: "bg-[#312E81]",
+        iconGradient: "from-indigo-700 to-emerald-500 border-emerald-300/30",
+        btnClass: "bg-[#3730A3] hover:bg-[#4338CA]",
+        metrics: [
+          { label: "Multi-Niveaux", val: "4 Cycles", sub: "Crèche à Faculté LMD", color: "text-emerald-300" },
+          { label: "Apprenants", val: "Illimités", sub: "0 DT / élève + fratrie", color: "text-gold-400" },
+          { label: "Bulletins & QR", val: "FR / AR RTL", sub: "TEIF 1.8.8 & ECTS", color: "text-sky-300" }
+        ],
+        points: [
+          { title: "Conflits EDT & Bus", desc: "Billets d'entrée, crèche & présences.", color: "text-indigo-700" },
+          { title: "Caisse DT & OCR", desc: "Échéanciers, reçus & WhatsApp 0 DT.", color: "text-emerald-700" },
+          { title: "PWA Éducation", desc: "QR LAN, formateurs & Cloud AES-256.", color: "text-[#1E1B4B]" }
+        ]
+      }
+    };
+
+    function renderHeroHub(animate = false) {
+      const availApps = getShowcaseApps();
+      if (availApps.length === 0) return;
+
+      if (!availApps.some(a => a.id === currentHeroHubAppId)) {
+        currentHeroHubAppId = availApps[0].id;
+      }
+
+      const activeApp = availApps.find(a => a.id === currentHeroHubAppId) || availApps[0];
+      const hubTitleEl = document.getElementById("hero-hub-title");
+      const tabsEl = document.getElementById("hero-hub-tabs");
+      const bodyEl = document.getElementById("hero-hub-body");
+      const footerEl = document.getElementById("hero-hub-footer");
+      if (!tabsEl || !bodyEl || !footerEl) return;
+
+      if (hubTitleEl) {
+        hubTitleEl.textContent = `NovaSuite • ${availApps.length} Logiciels Prêts à Télécharger`;
+      }
+
+      tabsEl.innerHTML = availApps.map(app => {
+        const isActive = app.id === activeApp.id;
+        const prof = HERO_HUB_PROFILES[app.id];
+        const activeClass = prof ? prof.accentPill : "bg-cobalt-600 text-white";
+        return `
+          <button type="button" role="tab" aria-selected="${String(isActive)}" onclick="selectHeroHubApp('${escapeHtml(app.id)}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-all whitespace-nowrap shrink-0 ${isActive ? activeClass + ' shadow-sm' : 'bg-white/10 text-slate-300 hover:text-white hover:bg-white/20'}">
+            <span class="w-1.5 h-1.5 rounded-full ${isActive ? 'bg-white' : 'bg-emerald-400'} shrink-0"></span>
+            <span>${escapeHtml(getShortAppLabel(app.name))}</span>
+          </button>
+        `;
+      }).join("");
+
+      const prof = HERO_HUB_PROFILES[activeApp.id] || {
+        badgeClass: `${activeApp.accentText || 'text-cobalt-700'} ${activeApp.accentLight || 'bg-cobalt-50'} border-slate-200`,
+        barClass: "bg-ink-900",
+        iconGradient: "from-cobalt-600 to-cobalt-800 border-sky-300/30",
+        btnClass: "bg-petrol-900 hover:bg-petrol-800",
+        metrics: [
+          { label: "Moteur", val: "< 30 ms", sub: "SQLite WAL LAN", color: "text-teal-300" },
+          { label: "Normes", val: "100% TN", sub: "DT & TEIF 1.8.8", color: "text-gold-400" },
+          { label: "Sécurité", val: "AES-256", sub: "Cloud souverain", color: "text-sky-300" }
+        ],
+        points: (activeApp.features || []).slice(0, 3).map((f, idx) => ({
+          title: `Point fort ${idx + 1}`,
+          desc: f,
+          color: activeApp.accentText || "text-ink-900"
+        }))
+      };
+
+      const iconMarkup = SHOWCASE_ICONS[activeApp.id] || (ICONS[activeApp.icon] || ICONS.stock);
+      const ver = activeApp.version || "v1.0.1";
+      const animClass = animate ? "panel-animate" : "";
+
+      bodyEl.innerHTML = `
+        <div class="${animClass} flex flex-col justify-between gap-4 flex-1">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-11 h-11 rounded-2xl bg-gradient-to-br ${prof.iconGradient} p-2 flex items-center justify-center shadow-md shrink-0 border text-white mt-0.5">
+                ${iconMarkup}
+              </div>
+              <div class="min-w-0">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider border px-2.5 py-0.5 rounded-full whitespace-nowrap ${prof.badgeClass}">
+                  ${escapeHtml(activeApp.domainLabel)} • ${escapeHtml(ver)}
+                </span>
+                <h3 class="font-display font-extrabold text-xl text-ink-900 mt-1 leading-tight">
+                  ${formatCardTitleHtml(activeApp.name, true)} <span class="text-sm font-bold text-emerald-700">${escapeHtml(ver)}</span>
+                </h3>
+              </div>
+            </div>
+            <button type="button" onclick="triggerDirectDownload('${escapeHtml(activeApp.id)}')" class="px-3.5 py-2 rounded-xl ${prof.btnClass} text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
+              Télécharger (.exe)
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5 ${prof.barClass} text-white rounded-2xl p-3.5">
+            ${prof.metrics.map((m, idx) => `
+              <div class="${idx === 1 ? 'border-x border-white/10 px-2.5' : ''}">
+                <p class="text-[10px] uppercase tracking-wider ${m.color} font-bold truncate">${escapeHtml(m.label)}</p>
+                <p class="font-display font-extrabold text-xs sm:text-sm mt-0.5 whitespace-nowrap">${escapeHtml(m.val)}</p>
+                <p class="text-[10px] text-slate-300 truncate">${escapeHtml(m.sub)}</p>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            ${prof.points.map(pt => `
+              <div class="bg-surface p-3 rounded-2xl border border-slate-100">
+                <p class="text-xs font-bold ${pt.color} truncate">${escapeHtml(pt.title)}</p>
+                <p class="text-[11px] text-ink-600 mt-1 leading-snug">${escapeHtml(pt.desc)}</p>
+              </div>
+            `).join("")}
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-emerald-50/70 border border-emerald-200/80 rounded-2xl px-4 py-2.5 text-xs">
+            <span class="font-semibold text-ink-800">Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic</span>
+            <button type="button" onclick="focusShowcaseApp('${escapeHtml(activeApp.id)}')" class="text-emerald-800 font-bold underline underline-offset-4 hover:text-ink-900 whitespace-nowrap shrink-0 text-left sm:text-right">
+              Fiche complète &amp; tarifs &rarr;
+            </button>
+          </div>
+        </div>
+      `;
+
+      footerEl.innerHTML = availApps.map(app => {
+        const isCurrent = app.id === activeApp.id;
+        const smallIcon = SHOWCASE_ICONS[app.id] || (ICONS[app.icon] || ICONS.stock);
+        return `
+          <button type="button" onclick="selectHeroHubApp('${escapeHtml(app.id)}')" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl border text-[11px] font-semibold transition-all whitespace-nowrap ${isCurrent ? 'bg-white border-ink-900 text-ink-900 shadow-sm' : 'bg-white/70 border-slate-200 text-ink-700 hover:border-emerald-400 hover:text-ink-900'}">
+            <span class="w-4 h-4 rounded-md ${app.accentBg || 'bg-ink-900'} text-white p-0.5 inline-flex items-center justify-center shrink-0">${smallIcon}</span>
+            <span>${escapeHtml(getShortAppLabel(app.name))}</span>
+            <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.2 rounded-full">${escapeHtml(app.version || "")}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectHeroHubApp(appId) {
+      if (!getShowcaseApps().some(a => a.id === appId)) return;
+      currentHeroHubAppId = appId;
+      renderHeroHub(true);
+    }
+
+    function renderDynamicChrome() {
+      const visibleApps = APPS_CATALOG.filter(a => a.visible !== false);
+      const availApps = getShowcaseApps();
+      const totalCount = visibleApps.length;
+      const availCount = availApps.length;
+
+      // Top banner
+      const topSummary = document.getElementById("top-banner-summary");
+      if (topSummary) {
+        const listStr = availApps.map(a => `${escapeHtml(a.name)} ${escapeHtml(a.version || "")}`.trim()).join(", ");
+        topSummary.innerHTML = `<strong>${totalCount} solutions</strong> (Santé, Finance, Commerce, Immobilier &amp; Voyages, Mobilité &amp; Éducation) • <strong>${availCount} Disponibles :</strong> ${listStr} (Essai 30j gratuit).`;
+      }
+
+      // Navbar & Mobile counts
+      const navAvail = document.getElementById("nav-available-label");
+      const mobAvail = document.getElementById("mobile-available-label");
+      if (navAvail) navAvail.textContent = `Logiciels Dispo (${availCount})`;
+      if (mobAvail) mobAvail.textContent = `Logiciels Dispo (${availCount})`;
+
+      // Hero left dynamic copy & stats
+      const heroSub = document.getElementById("hero-subtitle-dynamic");
+      if (heroSub) {
+        const appTags = availApps.map(a => `<strong class="whitespace-nowrap">${escapeHtml(formatAppWithVersion(a))}</strong>`).join(", ");
+        heroSub.innerHTML = `<strong>NovaSuite</strong> conçoit des applications Windows 10/11 ultra-rapides (<strong>&lt; 30 ms</strong> en réseau local LAN), 100 % fonctionnelles sans Internet et conformes aux normes tunisiennes (<strong>DT, CNAM, El Fatoora TEIF 1.8.8</strong>). Découvrez nos <strong>${availCount} logiciels déjà disponibles</strong> : ${appTags}.`;
+      }
+      const heroCta = document.getElementById("hero-cta-available");
+      if (heroCta) heroCta.textContent = `Découvrir nos ${availCount} Logiciels Dispo`;
+      const heroStat = document.getElementById("hero-stat-avail-total");
+      if (heroStat) heroStat.textContent = `${availCount} Dispo / ${totalCount} Apps`;
+
+      // Contact section dynamic list
+      const contactList = document.getElementById("contact-available-list");
+      if (contactList) {
+        const appTags = availApps.map(a => `<strong>${escapeHtml(formatAppWithVersion(a))}</strong>`).join(", ");
+        contactList.innerHTML = `Que vous souhaitiez démarrer votre essai de 30 jours sur ${appTags}, demander à être informé de la sortie d'un autre logiciel métier, ou commander une application sur-mesure, préparez votre demande WhatsApp en un clic.`;
+      }
+
+      // Mega-menu & 6 Pôles cards dynamic badges + app lists
+      const domains = ["sante", "finance", "commerce", "immobilier", "services"];
+      domains.forEach(dom => {
+        const domApps = visibleApps.filter(a => a.domain === dom);
+        const domAvail = domApps.filter(a => a.status === "available");
+        const domInDev = domApps.filter(a => a.status === "in_development");
+        const namesList = domApps.map(a => formatAppWithVersion(a)).join(", ");
+
+        const megaBadge = document.querySelector(`[data-mega-badge="${dom}"]`);
+        const megaApps = document.querySelector(`[data-mega-apps="${dom}"]`);
+        const poleBadge = document.querySelector(`[data-pole-badge="${dom}"]`);
+        const poleApps = document.querySelector(`[data-pole-apps="${dom}"]`);
+
+        const badgeLabel = domAvail.length > 0
+          ? `${domAvail.length} Dispo`
+          : (domInDev.length > 0 ? "En dev" : "Planifié");
+        const poleBadgeLabel = domAvail.length > 0
+          ? `${domAvail.length} Dispo`
+          : `${domApps.length} Applications`;
+
+        if (megaBadge) {
+          megaBadge.textContent = badgeLabel;
+          megaBadge.className = domAvail.length > 0
+            ? "text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full whitespace-nowrap"
+            : "text-[10px] font-semibold bg-slate-100 text-ink-600 px-2 py-0.5 rounded-full whitespace-nowrap";
+        }
+        if (megaApps) megaApps.textContent = namesList;
+
+        if (poleBadge) {
+          poleBadge.textContent = poleBadgeLabel;
+          if (domAvail.length > 0) {
+            poleBadge.className = "text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full whitespace-nowrap";
+          }
+        }
+        if (poleApps) {
+          poleApps.textContent = namesList;
+          poleApps.title = namesList;
+        }
+      });
+
+      // Footer dynamic links for all available apps
+      const footerHost = document.getElementById("footer-flagship-links");
+      if (footerHost) {
+        const appLinks = availApps.map(app => `<li><button type="button" onclick="focusShowcaseApp('${escapeHtml(app.id)}')" class="hover:text-sante-700 font-semibold text-ink-800 text-left">${escapeHtml(formatAppWithVersion(app))}</button></li>`).join("");
+        const brochureLinks = availApps.filter(a => a.hasBrochure || BROCHURE_RENDERERS[a.id]).map(app => `<li><button type="button" onclick="openBrochureModal('${escapeHtml(app.id)}')" class="hover:text-cobalt-700 text-left">Brochure ${escapeHtml(getShortAppLabel(app.name))} (PDF)</button></li>`).join("");
+        footerHost.innerHTML = `${appLinks}<li><button type="button" onclick="triggerDirectDownload(currentShowcaseAppId)" class="hover:text-sante-700 text-left">Télécharger (.exe — 30j)</button></li>${brochureLinks}<li><a href="#sur-mesure" class="hover:text-cobalt-700">Logiciels Sur-Mesure</a></li>`;
+      }
+
+      // Dynamic meta descriptions
+      const descText = `NovaSuite conçoit une gamme complète de logiciels métiers Windows 10/11 souverains, rapides (< 30 ms SQLite WAL) et 100% hors-ligne en réseau local LAN : ${availApps.map(formatAppWithVersion).join(", ")}, Finance Multi-Normes, Commerce, Immobilier & Voyages, Mobilité & Éducation.`;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (metaDesc) metaDesc.setAttribute("content", descText);
+      if (ogDesc) ogDesc.setAttribute("content", descText);
+
+      // Update static DentaNova brochure version spans if present
+      const dentaApp = APPS_CATALOG.find(a => a.id === "dentanova");
+      if (dentaApp && dentaApp.version) {
+        document.querySelectorAll("[data-denta-ver]").forEach(el => {
+          el.textContent = dentaApp.version;
+        });
+      }
+
+      // Render Hero Hub
+      renderHeroHub(false);
+    }
+
+    function navigateToAvailableApps() {
+      currentDomain = "all";
+      currentSearch = "";
+      const catInput = document.getElementById("catalog-search");
+      const mobInput = document.getElementById("mobile-nav-search");
+      const statusSel = document.getElementById("status-filter");
+      if (catInput) catInput.value = "";
+      if (mobInput) mobInput.value = "";
+      if (statusSel) statusSel.value = "available";
+      applyDomainFilter("all");
+      const catSection = document.getElementById("catalogue");
+      if (catSection) catSection.scrollIntoView({ behavior: "smooth" });
+    }
     function applyContactConfiguration() {
       document.querySelectorAll("[data-phone-display]").forEach(el => {
         el.textContent = NOVASUITE_PHONE_DISPLAY;
@@ -2329,12 +2496,25 @@
           const manifestData = await manifestRes.json();
           if (Array.isArray(manifestData.apps)) {
             manifestData.apps.forEach(remoteApp => {
+              if (!remoteApp || !remoteApp.id) return;
               const idx = APPS_CATALOG.findIndex(a => a.id === remoteApp.id);
               if (idx >= 0) {
-                APPS_CATALOG[idx] = { ...APPS_CATALOG[idx], ...remoteApp };
+                const existing = APPS_CATALOG[idx];
+                APPS_CATALOG[idx] = {
+                  ...existing,
+                  ...remoteApp,
+                  icon: existing.icon || remoteApp.icon,
+                  accentBg: existing.accentBg || remoteApp.accentBg,
+                  accentLight: existing.accentLight || remoteApp.accentLight,
+                  accentText: existing.accentText || remoteApp.accentText,
+                  accentBorder: existing.accentBorder || remoteApp.accentBorder,
+                  modalSpecs: (Array.isArray(remoteApp.modalSpecs) && remoteApp.modalSpecs.length > 0) ? remoteApp.modalSpecs : (existing.modalSpecs || []),
+                  hasBrochure: Boolean(existing.hasBrochure || remoteApp.hasBrochure || BROCHURE_RENDERERS[remoteApp.id] || remoteApp.id === "dentanova"),
+                  downloadUrl: (/\.(exe|msi|zip)(\?|$)/i.test(remoteApp.downloadUrl || "") ? remoteApp.downloadUrl : (existing.downloadUrl || remoteApp.downloadUrl))
+                };
                 catalogUpdated = true;
               } else if (remoteApp.id && remoteApp.name) {
-                APPS_CATALOG.push({ visible: true, modalSpecs: [], hasBrochure: false, ...remoteApp });
+                APPS_CATALOG.push({ visible: true, modalSpecs: [], hasBrochure: Boolean(remoteApp.hasBrochure || BROCHURE_RENDERERS[remoteApp.id]), ...remoteApp });
                 catalogUpdated = true;
               }
             });
@@ -2360,26 +2540,6 @@
             if (exeAsset && exeAsset.browser_download_url) {
               app.downloadUrl = exeAsset.browser_download_url;
             }
-          }
-
-          if (app.id === "dentanova") {
-            const previewTitle = document.getElementById("preview-window-title");
-            if (previewTitle && !document.getElementById("hero-view-sante").classList.contains("hidden")) {
-              previewTitle.textContent = `NovaSuite Santé • DentaNova Pro ${cleanTag}`;
-            }
-            if (ASSISTANT_MAP.dentaire) {
-              ASSISTANT_MAP.dentaire.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
-              ASSISTANT_MAP.dentaire.title = `DentaNova Pro ${cleanTag} — Suite Dentaire Tout-en-Un`;
-            }
-          } else if (app.id === "mednova" && ASSISTANT_MAP.medical) {
-            ASSISTANT_MAP.medical.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
-            ASSISTANT_MAP.medical.title = `MedNova Pro ${cleanTag} — Suite Médicale Multi-Spécialités`;
-          } else if (app.id === "opticnova" && ASSISTANT_MAP.optique) {
-            ASSISTANT_MAP.optique.badge = `Solution Recommandée • Pôle Santé (Disponible ${cleanTag})`;
-            ASSISTANT_MAP.optique.title = `OpticNova Pro ${cleanTag} — Suite Opticiens Lunetiers`;
-          } else if (app.id === "edunova" && ASSISTANT_MAP.education) {
-            ASSISTANT_MAP.education.badge = `Solution Recommandée • Pôle Éducation (Disponible ${cleanTag})`;
-            ASSISTANT_MAP.education.title = `EduNova Pro ${cleanTag} — Suite Scolaire & Formation`;
           }
 
           catalogUpdated = true;
@@ -2481,22 +2641,22 @@
             ? `<span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-cobalt-700 bg-cobalt-50 border border-cobalt-100 px-2.5 py-1 rounded-full shrink-0"><span class="w-1.5 h-1.5 rounded-full bg-cobalt-600"></span>${escapeHtml(app.statusLabel || "En développement")}</span>`
             : `<span class="inline-flex items-center text-[11px] font-semibold text-ink-600 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-full shrink-0">${escapeHtml(app.statusLabel || "Planifié")}</span>`;
 
-        const brochureBtn = app.hasBrochure
-          ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3 py-2.5 rounded-xl text-xs font-semibold bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 transition-colors">
+        const brochureBtn = (app.hasBrochure || BROCHURE_RENDERERS[app.id])
+          ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3 py-2.5 rounded-xl text-xs font-semibold bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 transition-colors whitespace-nowrap shrink-0">
                 Brochure PDF
               </button>`
           : "";
 
         const footerActions = isAvailable
-          ? `<button type="button" data-action="open-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-semibold ${app.accentLight} ${app.accentText} hover:opacity-85 transition-opacity">
+          ? `<button type="button" data-action="open-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3 py-2.5 rounded-xl text-xs font-semibold ${app.accentLight} ${app.accentText} hover:opacity-85 transition-opacity whitespace-nowrap shrink-0">
                 Fiche détaillée
               </button>
               ${brochureBtn}
-              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-4 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors">
+              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
                 Télécharger (.exe)
               </button>`
           : `<span class="text-[11px] font-medium text-ink-500">${escapeHtml(app.statusLabel || "Planifié")} • Sortie prochaine</span>
-              <button type="button" data-action="notify-app" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml(app.name)}" data-intent="notify" class="w-full sm:w-auto text-center px-4 py-2.5 rounded-xl text-xs font-semibold bg-ink-900 text-white hover:bg-cobalt-600 transition-colors">
+              <button type="button" data-action="notify-app" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml(app.name)}" data-intent="notify" class="w-full sm:w-auto text-center px-4 py-2.5 rounded-xl text-xs font-semibold bg-ink-900 text-white hover:bg-cobalt-600 transition-colors whitespace-nowrap shrink-0">
                 Être informé
               </button>`;
 
@@ -2534,7 +2694,7 @@
               </ul>
             </div>
 
-            <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2">
+            <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-between gap-2">
               ${footerActions}
             </div>
           </article>
@@ -2649,6 +2809,7 @@
       dentanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12.5 8.5C9.5 8.5 7.5 10.8 7.5 14C7.5 16.8 8.7 19.2 9.4 22.3C10 25 10.7 28 12.4 28C13.9 28 14.4 24.4 16 24.4C17.6 24.4 18.1 28 19.6 28C21.3 28 22 25 22.6 22.3C23.3 19.2 24.5 16.8 24.5 14C24.5 10.8 22.5 8.5 19.5 8.5C17.8 8.5 16.9 9.4 16 9.4C15.1 9.4 14.2 8.5 12.5 8.5Z" fill="#FFFFFF"/><path d="M26.5 6.5C26.5 8.5 27.2 9.2 29.2 9.2C27.2 9.2 26.5 9.9 26.5 11.9C26.5 9.9 25.8 9.2 23.8 9.2C25.8 9.2 26.5 8.5 26.5 6.5Z" fill="#FBBF24"/></svg>`,
       mednova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="14.5" y="7" width="7" height="22" rx="2.5" fill="#FFFFFF"/><rect x="7" y="14.5" width="22" height="7" rx="2.5" fill="#FFFFFF"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
       opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
+      comptanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="7" y="6" width="22" height="24" rx="4" stroke="#FFFFFF" stroke-width="2.4"/><rect x="11" y="10" width="14" height="5" rx="1.5" fill="#7DD3FC"/><circle cx="13" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="20" r="1.7" fill="#FBBF24"/><circle cx="13" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="25" r="1.7" fill="#FBBF24"/></svg>`,
       edunova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8L5 14.5L18 21L31 14.5L18 8Z" fill="#FFFFFF"/><path d="M10 17.5V24C10 26.2 13.6 28 18 28C22.4 28 26 26.2 26 24V17.5L18 21.5L10 17.5Z" fill="#A7F3D0"/><path d="M29 15.5V23.5" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><circle cx="29" cy="24.5" r="1.8" fill="#FBBF24"/></svg>`
     };
 
@@ -2951,6 +3112,32 @@
             { label: "Solutions Cloud internationales (3 ans)", val: "4 800 – 9 000 DT", width: 96, type: "danger" }
           ]
         }
+      },
+      comptanova: {
+        badge: "Pôle Finance & Comptabilité • Multi-Normes Disponible",
+        subtitleSuffix: "Comptabilité Multi-Normes (SCE TN • PCG FR/FEC • IFRS)",
+        bannerSummaryHtml: `Suite comptable complète 100 % hors-ligne LAN (<strong>&lt; 30 ms SQLite WAL + FTS5</strong>) : Multi-référentiels (<strong>TN SCE millimes DT, FR PCG 2025/FEC 18 col. EUR, IFRS, Trésorerie</strong>), saisie 100 % clavier, lettrage &amp; écarts de change, balance âgée WhatsApp, rapprochement bancaire PDF, <strong>RAS/TEJ, El Fatoora TEIF 1.8.8, Paie CNSS</strong>, Liasse F6001–F6006, SIG/CAF, exports Excel .xlsx, clôture N→N+1 SHA-256 et <strong>.comptabackup AES-256</strong>.`,
+        tier4Label: "Cabinet (4–6)",
+        paymentNoteHtml: `Virement bancaire ou versement postal, paiement mobile <strong>D17 / Flouci</strong> ou chèque — reçu systématique, sans carte bancaire internationale.`,
+        highlights: [
+          { title: "1. Multi-Normes (TN • FR • IFRS)", desc: "Plans TN SCE 1997 (DT millimes), FR PCG 2025 (EUR centimes), IFRS (IAS 21) et Trésorerie avec mapping croisé SCE↔PCG↔IFRS." },
+          { title: "2. Pack Fiscal Tunisie & TEIF 1.8.8", desc: "Déclaration Mensuelle, TVA, RAS QR + XML TEJ, État Employeur Annexes 1–7, El Fatoora XML TEIF 1.8.8, Liasse F6001–F6006 et Paie CNSS." },
+          { title: "3. Pack Fiscal France (FEC & CA3)", desc: "Export & Validateur officiel FEC 18 colonnes DGFiP, TVA CA3, Bilan/Compte de résultat PCG 2025 et SIG/CAF." },
+          { title: "4. Saisie 100 % Clavier & Lettrage", desc: "Grille haute vitesse (F2/F4/F6/Ctrl+D/Ctrl+S), lettrage auto/manuel, écarts de change (756/656, 766/666) et modèles récurrents." },
+          { title: "5. Trésorerie, Excel .xlsx & Budgets", desc: "Balance âgée + relances WhatsApp (0 DT), rapprochement bancaire CSV/OFX PDF, effets 413/403, analytique, budgets et exports .xlsx." },
+          { title: "6. Clôture SHA-256, GED & AES-256", desc: "Amortissements, audit révision /100, clôture N→N+1 SHA-256, GED/PWA, imports Sage/FEC et .comptabackup AES-256-GCM." }
+        ],
+        tco: {
+          badge: "Économie jusqu'à -70 % sur 3 ans",
+          title: "Coût Total sur 3 Ans (Cabinet Duo 2 PC)",
+          introHtml: `Pour moins de <strong>41 DT/mois</strong> en Duo Annuel (ou <strong>1 450 DT</strong> À vie), ComptaNova Pro réunit TN SCE, FR PCG/FEC, IFRS, TEJ, TEIF 1.8.8, Liasse F6001–F6006 et exports Excel sans abonnement Cloud captif.`,
+          bars: [
+            { label: "ComptaNova Pro (À vie Duo 2 PC)", val: "1 450 DT (-70 %)", width: 27, type: "primary" },
+            { label: "ComptaNova Pro (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (Multi-Normes)", width: 28, type: "secondary" },
+            { label: "Logiciels comptables classiques (3 ans)", val: "2 800 – 4 800 DT", width: 74, type: "warn" },
+            { label: "Solutions Cloud SaaS (3 ans)", val: "3 600 – 6 000 DT", width: 96, type: "danger" }
+          ]
+        }
       }
     };
 
@@ -2960,7 +3147,7 @@
     }
 
     function getShowcaseApps() {
-      const order = ["dentanova", "mednova", "opticnova", "edunova"];
+      const order = ["dentanova", "mednova", "opticnova", "comptanova", "edunova"];
       const available = APPS_CATALOG.filter(app => app.visible !== false && app.status === "available");
       return available.sort((a, b) => {
         const ia = order.indexOf(a.id);
@@ -2988,7 +3175,7 @@
     }
 
     function buildShowcaseProfile(app) {
-      const ver = app.version || "v1.0.0";
+      const ver = app.version || "v1.0.1";
       const custom = SHOWCASE_PROFILES[app.id];
       if (custom) {
         return {
@@ -3071,7 +3258,7 @@
       const app = apps[activeIndex];
       const theme = getShowcaseTheme(app);
       const profile = buildShowcaseProfile(app);
-      const ver = app.version || "v1.0.0";
+      const ver = app.version || "v1.0.1";
       const animClass = animate ? "panel-animate" : "";
 
       const bannerHost = document.getElementById("flagship-banner-host");
@@ -3093,11 +3280,11 @@
       const hasMulti = apps.length > 1;
       const waHref = `https://wa.me/${NOVASUITE_WHATSAPP_NUMBER}?text=${encodeURIComponent(`Bonjour NovaSuite, je souhaite tester ou activer ${app.name} ${ver}.`)}`;
       const iconMarkup = SHOWCASE_ICONS[app.id] || (ICONS[app.icon] || ICONS.stock);
-      const brochureBtnHtml = app.hasBrochure
-        ? `<button type="button" onclick="openBrochureModal('${escapeHtml(app.id)}')" class="inline-flex items-center justify-center gap-1.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs px-3.5 py-3 rounded-xl transition-colors">
+      const brochureBtnHtml = (app.hasBrochure || BROCHURE_RENDERERS[app.id])
+        ? `<button type="button" onclick="openBrochureModal('${escapeHtml(app.id)}')" class="inline-flex items-center justify-center gap-1.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs px-3.5 py-3 rounded-xl transition-colors whitespace-nowrap">
               <span>Brochure PDF</span>
             </button>`
-        : `<button type="button" onclick="openAppModal('${escapeHtml(app.id)}')" class="inline-flex items-center justify-center gap-1.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs px-3.5 py-3 rounded-xl transition-colors">
+        : `<button type="button" onclick="openAppModal('${escapeHtml(app.id)}')" class="inline-flex items-center justify-center gap-1.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs px-3.5 py-3 rounded-xl transition-colors whitespace-nowrap">
               <span>Fiche Détaillée</span>
             </button>`;
 
@@ -3147,13 +3334,13 @@
             </div>
 
             <div class="lg:col-span-4 flex flex-col gap-3">
-              <button type="button" onclick="triggerDirectDownload('${escapeHtml(app.id)}')" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-sm px-5 py-4 rounded-2xl shadow-lg transition-all">
-                <svg class="w-5 h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Télécharger ${escapeHtml(ver)} — Essai 30j (0 DT)</span>
+              <button type="button" onclick="triggerDirectDownload('${escapeHtml(app.id)}')" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all whitespace-nowrap">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Télécharger ${escapeHtml(ver)} • Essai 30j (0 DT)</span>
               </button>
               <div class="grid grid-cols-2 gap-2.5">
                 ${brochureBtnHtml}
-                <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3.5 py-3 rounded-xl transition-colors">
+                <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3.5 py-3 rounded-xl transition-colors whitespace-nowrap">
                   <span>WhatsApp Direct</span>
                 </a>
               </div>
@@ -3389,31 +3576,37 @@
       const goalNote = sectorGoals[goal] || sectorGoals.all;
       const targetAppId = rec.appId || "dentanova";
       const targetApp = APPS_CATALOG.find(a => a.id === targetAppId);
-      const targetVer = targetApp && targetApp.version ? targetApp.version : (targetAppId === "mednova" ? "v2.1.0" : "v2.2.0");
+      const targetVer = targetApp && targetApp.version ? targetApp.version : "";
+      const dynamicBadge = rec.isDirectDownload && targetVer
+        ? `${rec.badge} (Disponible ${targetVer})`
+        : rec.badge;
+      const dynamicTitle = rec.isDirectDownload && targetApp
+        ? `${targetApp.name} ${targetVer} — ${rec.title.split("—")[1]?.trim() || targetApp.domainLabel}`
+        : rec.title;
 
       const ctaBtn = rec.isDirectDownload
         ? `<div class="flex flex-wrap gap-2 shrink-0">
-            <button type="button" data-action="download-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors">
+            <button type="button" data-action="download-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
               Télécharger ${escapeHtml(targetVer)} (.exe)
             </button>
-            ${targetApp && targetApp.hasBrochure ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors">
+            ${(targetApp && (targetApp.hasBrochure || BROCHURE_RENDERERS[targetApp.id])) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
               Brochure PDF
             </button>` : ""}
-            <button type="button" data-action="open-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-sante-50 hover:bg-sante-100 text-sante-700 text-xs font-bold transition-colors">
+            <button type="button" data-action="open-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-sante-50 hover:bg-sante-100 text-sante-700 text-xs font-bold transition-colors whitespace-nowrap">
               Voir la fiche
             </button>
           </div>`
         : `<div class="flex flex-wrap gap-2 shrink-0">
-            ${rec.domainKey ? `<button type="button" data-action="filter-domain" data-domain-key="${escapeHtml(rec.domainKey)}" class="px-4 py-3 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors">Voir le pôle</button>` : ""}
-            <button type="button" data-action="notify-app" data-domain="${escapeHtml(rec.domain)}" data-app-name="${escapeHtml(rec.appName || rec.title)}" data-intent="${rec.domainKey ? "notify" : "custom"}" class="px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition-colors">
+            ${rec.domainKey ? `<button type="button" data-action="filter-domain" data-domain-key="${escapeHtml(rec.domainKey)}" class="px-4 py-3 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">Voir le pôle</button>` : ""}
+            <button type="button" data-action="notify-app" data-domain="${escapeHtml(rec.domain)}" data-app-name="${escapeHtml(rec.appName || rec.title)}" data-intent="${rec.domainKey ? "notify" : "custom"}" class="px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
               ${rec.domainKey ? "Être informé sur WhatsApp" : "Demander une étude WhatsApp"}
             </button>
           </div>`;
 
       box.innerHTML = `
         <div class="min-w-0">
-          <span class="inline-block text-[11px] font-bold text-cobalt-700 bg-cobalt-50 px-2.5 py-1 rounded-full mb-1.5">${escapeHtml(rec.badge)}</span>
-          <h3 class="font-display font-extrabold text-lg text-ink-900">${escapeHtml(rec.title)}</h3>
+          <span class="inline-block text-[11px] font-bold text-cobalt-700 bg-cobalt-50 px-2.5 py-1 rounded-full mb-1.5">${escapeHtml(dynamicBadge)}</span>
+          <h3 class="font-display font-extrabold text-lg text-ink-900">${escapeHtml(dynamicTitle)}</h3>
           <p class="text-xs sm:text-sm text-ink-600 mt-1 leading-relaxed">${escapeHtml(rec.desc)}</p>
           <p class="text-xs font-semibold text-sante-700 mt-2">Priorité sélectionnée : ${escapeHtml(goalNote)}</p>
         </div>
@@ -3422,38 +3615,12 @@
     }
 
     // =========================================================
-    // 4. BASCULE APERÇU HERO
+    // 4. BASCULE APERÇU HERO (alias compatible Hub Multi-Apps)
     // =========================================================
-    function switchHeroPreview(tab) {
-      const views = ["sante", "finance", "commerce"];
-      const denta = APPS_CATALOG.find(a => a.id === "dentanova");
-      const dentaVer = denta && denta.version ? denta.version : "v2.2.0";
-      const titles = {
-        sante: `NovaSuite Santé • DentaNova Pro ${dentaVer}`,
-        finance: "NovaSuite Finance • ComptaNova Pro",
-        commerce: "NovaSuite Commerce • StockNova Pro"
-      };
-      const colors = {
-        sante: "bg-sante-600",
-        finance: "bg-cobalt-600",
-        commerce: "bg-gold-600"
-      };
-
-      document.getElementById("preview-window-title").textContent = titles[tab];
-
-      views.forEach(v => {
-        const viewEl = document.getElementById(`hero-view-${v}`);
-        const btnEl = document.getElementById(`tab-preview-${v}`);
-        const isActive = v === tab;
-        if (btnEl) btnEl.setAttribute("aria-selected", String(isActive));
-        if (isActive) {
-          viewEl.classList.remove("hidden");
-          btnEl.className = `px-3 py-1 rounded-lg ${colors[v]} text-white shadow-sm transition-all whitespace-nowrap`;
-        } else {
-          viewEl.classList.add("hidden");
-          btnEl.className = "px-3 py-1 rounded-lg text-slate-300 hover:text-white transition-all whitespace-nowrap";
-        }
-      });
+    function switchHeroPreview(appOrDomain) {
+      const map = { sante: "dentanova", finance: "comptanova", commerce: "opticnova" };
+      const target = map[appOrDomain] || appOrDomain;
+      selectHeroHubApp(target);
     }
 
     // =========================================================
@@ -3481,10 +3648,10 @@
 
       const extraLinks = app.downloadUrl
         ? `<div class="flex flex-wrap gap-2.5 mb-5">
-            <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold transition-colors">
+            <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold transition-colors whitespace-nowrap">
               <span>Télécharger ${escapeHtml(app.version)} Windows (.exe)</span>
             </button>
-            ${app.hasBrochure ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors">
+            ${(app.hasBrochure || BROCHURE_RENDERERS[app.id]) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
               <span>Consulter la Brochure PDF</span>
             </button>` : ""}
             ${readmeBtn}
@@ -3562,7 +3729,7 @@
     }
 
     function renderMednovaBrochureHtml(app) {
-      const ver = app && app.version ? app.version : "v2.1.0";
+      const ver = app && app.version ? app.version : "v2.1.3";
       return `
         <!-- En-tête Brochure Officielle MedNova Pro (Identité Émeraude Médical #064E3B / #059669 / #FBBF24) -->
         <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-400" style="background: linear-gradient(135deg, #022C22 0%, #064E3B 50%, #059669 100%);">
@@ -3848,7 +4015,7 @@
     }
 
     function renderOpticnovaBrochureHtml(app) {
-      const ver = app && app.version ? app.version : "v1.1.0";
+      const ver = app && app.version ? app.version : "v1.1.3";
       const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
         { title: "01. Clients 360° & Familles", desc: "Recherche instantanée FTS5 (< 30 ms), regroupement familial parents/enfants et suivi automatique d'éligibilité CNAM 200 DT (règle 2 ans)." },
         { title: "02. Optométrie OD/OG & Transposition", desc: "Ordonnances VL/VP/VI/Progressif pas 0,25, transposition cylindre +/- en 1 clic, contactologie (BC/DIA/renouvellement J-7) et galerie essayage 4 photos." },
@@ -4001,7 +4168,7 @@
     }
 
     function renderEdunovaBrochureHtml(app) {
-      const ver = app && app.version ? app.version : "v1.1.0";
+      const ver = app && app.version ? app.version : "v1.1.3";
       const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [
         { title: "01. Élèves Illimités, Familles & Fratrie", desc: "Inscriptions multi-niveaux (crèche, jardin, primaire, collège, lycée, formation), recherche instantanée (< 30 ms FR/AR), remise fratrie auto (0%/10%/20%) et attestations QR Ed25519." },
         { title: "02. Échéanciers DT, Caisse & Reçus", desc: "Millimes entiers, scolarité + cantine + transport + clubs, paiements partiels/complets, reçus numérotés et relances impayés WhatsApp 1 clic (0 DT)." },
@@ -4018,9 +4185,9 @@
                 ${SHOWCASE_ICONS.edunova}
               </div>
               <div>
-                <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-200 mb-1">NovaSuite — Pôle Services &amp; Éducation • Version Officielle ${escapeHtml(ver)} • 100 % Tunisie</p>
-                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">EduNova <span class="text-gold-400">School</span></h2>
-                <p class="text-xs sm:text-sm text-indigo-100 mt-1">Crèches, Écoles Privées &amp; Centres de Formation — Prix fixe par poste, élèves illimités</p>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-200 mb-1">NovaSuite — Pôle Mobilité &amp; Éducation • Version Officielle ${escapeHtml(ver)} • 100 % Tunisie</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">EduNova <span class="text-gold-400">Pro</span></h2>
+                <p class="text-xs sm:text-sm text-indigo-100 mt-1">Crèches, Écoles Privées, Facultés LMD &amp; Centres de Formation — Prix fixe par poste, élèves illimités</p>
               </div>
             </div>
             <div class="bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-left sm:text-right shrink-0">
@@ -4153,9 +4320,83 @@
       `;
     }
 
+    function renderComptaNovaBrochureHtml(app) {
+      const ver = app && app.version ? app.version : "v1.0.1";
+      const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [];
+      return `
+        <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-gold-400" style="background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 55%, #2563EB 100%);">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+            <div class="flex items-start gap-3.5">
+              <div class="w-14 h-14 rounded-2xl p-2.5 flex items-center justify-center shadow-md shrink-0 border border-sky-300/40" style="background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 100%);">
+                ${SHOWCASE_ICONS.comptanova}
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-sky-200 mb-1">NovaSuite — Pôle Finance &amp; Comptabilité • Version Officielle ${escapeHtml(ver)} • Multi-Normes</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">ComptaNova <span class="text-gold-400">Pro</span></h2>
+                <p class="text-xs sm:text-sm text-sky-100 mt-1">Comptabilité Multi-Normes (SCE TN, PCG FR/FEC, IFRS), Fiscalité, Trésorerie &amp; Paie CNSS</p>
+              </div>
+            </div>
+            <div class="bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-left sm:text-right shrink-0">
+              <p class="text-[10px] uppercase tracking-wider text-sky-200 font-bold">WhatsApp &amp; Téléphone Direct</p>
+              <p class="font-display font-extrabold text-base sm:text-lg text-gold-400 whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</p>
+              <p class="text-[11px] text-slate-100">Windows 10 / 11 (64 bits)</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-sky-50/95 leading-relaxed">
+            100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5) : TN SCE 1997 (DT millimes), FR PCG 2025 (EUR centimes / FEC 18 col. DGFiP), IFRS (IAS 21), TVA, RAS/TEJ, Employeur 1–7, El Fatoora XML TEIF 1.8.8, Liasse F6001–F6006, SIG/CAF, Excel .xlsx, clôture N→N+1 SHA-256, GED/PWA et sauvegardes .comptabackup AES-256-GCM.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-cobalt-50 border border-cobalt-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-cobalt-700">Référentiels</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">TN • FR • IFRS</p><p class="text-[11px] text-ink-600">Mapping croisé natif</p></div>
+          <div class="p-4 rounded-2xl bg-cobalt-50 border border-cobalt-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-cobalt-700">Essai Intégral</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">30 Jours (0 DT)</p><p class="text-[11px] text-ink-600">Mode Démo 1-clic</p></div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Fiscalité Native</p><p class="font-display font-extrabold text-lg text-[#064E3B] mt-0.5">TEJ &amp; FEC</p><p class="text-[11px] text-ink-600">TEIF 1.8.8 &amp; F6001–F6006</p></div>
+          <div class="p-4 rounded-2xl bg-gold-50/80 border border-gold-200/80"><p class="text-[10px] font-bold uppercase tracking-wider text-gold-700">Économie sur 3 ans</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Jusqu'à -70 %</p><p class="text-[11px] text-ink-600">Sans abonnement captif</p></div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-cobalt-800 mb-3">1. Les 6 Modules Complets Inclus dès la Formule Solo</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+            ${specs.map(s => `<div class="p-4 rounded-2xl bg-surface border border-slate-200/80"><p class="font-display font-bold text-sm text-ink-900 mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-cobalt-800 mb-3">2. Grille Tarifaire Officielle Transparente — Tunisie (DT)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-ink-900 text-white">
+                  <th class="py-3 px-4 font-bold">Formule</th>
+                  <th class="py-3 px-4 font-bold">Solo (1 PC)</th>
+                  <th class="py-3 px-4 font-bold">Duo ★ (2 PC)</th>
+                  <th class="py-3 px-4 font-bold">Équipe (3 PC)</th>
+                  <th class="py-3 px-4 font-bold">Cabinet (4–6 PC)</th>
+                  <th class="py-3 px-4 font-bold">Poste +</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="bg-cobalt-50/70"><td class="py-2.5 px-4 font-bold text-cobalt-800">Essai Découverte (30 j)</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold text-cobalt-800">Inclus</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Trimestriel (3 mois)</td><td class="py-2.5 px-4">135 DT</td><td class="py-2.5 px-4">165 DT</td><td class="py-2.5 px-4">195 DT</td><td class="py-2.5 px-4">315 DT</td><td class="py-2.5 px-4">+45 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Semestriel (6 mois)</td><td class="py-2.5 px-4">240 DT</td><td class="py-2.5 px-4">295 DT</td><td class="py-2.5 px-4">350 DT</td><td class="py-2.5 px-4">570 DT</td><td class="py-2.5 px-4">+80 DT</td></tr>
+                <tr class="bg-gold-50/80"><td class="py-2.5 px-4 font-extrabold text-ink-900">Annuel ★ PHARE</td><td class="py-2.5 px-4 font-extrabold text-ink-900">390 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">490 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">590 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">950 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">+140 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">À vie (Perpétuelle)</td><td class="py-2.5 px-4 font-bold">1 150 DT</td><td class="py-2.5 px-4 font-bold">1 450 DT</td><td class="py-2.5 px-4 font-bold">1 690 DT</td><td class="py-2.5 px-4 font-bold">2 690 DT</td><td class="py-2.5 px-4 font-bold">+350 DT</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
+          <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
+          <p class="font-extrabold text-cobalt-800">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+        </div>
+      `;
+    }
+
     const BROCHURE_RENDERERS = {
       mednova: renderMednovaBrochureHtml,
       opticnova: renderOpticnovaBrochureHtml,
+      comptanova: renderComptaNovaBrochureHtml,
       edunova: renderEdunovaBrochureHtml
     };
 
@@ -4196,7 +4437,7 @@
             dynamicPane.classList.remove("hidden");
           }
         } else {
-          if (titleEl) titleEl.textContent = `Brochure Commerciale Officielle • DentaNova Pro ${app && app.version ? app.version : "v2.2.0"}`;
+          if (titleEl) titleEl.textContent = `Brochure Commerciale Officielle • DentaNova Pro ${app && app.version ? app.version : "v2.2.3"}`;
           if (dotEl) dotEl.className = "w-2.5 h-2.5 rounded-full bg-sante-600";
           if (printBtn) printBtn.className = "inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors";
           if (dentaPane) dentaPane.classList.remove("hidden");
@@ -4209,6 +4450,7 @@
         const brochureStyles = {
           mednova: { dot: "bg-[#059669]", btn: "bg-[#064E3B] hover:bg-[#047857]" },
           opticnova: { dot: "bg-[#4F46E5]", btn: "bg-[#1E1B4B] hover:bg-[#312E81]" },
+          comptanova: { dot: "bg-cobalt-600", btn: "bg-cobalt-700 hover:bg-cobalt-800" },
           edunova: { dot: "bg-[#3730A3]", btn: "bg-[#3730A3] hover:bg-[#4338CA]" }
         };
         const st = brochureStyles[targetId] || { dot: "bg-sante-600", btn: "bg-petrol-900 hover:bg-petrol-800" };
@@ -4262,12 +4504,12 @@
     // =========================================================
     const DOMAIN_APPS_MAP = {
       "Santé & Médical": [
-        "DentaNova Pro v2.2.0 (Essai gratuit 30j / Activation)",
-        "MedNova Pro v2.1.0 (Essai gratuit 30j / Activation)",
-        "OpticNova Pro v1.1.0 (Essai gratuit 30j / Activation)"
+        "DentaNova Pro v2.2.3 (Essai gratuit 30j / Activation)",
+        "MedNova Pro v2.1.3 (Essai gratuit 30j / Activation)",
+        "OpticNova Pro v1.1.3 (Essai gratuit 30j / Activation)"
       ],
       "Finance & Comptabilité": [
-        "ComptaNova Pro (Être informé de la sortie)",
+        "ComptaNova Pro v1.0.1 (Essai gratuit 30j / Activation)",
         "FactuNova Express (Être informé de la sortie)",
         "PaieNova RH (Être informé de la sortie)"
       ],
@@ -4275,14 +4517,14 @@
         "StockNova Pro (Être informé de la sortie)",
         "CaisseNova POS (Être informé de la sortie)"
       ],
-      "Immobilier & BTP": [
+      "Immobilier & Voyages": [
         "ImmoNova Pro (Être informé de la sortie)",
-        "ChantiNova BTP (Être informé de la sortie)"
+        "VoyageNova Pro (Être informé de la sortie)"
       ],
-      "Services & Éducation": [
-        "CabiNova Legal (Être informé de la sortie)",
-        "AutoNova Garage (Être informé de la sortie)",
-        "EduNova Pro v1.1.0 (Essai gratuit 30j / Activation)"
+      "Mobilité & Éducation": [
+        "EduNova Pro v1.1.3 (Essai gratuit 30j / Activation)",
+        "RentNova Pro (Être informé de la sortie)",
+        "DriveNova Pro (Être informé de la sortie)"
       ],
       "Ingénierie Sur-Mesure": ["Application Windows dédiée (SQLite WAL & LAN)", "Migration de base de données & Réseau LAN"]
     };
@@ -4290,7 +4532,7 @@
     function populateSoftwareDropdown(preselected = null) {
       const domainEl = document.getElementById("wa-domain");
       const appEl = document.getElementById("wa-app");
-      const list = DOMAIN_APPS_MAP[domainEl.value] || ["DentaNova Pro v2.2.0 (Essai gratuit 30j / Activation)"];
+      const list = DOMAIN_APPS_MAP[domainEl.value] || ["DentaNova Pro v2.2.3 (Essai gratuit 30j / Activation)"];
 
       appEl.innerHTML = "";
       list.forEach(item => {
