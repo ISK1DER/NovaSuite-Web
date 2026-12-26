@@ -2775,6 +2775,44 @@
       updateAssistantRecommendation();
     }
 
+    function _parseSemverParts(v) {
+      const m = String(v || "").match(/(\d+)\.(\d+)\.(\d+)/);
+      return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [0, 0, 0];
+    }
+
+    function _isNewerVersion(a, b) {
+      const pa = _parseSemverParts(a);
+      const pb = _parseSemverParts(b);
+      for (let i = 0; i < 3; i += 1) {
+        if (pa[i] !== pb[i]) return pa[i] > pb[i];
+      }
+      return false;
+    }
+
+    function _mergeCatalogPayloads(relayData, staticData) {
+      if (!relayData) return staticData;
+      if (!staticData) return relayData;
+      const relayApps = Array.isArray(relayData.apps) ? relayData.apps : [];
+      const staticApps = Array.isArray(staticData.apps) ? staticData.apps : [];
+      const staticById = new Map(staticApps.map((a) => [String(a.id || "").toLowerCase(), a]));
+      const seen = new Set();
+      const mergedApps = relayApps.map((ra) => {
+        const id = String(ra.id || "").toLowerCase();
+        seen.add(id);
+        const sa = staticById.get(id);
+        if (!sa) return ra;
+        // Ne jamais rétrograder une app déjà disponible dans le catalogue statique déployé
+        if (sa.status === "available" && ra.status !== "available") return sa;
+        if (sa.status === "available" && ra.status === "available" && _isNewerVersion(sa.version, ra.version)) return sa;
+        return ra;
+      });
+      for (const sa of staticApps) {
+        const id = String(sa.id || "").toLowerCase();
+        if (!seen.has(id)) mergedApps.push(sa);
+      }
+      return { ...staticData, ...relayData, apps: mergedApps };
+    }
+
     async function syncCatalogSilently() {
       // 1. Hydratation instantanée depuis cache localStorage (si valide)
       const cached = readCachedCatalog();
@@ -2782,39 +2820,28 @@
         refreshAllCatalogViews();
       }
 
-      // 2. Source live autoritaire : Relais NovaSuite (/api/public/catalog) — zéro appel direct GitHub API côté navigateur
-      let loaded = false;
-      try {
-        const relayRes = await fetchWithTimeout(_PUBLIC_CATALOG_URL, {
+      // 2. Chargement parallèle : Relais live + ./novasuite-catalog.json statique (sans jamais rétrograder une release dispo)
+      const [relayResult, staticResult] = await Promise.allSettled([
+        fetchWithTimeout(_PUBLIC_CATALOG_URL, {
           headers: { Accept: "application/json" },
           cache: "no-store"
-        }, 8000);
-        if (relayRes && relayRes.ok) {
-          const relayData = await relayRes.json();
-          if (applyCatalogPayload(relayData)) {
-            writeCachedCatalog(relayData);
-            refreshAllCatalogViews();
-            loaded = true;
-          }
-        }
-      } catch (err) {
-        console.warn("NovaSuite Relay /api/public/catalog indisponible, bascule JSON local:", err && err.name ? err.name : err);
+        }, 8000).then((res) => (res && res.ok ? res.json() : null)),
+        fetchWithTimeout(_CATALOG_FEED, { cache: "no-store" }, 6000).then((res) => (res && res.ok ? res.json() : null))
+      ]);
+
+      const relayData = relayResult.status === "fulfilled" ? relayResult.value : null;
+      const staticData = staticResult.status === "fulfilled" ? staticResult.value : null;
+      if (relayResult.status === "rejected") {
+        console.warn("NovaSuite Relay /api/public/catalog indisponible, bascule JSON local:", relayResult.reason && relayResult.reason.name ? relayResult.reason.name : relayResult.reason);
+      }
+      if (staticResult.status === "rejected") {
+        console.warn("NovaSuite ./novasuite-catalog.json indisponible:", staticResult.reason && staticResult.reason.name ? staticResult.reason.name : staticResult.reason);
       }
 
-      // 3. Fallback garanti : ./novasuite-catalog.json statique déployé avec le site
-      if (!loaded) {
-        try {
-          const manifestRes = await fetchWithTimeout(_CATALOG_FEED, { cache: "no-store" }, 6000);
-          if (manifestRes && manifestRes.ok) {
-            const manifestData = await manifestRes.json();
-            if (applyCatalogPayload(manifestData)) {
-              writeCachedCatalog(manifestData);
-              refreshAllCatalogViews();
-            }
-          }
-        } catch (err) {
-          console.warn("NovaSuite ./novasuite-catalog.json indisponible:", err && err.name ? err.name : err);
-        }
+      const finalPayload = _mergeCatalogPayloads(relayData, staticData);
+      if (finalPayload && applyCatalogPayload(finalPayload)) {
+        writeCachedCatalog(finalPayload);
+        refreshAllCatalogViews();
       }
     }
 
