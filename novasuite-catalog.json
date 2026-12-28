@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-26T19:53:03.357Z",
+    "generatedAt":  "2026-12-28T20:38:39.231Z",
     "apps":  [
                  {
                      "id":  "dentanova",
@@ -208,11 +208,11 @@
                  {
                      "id":  "voyagenova-pro",
                      "name":  "VoyageNova Pro",
-                     "version":  "",
+                     "version":  "v1.0.0",
                      "domain":  "immobilier",
                      "domainLabel":  "Immobilier \u0026 Voyages",
-                     "status":  "planned",
-                     "statusLabel":  "Planifié",
+                     "status":  "available",
+                     "statusLabel":  "Disponible • Windows 10/11 x64",
                      "visible":  true,
                      "featured":  false,
                      "tagline":  "Agences de Voyages, Billetterie, Omra \u0026 Hajj • 100% Tunisie (Rooming List • Vouchers • TEIF 1.8.8)",
@@ -222,16 +222,32 @@
                                       "Billetterie aérienne, hôtels, voyages organisés, Vouchers PDF \u0026 suivi fournisseurs/compagnies",
                                       "Paiements par tranches DT, TVA sur marge, Timbre, XML TEIF 1.8.8 \u0026 rappels départs WhatsApp (0 DT)"
                                   ],
-                     "hasBrochure":  false,
-                     "downloadUrl":  null,
+                     "hasBrochure":  true,
                      "offer":  "Être informé de la sortie",
                      "modalSpecs":  [
 
                                     ],
+                     "downloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.0.exe",
+                     "readmeUrl":  "https://github.com/ISK1DER/VoyageNova-Pro#readme",
                      "branding":  {
-                                      "primary":  "#065F46",
-                                      "accent":  "#D97706"
-                                  }
+                                      "primary":  "#0C4A6E",
+                                      "accent":  "#EA580C",
+                                      "secondary":  "#0284C7",
+                                      "surface":  "#F0F9FF"
+                                  },
+                     "pwaMode":  "generic",
+                     "hasTvScreen":  true,
+                     "keyModules":  [
+                                        "Réseau LAN Multi-Postes",
+                                        "Écran TV (/tv)",
+                                        "PWA Companion QR (/pwa)",
+                                        "Scan OCR \u0026 Remplissage Auto",
+                                        "Sauvegarde Cloud AES-256 \u0026 Rescue",
+                                        "El Fatoora TEIF 1.8.8",
+                                        "Bilingue FR/AR RTL",
+                                        "Mode Sombre"
+                                    ]
                  },
                  {
                      "id":  "mednova",

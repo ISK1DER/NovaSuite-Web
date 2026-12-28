@@ -15,7 +15,7 @@
   <meta property="og:locale" content="fr_TN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="NovaSuite — Éditeur de Logiciels Métiers Multi-Domaines en Tunisie" />
-  <meta name="twitter:description" content="Logiciels métiers Windows 10/11 souverains (< 30 ms SQLite WAL, 100 % hors-ligne LAN) : DentaNova Pro, MedNova Pro, OpticNova Pro, ComptaNova Pro, EduNova Pro." />
+  <meta name="twitter:description" content="Logiciels métiers Windows 10/11 souverains (< 30 ms SQLite WAL, 100 % hors-ligne LAN) : DentaNova Pro, MedNova Pro, OpticNova Pro, ComptaNova Pro, EduNova Pro, VoyageNova Pro." />
   <meta name="twitter:image" content="https://novasuite-apps.com/og-image.svg" />
 
   <script type="application/ld+json">
@@ -75,6 +75,15 @@
         "softwareVersion": "v1.1.4",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TND", "description": "Essai gratuit intégral 30 jours" },
         "downloadUrl": "https://github.com/ISK1DER/EduNova-School/releases/latest"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "VoyageNova Pro",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows 10/11 x64",
+        "softwareVersion": "v1.0.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TND", "description": "Essai gratuit intégral 30 jours" },
+        "downloadUrl": "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest"
       }
     ]
   }
@@ -1889,30 +1898,40 @@
       {
         id: "voyagenova-pro",
         name: "VoyageNova Pro",
-        version: "",
+        version: "v1.0.0",
         domain: "immobilier",
         domainLabel: "Immobilier & Voyages",
-        status: "planned",
-        statusLabel: "Planifié",
+        status: "available",
+        statusLabel: "Disponible • Windows 10/11 x64",
         visible: true,
-        featured: false,
+        featured: true,
         icon: "travel",
-        accentBg: "bg-[#065F46]",
-        accentLight: "bg-emerald-50",
-        accentText: "text-[#065F46]",
-        accentBorder: "border-emerald-200",
-        branding: { primary: "#065F46", accent: "#D97706" },
-        tagline: "Agences de Voyages, Billetterie, Omra & Hajj • Rooming List & TEIF 1.8.8",
-        summary: "Suite dédiée aux agences de voyages et opérateurs Omra & Hajj : groupes, passeports/visas (alertes expiration), Rooming List (La Mecque / Médine), vols/bus, badges pèlerins PDF, billetterie, vouchers PDF, TVA sur marge, TEIF 1.8.8 et rappels départs WhatsApp (0 DT).",
+        accentBg: "bg-[#0C4A6E]",
+        accentLight: "bg-sky-50",
+        accentText: "text-[#0C4A6E]",
+        accentBorder: "border-sky-200",
+        branding: { primary: "#0C4A6E", accent: "#EA580C" },
+        tagline: "Agences de Voyages (Cat. A & B), Billetterie, Omra & Hajj, Multi-Bureaux & TEIF 1.8.8",
+        summary: "Suite complète 100% hors-ligne LAN (< 30 ms SQLite WAL + FTS5) pour agences de voyages et opérateurs Omra & Hajj : coffre-fort passeports AES-256 (alertes expiration < 6 mois), réseau multi-bureaux Siège ↔ Succursales (sync HMAC-SHA256 + paquet chiffré .vnbranchsync), billetterie PNR multi-segments, hôtels, transferts, devis Multi-Options Éco/Confort/VIP, vouchers PDF FR/AR RTL/EN, Rooming List Makkah/Médine (Auto-Rooming H/F & Familles + 5 exports PDF & Excel .xlsx), voyages organisés, BSP/IATA, caisse multi-devises, tranches DT, TVA sur marge, XML El Fatoora TEIF 1.8.8, Clôture Z SHA-256, WhatsApp 0 DT, écran vitrine /tv, companion PWA /pwa et sauvegardes .voybackup AES-256-GCM.",
         features: [
-          "Omra & Hajj : groupes, visas, Rooming List (Quad/Triple/Double) & badges pèlerins PDF",
-          "Billetterie aérienne, hôtels, voyages organisés, vouchers PDF & suivi fournisseurs",
-          "Paiements par tranches en DT, TVA sur marge, Timbre, TEIF 1.8.8 & WhatsApp (0 DT)"
+          "Omra & Hajj : campagnes, visas, Rooming List Makkah/Médine (H/F & Familles) & 5 exports PDF / Excel .xlsx",
+          "Réseau Multi-Bureaux Tunisie (Siège ↔ Succursales) : sync HMAC-SHA256, .vnbranchsync, transferts & messagerie",
+          "Billetterie PNR, hôtels, devis Multi-Options (Éco/Confort/VIP), vouchers PDF FR/AR RTL & coffre-fort passeports",
+          "Caisse multi-devises, tranches DT, TVA marge/7%/19%, TEIF 1.8.8, Clôture Z, WhatsApp 0 DT, /tv & /pwa"
         ],
-        modalSpecs: [],
-        offer: "Être informé de la sortie",
-        downloadUrl: null,
-        hasBrochure: false
+        modalSpecs: [
+          { title: "01. Clients 360°, Familles B2B & Coffre-fort Passeports", desc: "Fiches complètes avec liens familiaux, historique et soldes. Coffre-fort chiffré AES-256-GCM (Passeport, CIN, Visa, Vaccin) avec alerte automatique bloquante si expiration < 6 mois avant le départ." },
+          { title: "02. Réseau Multi-Bureaux & Liaison Inter-Agences", desc: "Reliez votre Siège (Tunis) à toutes vos succursales (Sousse, Sfax, Djerba...) : sync signée HMAC-SHA256, paquet hors-ligne chiffré .vnbranchsync, numérotation sans collision, transferts passeports/quotas/caisse et messagerie interne." },
+          { title: "03. Billetterie PNR, Hôtels, Devis & Vouchers PDF", desc: "Vols multi-segments (PNR auto-agrégé), hôtels (LPD/DP/PC/All-In), transferts, assurances et taux FX figé (DT/EUR/USD/SAR). Devis comparatifs Éco/Confort/VIP convertis en 1 clic, Vouchers & Confirmations PDF FR/AR RTL/EN sans fuite prix d'achat." },
+          { title: "04. Module Spécial Omra & Hajj (Rooming List & Exports)", desc: "Campagnes et quotas, suivi passeport/photo/vaccin/visa/billet, Rooming List La Mecque & Médine (Double à Quintuple) avec Auto-Rooming 1-clic (familles regroupées, H/F séparés) et 5 exports : Liste PDF, Excel .xlsx, Badges QR, Étiquettes bagages & Convocation." },
+          { title: "05. Circuits, Fournisseurs BSP/IATA & Fiscalité TN", desc: "Voyages organisés (bus/guides, anti-surbooking, rentabilité nette exacte, manifeste PDF), comptes fournisseurs/BSP multi-devises, caisse (< 30 ms : Espèces, Chèque, Traite, Virement, Carte, D17), tranches DT exactes, factures FA/AV (TVA marge 19 %, 7 %, 19 %, Timbre, RAS, TEIF 1.8.8), Clôture Z SHA-256 & export CSV+ZIP." },
+          { title: "06. WhatsApp 0 DT, TV (/tv), PWA (/pwa) & Sécurité", desc: "Rappels tranches en retard, convocations J-3 & promos WhatsApp (0 DT). Écran TV Vitrine (/tv) avec QR WhatsApp & refresh 30 s. Companion Tablette/Mobile (/pwa) : scan passeports chiffré au comptoir + listes de groupe accompagnateurs. RBAC 4 rôles, FR/AR RTL/EN & .voybackup AES-256-GCM." }
+        ],
+        offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (4 bureaux, 20 clients, 2 Omra) • Multi-Bureaux inclus",
+        downloadUrl: "https://github.com/ISK1DER/VoyageNova-Pro/releases/download/v1.0.0/VoyageNova-Pro-Setup-1.0.0.exe",
+        storeUrl: null,
+        readmeUrl: "https://github.com/ISK1DER/VoyageNova-Pro#readme",
+        hasBrochure: true
       },
       {
         id: "rentnova-pro",
@@ -2120,14 +2139,14 @@
         isDirectDownload: false
       },
       immobilier: {
-        badge: "Solution Recommandée • Pôle Immobilier & Voyages • Planifié",
-        title: "ImmoNova Pro & VoyageNova Pro",
-        desc: "Agences immobilières & syndic (quittances PDF, impayés), ou agences de voyages, billetterie, Omra & Hajj (Rooming List, visas, badges pèlerins PDF, TEIF 1.8.8 et WhatsApp 0 DT).",
+        badge: "Solution Recommandée • Pôle Immobilier & Voyages • Disponible",
+        title: "VoyageNova Pro — Suite Agences de Voyages, Omra & Hajj",
+        desc: "100 % hors-ligne LAN (< 30 ms), Réseau Multi-Bureaux Tunisie (Siège ↔ Succursales), coffre-fort passeports AES-256 (alertes < 6 mois), billetterie PNR, devis Multi-Options, Rooming List Makkah/Médine + 5 exports PDF/.xlsx, caisse multi-devises, tranches DT, TVA sur marge + TEIF 1.8.8, WhatsApp 0 DT, /tv & /pwa.",
         appId: "voyagenova-pro",
         appName: "VoyageNova Pro",
         domainKey: "immobilier",
         domain: "Immobilier & Voyages",
-        isDirectDownload: false
+        isDirectDownload: true
       },
       services: {
         badge: "Solution Recommandée • Pôle Mobilité & Éducation • Planifié",
@@ -2356,6 +2375,23 @@
           { title: "Conflits EDT & Bus", desc: "Billets d'entrée, crèche & présences.", color: "text-indigo-700" },
           { title: "Caisse DT & OCR", desc: "Échéanciers, reçus & WhatsApp 0 DT.", color: "text-emerald-700" },
           { title: "PWA Éducation", desc: "QR LAN, formateurs & Cloud AES-256.", color: "text-[#1E1B4B]" }
+        ]
+      },
+      "voyagenova-pro": {
+        accentPill: "bg-[#EA580C] text-white",
+        badgeClass: "text-[#0C4A6E] bg-sky-50 border-sky-200",
+        barClass: "bg-[#0C4A6E]",
+        iconGradient: "from-[#0C4A6E] to-[#0284C7] border-sky-300/30",
+        btnClass: "bg-[#0C4A6E] hover:bg-[#075985]",
+        metrics: [
+          { label: "Omra & Hajj", val: "Rooming List", sub: "Makkah/Médine + 5 exports", color: "text-orange-300" },
+          { label: "Multi-Bureaux", val: "Siège ↔ Villes", sub: "Sync HMAC + .vnbranchsync", color: "text-sky-300" },
+          { label: "Fiscalité TN", val: "TEIF 1.8.8", sub: "TVA marge & tranches DT", color: "text-gold-400" }
+        ],
+        points: [
+          { title: "Passeports AES-256", desc: "Coffre-fort & alerte < 6 mois départ.", color: "text-[#0C4A6E]" },
+          { title: "Devis Éco/Confort/VIP", desc: "Vouchers PDF FR/AR RTL & PNR.", color: "text-[#EA580C]" },
+          { title: "/tv & /pwa Terrain", desc: "Vitrine QR, scan & listes groupe.", color: "text-[#0284C7]" }
         ]
       }
     };
@@ -2877,7 +2913,10 @@
 
       const url = app.downloadUrl.trim();
       trackDownloadEvent(app, url);
-      showToast("Téléchargement lancé", `L'installeur Windows de ${app.name} ${app.version || ""} va démarrer.`);
+      showToast(
+        "Téléchargement .exe lancé",
+        `${app.name} ${app.version || ""} : si Windows SmartScreen affiche un écran bleu (absence de certification .exe payante), cliquez « Informations complémentaires » → « Exécuter quand même ».`
+      );
 
       if (/\.(exe|msi|zip)(\?|$)/i.test(url)) {
         const link = document.createElement("a");
@@ -2966,7 +3005,8 @@
                 Fiche détaillée
               </button>
               ${brochureBtn}
-              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
+              ${isSafeHttpUrl(app.storeUrl) ? `<a href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-[#0078D4] hover:bg-[#106EBE] text-white shadow-sm transition-colors whitespace-nowrap shrink-0">Microsoft Store</a>` : ""}
+              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" title="Installeur direct .exe — Windows SmartScreen peut demander « Informations complémentaires → Exécuter quand même » (certification .exe non activée)." class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
                 Télécharger (.exe)
               </button>`
           : `<span class="text-[11px] font-medium text-ink-500">${escapeHtml(app.statusLabel || "Planifié")} • Sortie prochaine</span>
@@ -3124,7 +3164,8 @@
       mednova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="14.5" y="7" width="7" height="22" rx="2.5" fill="#FFFFFF"/><rect x="7" y="14.5" width="22" height="7" rx="2.5" fill="#FFFFFF"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
       opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
       comptanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="7" y="6" width="22" height="24" rx="4" stroke="#FFFFFF" stroke-width="2.4"/><rect x="11" y="10" width="14" height="5" rx="1.5" fill="#7DD3FC"/><circle cx="13" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="20" r="1.7" fill="#FBBF24"/><circle cx="13" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="25" r="1.7" fill="#FBBF24"/></svg>`,
-      edunova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8L5 14.5L18 21L31 14.5L18 8Z" fill="#FFFFFF"/><path d="M10 17.5V24C10 26.2 13.6 28 18 28C22.4 28 26 26.2 26 24V17.5L18 21.5L10 17.5Z" fill="#A7F3D0"/><path d="M29 15.5V23.5" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><circle cx="29" cy="24.5" r="1.8" fill="#FBBF24"/></svg>`
+      edunova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8L5 14.5L18 21L31 14.5L18 8Z" fill="#FFFFFF"/><path d="M10 17.5V24C10 26.2 13.6 28 18 28C22.4 28 26 26.2 26 24V17.5L18 21.5L10 17.5Z" fill="#A7F3D0"/><path d="M29 15.5V23.5" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><circle cx="29" cy="24.5" r="1.8" fill="#FBBF24"/></svg>`,
+      "voyagenova-pro": `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M29 11L19.5 16.5L12 10.5L9.5 12L15.2 18.8L10.5 21.5L7.5 19.5L5.5 20.8L9.2 24.5L11.2 28.5L12.8 27.5L12.2 23.8L17.2 21.2L20.5 29L23 27.5L21 18.5L30.5 13C31.5 12.4 31.8 11.4 31.2 10.7C30.6 10.1 29.8 10.5 29 11Z" fill="#FFFFFF"/><circle cx="26.5" cy="8" r="2.2" fill="#FBBF24"/></svg>`
     };
 
     const SHOWCASE_THEMES = {
@@ -3223,6 +3264,30 @@
         cardBadgeLight: "bg-emerald-100 text-emerald-800",
         sovereigntyCard: "bg-emerald-50/70 border-emerald-200",
         sovereigntyTitle: "text-[#1E1B4B]"
+      },
+      "voyagenova-pro": {
+        bannerGradient: "from-[#041E30] via-[#0C4A6E] to-[#0284C7]",
+        badgePill: "bg-orange-400/20 text-orange-200 border-orange-300/30",
+        iconBox: "from-[#0C4A6E] to-[#EA580C] border-sky-300/30",
+        summaryText: "text-sky-100/95",
+        primaryBtn: "bg-white text-[#0C4A6E] hover:bg-sky-50",
+        primaryBtnIcon: "text-[#EA580C]",
+        pillActive: "bg-white text-[#0C4A6E] shadow-sm",
+        tcoBadge: "text-[#EA580C] bg-orange-50",
+        tcoVal: "text-[#0C4A6E]",
+        tcoLabel: "text-[#041E30]",
+        tcoBar1: "bg-gradient-to-r from-[#0C4A6E] to-[#0284C7]",
+        tcoBar2: "bg-[#EA580C]",
+        tcoLink: "text-[#0C4A6E]",
+        tierActiveBg: "bg-[#0C4A6E]",
+        tierSubtitleText: "text-[#0284C7]",
+        cardHighlight: "bg-[#0C4A6E]",
+        cardHighlightSub: "text-sky-200",
+        cardHighlightBtn: "bg-gold-400 hover:bg-gold-500 text-[#041E30]",
+        cardHoverBtn: "hover:bg-[#0C4A6E]",
+        cardBadgeLight: "bg-sky-100 text-[#0C4A6E]",
+        sovereigntyCard: "bg-sky-50/80 border-sky-200",
+        sovereigntyTitle: "text-[#0C4A6E]"
       },
       finance: {
         bannerGradient: "from-ink-900 via-cobalt-800 to-cobalt-700",
@@ -3452,6 +3517,32 @@
             { label: "Solutions Cloud SaaS (3 ans)", val: "3 600 – 6 000 DT", width: 96, type: "danger" }
           ]
         }
+      },
+      "voyagenova-pro": {
+        badge: "Pôle Immobilier & Voyages • Cat. A & B • Multi-Bureaux",
+        subtitleSuffix: "Agences de Voyages, Billetterie, Omra & Hajj",
+        bannerSummaryHtml: `Suite complète 100 % hors-ligne LAN (<strong>&lt; 30 ms SQLite WAL + FTS5</strong>) pour agences de voyages et opérateurs <strong>Omra &amp; Hajj</strong> : coffre-fort passeports AES-256 (alertes &lt; 6 mois), <strong>réseau Multi-Bureaux Siège ↔ Succursales</strong> (HMAC + .vnbranchsync), billetterie PNR, devis Multi-Options Éco/Confort/VIP, <strong>Rooming List Makkah/Médine + 5 exports PDF/.xlsx</strong>, voyages organisés, BSP/IATA, caisse multi-devises, tranches DT, <strong>TVA sur marge, XML TEIF 1.8.8</strong>, WhatsApp 0 DT, <strong>/tv &amp; /pwa</strong> et sauvegardes <strong>.voybackup AES-256</strong>.`,
+        tier4Label: "Multi-Bureaux (4–6)",
+        paymentNoteHtml: `Virement bancaire ou versement postal, paiement mobile <strong>D17 / Flouci</strong> ou chèque — reçu systématique, sans abonnement en devises.`,
+        highlights: [
+          { title: "1. Module Omra & Hajj Complet", desc: "Campagnes, quotas, visas, Rooming List Makkah/Médine (familles & H/F), Auto-Rooming 1-clic et 5 exports (Liste PDF, Excel .xlsx, Badges QR, Étiquettes bagages, Convocation)." },
+          { title: "2. Réseau Multi-Bureaux Tunisie", desc: "Reliez Siège (Tunis) et succursales (Sousse, Sfax, Djerba...) : sync HMAC-SHA256, paquet hors-ligne chiffré .vnbranchsync, transferts passeports/quotas/caisse et messagerie interne." },
+          { title: "3. Coffre-fort Passeports AES-256", desc: "Scans Passeport, CIN, Visa & Vaccin chiffrés AES-256-GCM dans la fiche client 360°, avec alerte bloquante/visuelle si expiration < 6 mois avant départ." },
+          { title: "4. Billetterie PNR, Devis & Vouchers PDF", desc: "Vols multi-segments, hôtels (LPD/DP/PC/All-In), transferts, devises DT/EUR/USD/SAR figées, devis Éco/Confort/VIP et PDF FR/AR RTL/EN sans fuite prix d'achat." },
+          { title: "5. Caisse, Tranches DT & TEIF 1.8.8", desc: "Encaissements < 30 ms (Espèces, Chèque, Traite, Virement, Carte, D17), échéanciers exacts, factures FA/AV (TVA marge 19 %, 7 %, 19 %, Timbre, RAS, TEIF 1.8.8), Clôture Z & CSV+ZIP." },
+          { title: "6. WhatsApp 0 DT, /tv & /pwa Terrain", desc: "Relances tranches & convocations J-3 WhatsApp (0 DT). Vitrine TV (/tv) avec QR WhatsApp & refresh 30 s. Companion mobile (/pwa) : scan passeports & listes de groupe accompagnateurs." }
+        ],
+        tco: {
+          badge: "Économie jusqu'à -75 % sur 3 ans",
+          title: "Coût Total sur 3 Ans (Agence Duo 2 PC)",
+          introHtml: `Pour moins de <strong>41 DT/mois</strong> en Duo Annuel (ou <strong>1 450 DT</strong> À vie), VoyageNova Pro remplace les logiciels lourds facturés en devises et inclut Omra &amp; Hajj, Multi-Bureaux, TEIF 1.8.8, /tv et /pwa.`,
+          bars: [
+            { label: "VoyageNova Pro (À vie Duo 2 PC)", val: "1 450 DT (-75 %)", width: 25, type: "primary" },
+            { label: "VoyageNova Pro (Annuel Duo : 3 × 490 DT)", val: "1 470 DT (Tout inclus)", width: 26, type: "secondary" },
+            { label: "Logiciels agence classiques (3 ans)", val: "3 500 – 5 500 DT", width: 72, type: "warn" },
+            { label: "Solutions Cloud / SaaS en devises (3 ans)", val: "4 800 – 8 500 DT", width: 96, type: "danger" }
+          ]
+        }
       }
     };
 
@@ -3461,7 +3552,7 @@
     }
 
     function getShowcaseApps() {
-      const order = ["dentanova", "mednova", "opticnova", "comptanova", "edunova"];
+      const order = ["dentanova", "mednova", "opticnova", "comptanova", "edunova", "voyagenova-pro"];
       const available = APPS_CATALOG.filter(app => app.visible !== false && app.status === "available");
       return available.sort((a, b) => {
         const ia = order.indexOf(a.id);
@@ -3953,14 +4044,22 @@
         : "";
 
       const extraLinks = app.downloadUrl
-        ? `<div class="flex flex-wrap gap-2.5 mb-5">
-            <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold transition-colors whitespace-nowrap">
-              <span>Télécharger ${escapeHtml(app.version)} Windows (.exe)</span>
-            </button>
-            ${(app.hasBrochure || BROCHURE_RENDERERS[app.id]) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
-              <span>Consulter la Brochure PDF</span>
-            </button>` : ""}
-            ${readmeBtn}
+        ? `<div class="space-y-2.5 mb-5">
+            <div class="flex flex-wrap gap-2.5">
+              ${isSafeHttpUrl(app.storeUrl) ? `<a href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0078D4] hover:bg-[#106EBE] text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
+                <span>Installer via Microsoft Store (Certifié)</span>
+              </a>` : ""}
+              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl ${isSafeHttpUrl(app.storeUrl) ? "bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200" : "bg-petrol-900 hover:bg-petrol-800 text-white"} text-xs font-bold transition-colors whitespace-nowrap">
+                <span>Télécharger ${escapeHtml(app.version)} Windows (.exe)</span>
+              </button>
+              ${(app.hasBrochure || BROCHURE_RENDERERS[app.id]) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
+                <span>Consulter la Brochure PDF</span>
+              </button>` : ""}
+              ${readmeBtn}
+            </div>
+            <div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed">
+              <strong>Information téléchargement direct (.exe) :</strong> Windows Defender SmartScreen peut afficher un écran bleu de blocage car l’installeur <code>.exe</code> ne dispose pas encore de certification payante (Code Signing). Cliquez sur <strong>« Informations complémentaires »</strong> puis <strong>« Exécuter quand même »</strong> pour installer normalement.
+            </div>
           </div>`
         : "";
 
@@ -4765,11 +4864,137 @@
       `;
     }
 
+    function renderVoyageNovaBrochureHtml(app) {
+      const ver = app && app.version ? app.version : "v1.0.0";
+      const specs = Array.isArray(app && app.modalSpecs) && app.modalSpecs.length > 0 ? app.modalSpecs : [];
+      return `
+        <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-[#EA580C]" style="background: linear-gradient(135deg, #041E30 0%, #0C4A6E 55%, #0284C7 100%);">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+            <div class="flex items-start gap-3.5">
+              <div class="w-14 h-14 rounded-2xl p-2.5 flex items-center justify-center shadow-md shrink-0 border border-sky-300/40" style="background: linear-gradient(135deg, #0C4A6E 0%, #EA580C 100%);">
+                ${SHOWCASE_ICONS["voyagenova-pro"]}
+              </div>
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-sky-200 mb-1">NovaSuite — Pôle Immobilier &amp; Voyages • Version Officielle ${escapeHtml(ver)} • Cat. A &amp; B</p>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">VoyageNova <span class="text-gold-400">Pro</span></h2>
+                <p class="text-xs sm:text-sm text-sky-100 mt-1">Suite Agences de Voyages, Billetterie PNR, Omra &amp; Hajj, Multi-Bureaux &amp; Fiscalité Tunisie</p>
+              </div>
+            </div>
+            <div class="bg-white/10 border border-white/20 rounded-2xl px-4 py-3 text-left sm:text-right shrink-0">
+              <p class="text-[10px] uppercase tracking-wider text-sky-200 font-bold">WhatsApp &amp; Téléphone Direct</p>
+              <p class="font-display font-extrabold text-base sm:text-lg text-gold-400 whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</p>
+              <p class="text-[11px] text-slate-100">Windows 10 / 11 (64 bits)</p>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-sky-50/95 leading-relaxed">
+            100 % hors-ligne en réseau local LAN (&lt; 30 ms SQLite WAL + FTS5) : coffre-fort passeports AES-256 (alertes &lt; 6 mois), réseau Multi-Bureaux Siège ↔ Succursales (HMAC-SHA256 + .vnbranchsync), billetterie PNR multi-segments, devis Éco/Confort/VIP, vouchers PDF FR/AR RTL/EN, module Omra &amp; Hajj complet (Rooming List Makkah/Médine + 5 exports PDF/.xlsx), voyages organisés, BSP/IATA, caisse multi-devises, tranches DT, TVA sur marge + XML El Fatoora TEIF 1.8.8, WhatsApp 0 DT, écran vitrine /tv, companion mobile /pwa et sauvegardes .voybackup AES-256-GCM.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-[#0C4A6E]">Omra &amp; Hajj</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Rooming List</p><p class="text-[11px] text-ink-600">Auto H/F + 5 exports</p></div>
+          <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-[#EA580C]">Multi-Bureaux</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Siège ↔ Villes</p><p class="text-[11px] text-ink-600">Sync HMAC + .vnbranchsync</p></div>
+          <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200/90"><p class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Fiscalité TN</p><p class="font-display font-extrabold text-lg text-[#064E3B] mt-0.5">TEIF 1.8.8</p><p class="text-[11px] text-ink-600">TVA marge &amp; tranches DT</p></div>
+          <div class="p-4 rounded-2xl bg-gold-50/80 border border-gold-200/80"><p class="text-[10px] font-bold uppercase tracking-wider text-gold-700">Économie 3 ans</p><p class="font-display font-extrabold text-lg text-ink-900 mt-0.5">Jusqu'à -75 %</p><p class="text-[11px] text-ink-600">Essai 30 j (0 DT)</p></div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#0C4A6E] mb-3">1. Les 6 Points Forts Décisifs</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">1. Omra &amp; Hajj Natif</p><p class="text-ink-600 leading-relaxed">Rooming List Makkah/Médine (familles &amp; H/F), visas, badges QR, étiquettes bagages &amp; Excel .xlsx.</p></div>
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">2. Réseau Multi-Bureaux</p><p class="text-ink-600 leading-relaxed">Liaison Siège ↔ Succursales (Tunis/Sousse/Sfax/Djerba), transferts passeports, quotas &amp; messagerie.</p></div>
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">3. Passeports AES-256 &lt; 6m</p><p class="text-ink-600 leading-relaxed">Coffre-fort chiffré AES-256-GCM + alertes automatiques avant expiration et date de départ.</p></div>
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">4. Billetterie &amp; Devis VIP</p><p class="text-ink-600 leading-relaxed">PNR multi-segments, devises DT/EUR/USD/SAR figées, devis Éco/Confort/VIP &amp; vouchers FR/AR RTL.</p></div>
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">5. Tranches DT &amp; TEIF 1.8.8</p><p class="text-ink-600 leading-relaxed">Caisse rapide D17/Chèque/Traite, TVA sur marge 19 %, Clôture Z SHA-256 &amp; export CSV+ZIP.</p></div>
+            <div class="p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200/80"><p class="font-display font-bold text-ink-900 mb-1">6. WhatsApp 0 DT, /tv &amp; /pwa</p><p class="text-ink-600 leading-relaxed">Relances tranches &amp; J-3 sans API payante, écran vitrine TV QR et scan passeports mobile PWA.</p></div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#0C4A6E] mb-3">2. Les 6 Pôles Complets Inclus dès la Formule Solo</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-xs">
+            ${specs.map(s => `<div class="p-4 rounded-2xl bg-surface border border-slate-200/80"><p class="font-display font-bold text-sm text-ink-900 mb-1">${escapeHtml(s.title)}</p><p class="text-ink-600 leading-relaxed">${escapeHtml(s.desc)}</p></div>`).join("")}
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#0C4A6E] mb-3">3. Comparatif Marché &amp; Coût Total sur 3 Ans (TCO — Agence Duo 2 PC)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-[#041E30] text-white">
+                  <th class="py-2.5 px-3.5 font-bold">Critère décisif</th>
+                  <th class="py-2.5 px-3.5 font-bold text-sky-300">VoyageNova Pro ${escapeHtml(ver)}</th>
+                  <th class="py-2.5 px-3.5 font-bold">Logiciels agence classiques</th>
+                  <th class="py-2.5 px-3.5 font-bold">Solutions Cloud en devises</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr><td class="py-2 px-3.5 font-semibold">Module Omra &amp; Hajj (Rooming H/F + Badges)</td><td class="py-2 px-3.5 font-bold text-[#0C4A6E]">OUI — Natif &amp; 5 exports</td><td class="py-2 px-3.5 text-ink-600">NON — Excel manuel</td><td class="py-2 px-3.5 text-ink-600">OPT — Module coûteux</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">Réseau Multi-Bureaux (Siège ↔ Villes)</td><td class="py-2 px-3.5 font-bold text-[#0C4A6E]">OUI — HMAC + .vnbranchsync</td><td class="py-2 px-3.5 text-ink-600">OPT — Serveur dédié</td><td class="py-2 px-3.5 text-ink-600">LIM — Bloqué hors-ligne</td></tr>
+                <tr><td class="py-2 px-3.5 font-semibold">Hors-ligne LAN (&lt; 30 ms) &amp; Trilingue FR/AR/EN</td><td class="py-2 px-3.5 font-bold text-[#0C4A6E]">OUI — 100 % autonome</td><td class="py-2 px-3.5 text-ink-600">LIM — FR uniquement</td><td class="py-2 px-3.5 text-ink-600">NON — Dépendance Internet</td></tr>
+                <tr class="bg-surface/60"><td class="py-2 px-3.5 font-semibold">TVA marge, Tranches DT, TEIF 1.8.8, /tv &amp; /pwa</td><td class="py-2 px-3.5 font-bold text-[#0C4A6E]">OUI — Tout inclus dès Solo</td><td class="py-2 px-3.5 text-ink-600">OPT — Add-ons payants</td><td class="py-2 px-3.5 text-ink-600">NON — Non conforme TN</td></tr>
+                <tr class="bg-sky-50"><td class="py-2.5 px-3.5 font-extrabold text-ink-900">Coût total estimé sur 3 ans (Duo 2 PC)</td><td class="py-2.5 px-3.5 font-extrabold text-[#0C4A6E]">1 450 DT (À vie) / 1 470 DT (Annuel)</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">3 500 – 5 500 DT / 3 ans</td><td class="py-2.5 px-3.5 font-semibold text-ink-700">4 800 – 8 500 DT / 3 ans</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display font-extrabold text-base uppercase tracking-wider text-[#0C4A6E] mb-3">4. Grille Tarifaire Officielle Transparente — Tunisie (DT)</h3>
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-[#041E30] text-white">
+                  <th class="py-3 px-4 font-bold">Formule</th>
+                  <th class="py-3 px-4 font-bold">Solo (1 PC)</th>
+                  <th class="py-3 px-4 font-bold">Duo ★ (2 PC)</th>
+                  <th class="py-3 px-4 font-bold">Équipe (3 PC)</th>
+                  <th class="py-3 px-4 font-bold">Multi-Bureaux (4–6)</th>
+                  <th class="py-3 px-4 font-bold">Poste +</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="bg-sky-50/70"><td class="py-2.5 px-4 font-bold text-[#0C4A6E]">Essai Découverte (30 j)</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold">0 DT</td><td class="py-2.5 px-4 font-bold text-[#0C4A6E]">Inclus</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Mensuel (1 mois)</td><td class="py-2.5 px-4">50 DT</td><td class="py-2.5 px-4">65 DT</td><td class="py-2.5 px-4">75 DT</td><td class="py-2.5 px-4">120 DT</td><td class="py-2.5 px-4">+15 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Trimestriel (3 mois)</td><td class="py-2.5 px-4">135 DT</td><td class="py-2.5 px-4">165 DT</td><td class="py-2.5 px-4">195 DT</td><td class="py-2.5 px-4">315 DT</td><td class="py-2.5 px-4">+45 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">Semestriel (6 mois)</td><td class="py-2.5 px-4">240 DT</td><td class="py-2.5 px-4">295 DT</td><td class="py-2.5 px-4">350 DT</td><td class="py-2.5 px-4">570 DT</td><td class="py-2.5 px-4">+80 DT</td></tr>
+                <tr class="bg-gold-50/80"><td class="py-2.5 px-4 font-extrabold text-ink-900">Annuel ★ PHARE</td><td class="py-2.5 px-4 font-extrabold text-ink-900">390 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">490 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">590 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">950 DT</td><td class="py-2.5 px-4 font-extrabold text-ink-900">+140 DT</td></tr>
+                <tr><td class="py-2.5 px-4 font-semibold">À vie (Perpétuelle)</td><td class="py-2.5 px-4 font-bold">1 150 DT</td><td class="py-2.5 px-4 font-bold">1 450 DT</td><td class="py-2.5 px-4 font-bold">1 690 DT</td><td class="py-2.5 px-4 font-bold">2 690 DT</td><td class="py-2.5 px-4 font-bold">+350 DT</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="text-[11px] text-ink-600 mt-3 space-y-1">
+            <li>• <strong>Installation &amp; configuration réseau LAN / Multi-Bureaux offertes à distance</strong> pour toute formule Annuelle ou À vie.</li>
+            <li>• <strong>Licence À vie sereine :</strong> aucune coupure ni limitation dès l'An 2 (Pack Maintenance &amp; MAJ optionnel : Solo ${MAINTENANCE_DATA.solo} DT • Duo ${MAINTENANCE_DATA.duo} DT • Équipe ${MAINTENANCE_DATA.equipe} DT • Multi-Bureaux ${MAINTENANCE_DATA.clinique} DT/an).</li>
+            <li>• <strong>Règlement en Dinars Tunisiens (DT) :</strong> virement bancaire ou postal, paiement mobile <strong>D17 / Flouci</strong> ou chèque (reçu officiel systématique).</li>
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-sky-50 border-l-4 border-[#0C4A6E]">
+            <p class="font-display font-extrabold text-sm text-ink-900 mb-1.5">Garantie Mode Lecture Seule à vie : vos dossiers à 100 %</p>
+            <p class="text-ink-700 leading-relaxed">Aucun passeport, dossier client, campagne Omra ou facture n'est jamais effacé ni bloqué. Après l'essai de 30 jours ou un abonnement, votre base reste consultable et exportable à vie en <strong>Mode Lecture Seule</strong>.</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+            <p class="font-display font-extrabold text-sm text-amber-900 mb-1.5">Démarrer en 3 min • Note Windows SmartScreen</p>
+            <p class="text-amber-900/90 leading-relaxed">Installez <strong>VoyageNova Pro ${escapeHtml(ver)}</strong> et activez le <strong>Mode Démo 1-clic</strong> (4 bureaux, 20 clients, 2 Omra). Si Windows affiche un écran bleu SmartScreen (absence de certification <code>.exe</code> payante avant la validation Microsoft Store), cliquez sur <strong>« Informations complémentaires » → « Exécuter quand même »</strong>.</p>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-600">
+          <p class="font-bold text-ink-900">NovaSuite Software — Éditeur de Logiciels Métiers Multi-Domaines (100% Tunisie)</p>
+          <p class="font-extrabold text-[#0C4A6E]">novasuite-apps.com • contact@novasuite-apps.com • <span class="whitespace-nowrap" data-phone-display>${escapeHtml(NOVASUITE_PHONE_DISPLAY)}</span></p>
+        </div>
+      `;
+    }
+
     const BROCHURE_RENDERERS = {
       mednova: renderMednovaBrochureHtml,
       opticnova: renderOpticnovaBrochureHtml,
       comptanova: renderComptaNovaBrochureHtml,
-      edunova: renderEdunovaBrochureHtml
+      edunova: renderEdunovaBrochureHtml,
+      "voyagenova-pro": renderVoyageNovaBrochureHtml
     };
 
     function openBrochureModal(appId = "dentanova") {
@@ -4823,7 +5048,8 @@
           mednova: { dot: "bg-[#059669]", btn: "bg-[#064E3B] hover:bg-[#047857]" },
           opticnova: { dot: "bg-[#4F46E5]", btn: "bg-[#1E1B4B] hover:bg-[#312E81]" },
           comptanova: { dot: "bg-cobalt-600", btn: "bg-cobalt-700 hover:bg-cobalt-800" },
-          edunova: { dot: "bg-[#3730A3]", btn: "bg-[#3730A3] hover:bg-[#4338CA]" }
+          edunova: { dot: "bg-[#3730A3]", btn: "bg-[#3730A3] hover:bg-[#4338CA]" },
+          "voyagenova-pro": { dot: "bg-[#EA580C]", btn: "bg-[#0C4A6E] hover:bg-[#075985]" }
         };
         const st = brochureStyles[targetId] || { dot: "bg-sante-600", btn: "bg-petrol-900 hover:bg-petrol-800" };
         const ver = app && app.version ? app.version : "";
