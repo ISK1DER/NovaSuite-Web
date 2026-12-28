@@ -2915,7 +2915,7 @@
       trackDownloadEvent(app, url);
       showToast(
         "Téléchargement .exe lancé",
-        `${app.name} ${app.version || ""} : si Windows SmartScreen affiche un écran bleu (absence de certification .exe payante), cliquez « Informations complémentaires » → « Exécuter quand même ».`
+        `${app.name} ${app.version || ""} : si Windows SmartScreen affiche un avertissement à l’installation, cliquez « Informations complémentaires » → « Exécuter quand même ».`
       );
 
       if (/\.(exe|msi|zip)(\?|$)/i.test(url)) {
@@ -3006,7 +3006,7 @@
               </button>
               ${brochureBtn}
               ${isSafeHttpUrl(app.storeUrl) ? `<a href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-[#0078D4] hover:bg-[#106EBE] text-white shadow-sm transition-colors whitespace-nowrap shrink-0">Microsoft Store</a>` : ""}
-              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" title="Installeur direct .exe — Windows SmartScreen peut demander « Informations complémentaires → Exécuter quand même » (certification .exe non activée)." class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
+              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" title="Installeur direct Windows (.exe) — Si Windows SmartScreen s’affiche, cliquez « Informations complémentaires → Exécuter quand même »." class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
                 Télécharger (.exe)
               </button>`
           : `<span class="text-[11px] font-medium text-ink-500">${escapeHtml(app.statusLabel || "Planifié")} • Sortie prochaine</span>
@@ -4058,7 +4058,7 @@
               ${readmeBtn}
             </div>
             <div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed">
-              <strong>Information téléchargement direct (.exe) :</strong> Windows Defender SmartScreen peut afficher un écran bleu de blocage car l’installeur <code>.exe</code> ne dispose pas encore de certification payante (Code Signing). Cliquez sur <strong>« Informations complémentaires »</strong> puis <strong>« Exécuter quand même »</strong> pour installer normalement.
+              <strong>Information téléchargement direct (.exe) :</strong> si Windows Defender SmartScreen affiche un avertissement de sécurité, cliquez sur <strong>« Informations complémentaires »</strong> puis <strong>« Exécuter quand même »</strong> pour installer normalement.
             </div>
           </div>`
         : "";
@@ -4978,7 +4978,7 @@
           </div>
           <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
             <p class="font-display font-extrabold text-sm text-amber-900 mb-1.5">Démarrer en 3 min • Note Windows SmartScreen</p>
-            <p class="text-amber-900/90 leading-relaxed">Installez <strong>VoyageNova Pro ${escapeHtml(ver)}</strong> et activez le <strong>Mode Démo 1-clic</strong> (4 bureaux, 20 clients, 2 Omra). Si Windows affiche un écran bleu SmartScreen (absence de certification <code>.exe</code> payante avant la validation Microsoft Store), cliquez sur <strong>« Informations complémentaires » → « Exécuter quand même »</strong>.</p>
+            <p class="text-amber-900/90 leading-relaxed">Installez <strong>VoyageNova Pro ${escapeHtml(ver)}</strong> et activez le <strong>Mode Démo 1-clic</strong> (4 bureaux, 20 clients, 2 Omra). Si Windows SmartScreen affiche un avertissement à l’installation, cliquez sur <strong>« Informations complémentaires » → « Exécuter quand même »</strong>.</p>
           </div>
         </div>
 
