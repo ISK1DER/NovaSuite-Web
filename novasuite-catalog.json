@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-28T22:05:12.890Z",
+    "generatedAt":  "2026-12-28T23:02:24.027Z",
     "apps":  [
                  {
                      "id":  "dentanova",
@@ -208,7 +208,7 @@
                  {
                      "id":  "voyagenova-pro",
                      "name":  "VoyageNova Pro",
-                     "version":  "v1.0.2",
+                     "version":  "v1.0.3",
                      "domain":  "immobilier",
                      "domainLabel":  "Immobilier \u0026 Voyages",
                      "status":  "available",
@@ -228,7 +228,7 @@
 
                                     ],
                      "downloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest",
-                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.2.exe",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.3.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/VoyageNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#0C4A6E",
