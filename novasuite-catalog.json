@@ -208,7 +208,7 @@
                  {
                      "id":  "voyagenova-pro",
                      "name":  "VoyageNova Pro",
-                     "version":  "v1.0.7",
+                     "version":  "v1.0.8",
                      "domain":  "immobilier",
                      "domainLabel":  "Immobilier \u0026 Voyages",
                      "status":  "available",
@@ -221,7 +221,7 @@
                                       "Module Omra \u0026 Hajj : groupes, passeports/visas (alertes expiration), Rooming List (Quad/Triple/Double) \u0026 badges pèlerins PDF",
                                       "Billetterie aérienne, hôtels, voyages organisés, Vouchers PDF \u0026 suivi fournisseurs/compagnies",
                                       "Paiements par tranches DT, TVA sur marge, Timbre, XML TEIF 1.8.8 \u0026 rappels départs WhatsApp (0 DT)",
-                                      "Synchro temps réel multi-postes LAN (compteur live) \u0026 RBAC strict 4 profils personnalisables (Gérant, Agent, Omra, Comptable)"
+                                      "Synchro temps réel multi-postes LAN (compteur live), CRUD intégral, mobile QR/PWA responsive, 11 PDF logo & Signature/Cachet & RBAC strict 4 profils"
                                   ],
                      "hasBrochure":  true,
                      "offer":  "Être informé de la sortie",
@@ -229,7 +229,7 @@
 
                                     ],
                      "downloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest",
-                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.7.exe",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.8.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/VoyageNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#0C4A6E",
