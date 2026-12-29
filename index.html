@@ -169,21 +169,44 @@
   </script>
 
   <style>
+    :root {
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+      --focus-ring: #0284C7;
+    }
+
     *, *::before, *::after {
       box-sizing: border-box;
     }
 
     html {
-      max-width: 100vw;
-      overflow-x: hidden;
+      max-width: 100%;
+      overflow-x: clip;
       -webkit-text-size-adjust: 100%;
     }
 
     body {
-      max-width: 100vw;
-      overflow-x: hidden;
+      max-width: 100%;
+      overflow-x: clip;
       position: relative;
       background-color: #FFFFFF;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    @media (hover: hover) {
+      button:active:not(:disabled) {
+        transform: scale(0.985);
+      }
     }
 
     img, svg, video, canvas {
@@ -193,11 +216,15 @@
     .hero-fluid-title {
       font-size: clamp(1.9rem, 4.3vw + 0.65rem, 3.2rem);
       line-height: 1.12;
+      overflow-wrap: break-word;
+      min-width: 0;
     }
 
     .section-fluid-title {
       font-size: clamp(1.6rem, 3.1vw + 0.6rem, 2.35rem);
       line-height: 1.18;
+      overflow-wrap: break-word;
+      min-width: 0;
     }
 
     .no-scrollbar::-webkit-scrollbar {
@@ -216,8 +243,8 @@
 
     .reveal-up {
       opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(16px);
+      transition: opacity 0.48s var(--ease-out), transform 0.48s var(--ease-out);
       will-change: opacity, transform;
     }
     .reveal-up.is-visible {
@@ -228,7 +255,7 @@
     @keyframes cardFadeIn {
       from {
         opacity: 0;
-        transform: translateY(12px) scale(0.99);
+        transform: translateY(10px) scale(0.985);
       }
       to {
         opacity: 1;
@@ -236,7 +263,7 @@
       }
     }
     .card-enter {
-      animation: cardFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation: cardFadeIn 0.32s var(--ease-out) both;
     }
 
     @keyframes floatSlow {
@@ -255,7 +282,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
     .panel-animate {
-      animation: panelSwitch 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation: panelSwitch 0.24s var(--ease-out) both;
     }
 
     .btn-shimmer {
@@ -265,16 +292,17 @@
     .btn-shimmer::after {
       content: "";
       position: absolute;
-      top: 0;
-      left: -100%;
+      inset: 0;
       width: 60%;
-      height: 100%;
       background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
-      transform: skewX(-20deg);
-      transition: left 0.65s ease;
+      transform: translateX(-180%) skewX(-20deg);
+      transition: transform 0.55s var(--ease-out);
+      pointer-events: none;
     }
-    .btn-shimmer:hover::after {
-      left: 140%;
+    @media (hover: hover) {
+      .btn-shimmer:hover::after {
+        transform: translateX(260%) skewX(-20deg);
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -3165,7 +3193,7 @@
       opticnova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="4" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><rect x="21" y="14" width="11" height="9" rx="3.5" stroke="#FFFFFF" stroke-width="2.6"/><path d="M15 18 Q18 15.5 21 18" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><path d="M27.5 6.5C27.5 8.4 28.2 9.1 30.1 9.1C28.2 9.1 27.5 9.8 27.5 11.7C27.5 9.8 26.8 9.1 24.9 9.1C26.8 9.1 27.5 8.4 27.5 6.5Z" fill="#FBBF24"/></svg>`,
       comptanova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="7" y="6" width="22" height="24" rx="4" stroke="#FFFFFF" stroke-width="2.4"/><rect x="11" y="10" width="14" height="5" rx="1.5" fill="#7DD3FC"/><circle cx="13" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="20" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="20" r="1.7" fill="#FBBF24"/><circle cx="13" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="18" cy="25" r="1.7" fill="#FFFFFF"/><circle cx="23" cy="25" r="1.7" fill="#FBBF24"/></svg>`,
       edunova: `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8L5 14.5L18 21L31 14.5L18 8Z" fill="#FFFFFF"/><path d="M10 17.5V24C10 26.2 13.6 28 18 28C22.4 28 26 26.2 26 24V17.5L18 21.5L10 17.5Z" fill="#A7F3D0"/><path d="M29 15.5V23.5" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/><circle cx="29" cy="24.5" r="1.8" fill="#FBBF24"/></svg>`,
-      "voyagenova-pro": `<svg viewBox="0 0 36 36" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M29 11L19.5 16.5L12 10.5L9.5 12L15.2 18.8L10.5 21.5L7.5 19.5L5.5 20.8L9.2 24.5L11.2 28.5L12.8 27.5L12.2 23.8L17.2 21.2L20.5 29L23 27.5L21 18.5L30.5 13C31.5 12.4 31.8 11.4 31.2 10.7C30.6 10.1 29.8 10.5 29 11Z" fill="#FFFFFF"/><circle cx="26.5" cy="8" r="2.2" fill="#FBBF24"/></svg>`
+      "voyagenova-pro": `<svg viewBox="0 0 512 512" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="#E0F2FE" stroke-opacity="0.82" stroke-width="16" stroke-linecap="round"><circle cx="256" cy="256" r="168"/><ellipse cx="256" cy="256" rx="88" ry="168"/><line x1="88" y1="256" x2="424" y2="256"/><path d="M116 172 Q256 206 396 172"/><path d="M116 340 Q256 306 396 340"/><line x1="256" y1="68" x2="256" y2="444"/></g><g fill="#E0F2FE" fill-opacity="0.95"><polygon points="256,48 242,96 270,96"/><polygon points="256,464 242,416 270,416"/><polygon points="48,256 96,242 96,270"/><polygon points="464,256 416,242 416,270"/></g><path d="M106 130 A42 42 0 1 0 162 182 A32 32 0 1 1 106 130 Z" fill="#FBBF24"/><polygon points="154,118 159,132 174,132 162,141 167,155 154,146 141,155 146,141 134,132 149,132" fill="#FDE047"/><path d="M96 320 C68 402 198 402 362 212 L338 200 C192 348 100 364 104 302 Z" fill="#F97316"/><path d="M430 108 C438 100 448 104 442 116 L396 176 L432 254 L414 266 L362 208 L334 236 L342 268 L328 278 L308 244 L274 228 L284 214 L314 220 L344 192 L286 140 L298 124 L376 156 Z" fill="#FFFFFF"/></svg>`
     };
 
     const SHOWCASE_THEMES = {
@@ -3268,7 +3296,7 @@
       "voyagenova-pro": {
         bannerGradient: "from-[#041E30] via-[#0C4A6E] to-[#0284C7]",
         badgePill: "bg-orange-400/20 text-orange-200 border-orange-300/30",
-        iconBox: "from-[#0C4A6E] to-[#EA580C] border-sky-300/30",
+        iconBox: "from-[#072B47] via-[#0C4A6E] to-[#0284C7] border-sky-300/40",
         summaryText: "text-sky-100/95",
         primaryBtn: "bg-white text-[#0C4A6E] hover:bg-sky-50",
         primaryBtnIcon: "text-[#EA580C]",
@@ -4871,7 +4899,7 @@
         <div class="text-white rounded-3xl p-6 sm:p-8 border-b-4 border-[#EA580C]" style="background: linear-gradient(135deg, #041E30 0%, #0C4A6E 55%, #0284C7 100%);">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
             <div class="flex items-start gap-3.5">
-              <div class="w-14 h-14 rounded-2xl p-2.5 flex items-center justify-center shadow-md shrink-0 border border-sky-300/40" style="background: linear-gradient(135deg, #0C4A6E 0%, #EA580C 100%);">
+              <div class="w-14 h-14 rounded-2xl p-2 flex items-center justify-center shadow-md shrink-0 border border-sky-300/40" style="background: linear-gradient(135deg, #072B47 0%, #0C4A6E 55%, #0284C7 100%);">
                 ${SHOWCASE_ICONS["voyagenova-pro"]}
               </div>
               <div>
