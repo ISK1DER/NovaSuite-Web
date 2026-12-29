@@ -208,7 +208,7 @@
                  {
                      "id":  "voyagenova-pro",
                      "name":  "VoyageNova Pro",
-                     "version":  "v1.0.6",
+                     "version":  "v1.0.7",
                      "domain":  "immobilier",
                      "domainLabel":  "Immobilier \u0026 Voyages",
                      "status":  "available",
@@ -229,7 +229,7 @@
 
                                     ],
                      "downloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest",
-                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.6.exe",
+                     "directDownloadUrl":  "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.0.7.exe",
                      "readmeUrl":  "https://github.com/ISK1DER/VoyageNova-Pro#readme",
                      "branding":  {
                                       "primary":  "#0C4A6E",
