@@ -220,7 +220,8 @@
                      "features":  [
                                       "Module Omra \u0026 Hajj : groupes, passeports/visas (alertes expiration), Rooming List (Quad/Triple/Double) \u0026 badges pèlerins PDF",
                                       "Billetterie aérienne, hôtels, voyages organisés, Vouchers PDF \u0026 suivi fournisseurs/compagnies",
-                                      "Paiements par tranches DT, TVA sur marge, Timbre, XML TEIF 1.8.8 \u0026 rappels départs WhatsApp (0 DT)"
+                                      "Paiements par tranches DT, TVA sur marge, Timbre, XML TEIF 1.8.8 \u0026 rappels départs WhatsApp (0 DT)",
+                                      "Synchro temps réel multi-postes LAN (compteur live) \u0026 RBAC strict 4 profils personnalisables (Gérant, Agent, Omra, Comptable)"
                                   ],
                      "hasBrochure":  true,
                      "offer":  "Être informé de la sortie",
