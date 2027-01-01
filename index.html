@@ -191,6 +191,58 @@
       position: relative;
       background-color: #FFFFFF;
       font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    /* Dark Mode editorial overrides (zero !important) */
+    html[data-theme="dark"] body {
+      background-color: #0B1120;
+      color: #E2E8F0;
+    }
+    html[data-theme="dark"] header {
+      background-color: rgba(11, 17, 32, 0.92);
+      border-color: rgba(148, 163, 184, 0.18);
+    }
+    html[data-theme="dark"] .bg-white,
+    html[data-theme="dark"] .bg-white\/98,
+    html[data-theme="dark"] .bg-white\/95 {
+      background-color: #111827;
+    }
+    html[data-theme="dark"] .bg-surface,
+    html[data-theme="dark"] .bg-slate-50,
+    html[data-theme="dark"] .bg-slate-100 {
+      background-color: #1E293B;
+    }
+    html[data-theme="dark"] .border-slate-200,
+    html[data-theme="dark"] .border-slate-200\/90,
+    html[data-theme="dark"] .border-slate-200\/80,
+    html[data-theme="dark"] .border-slate-100 {
+      border-color: rgba(148, 163, 184, 0.2);
+    }
+    html[data-theme="dark"] .text-ink-900,
+    html[data-theme="dark"] .text-ink-800 {
+      color: #F8FAFC;
+    }
+    html[data-theme="dark"] .text-ink-700,
+    html[data-theme="dark"] .text-ink-600 {
+      color: #CBD5E1;
+    }
+    html[data-theme="dark"] .text-ink-500,
+    html[data-theme="dark"] .text-ink-400 {
+      color: #94A3B8;
+    }
+    html[data-theme="dark"] .bg-gradient-to-b.from-white {
+      background-image: linear-gradient(to bottom, #0B1120, #0F172A, #0B1120);
+    }
+    html[data-theme="dark"] input,
+    html[data-theme="dark"] select,
+    html[data-theme="dark"] textarea {
+      background-color: #0F172A;
+      color: #F8FAFC;
+      border-color: rgba(148, 163, 184, 0.28);
+    }
+    html[dir="rtl"] body {
+      text-align: right;
     }
 
     a:focus-visible,
@@ -555,8 +607,21 @@
 
         <!-- Actions Droite -->
         <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <!-- Sélecteur de langue FR / AR / EN -->
+          <div class="inline-flex items-center rounded-xl bg-surface border border-slate-200 p-0.5 text-[11px] font-bold" role="group" aria-label="Langue / Language / اللغة">
+            <button type="button" data-lang-btn="fr" onclick="setWebLang('fr')" class="px-2 py-1.5 rounded-lg transition-colors bg-petrol-900 text-white">FR</button>
+            <button type="button" data-lang-btn="ar" onclick="setWebLang('ar')" class="px-2 py-1.5 rounded-lg transition-colors text-ink-600 hover:text-ink-900">AR</button>
+            <button type="button" data-lang-btn="en" onclick="setWebLang('en')" class="px-2 py-1.5 rounded-lg transition-colors text-ink-600 hover:text-ink-900">EN</button>
+          </div>
+
+          <!-- Bascule Thème Clair / Sombre -->
+          <button id="theme-toggle-btn" type="button" onclick="toggleWebTheme()" aria-label="Changer de thème" title="Clair / Sombre" class="w-9 h-9 rounded-xl bg-surface hover:bg-slate-200/70 text-ink-700 border border-slate-200 inline-flex items-center justify-center transition-colors shrink-0">
+            <svg id="theme-icon-moon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg id="theme-icon-sun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </button>
+
           <a href="#catalogue" onclick="navigateToDomain('all')" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-surface hover:bg-slate-100 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
-            <span>Catalogue (<span data-domain-count="all">13</span>)</span>
+            <span><span data-i18n="navCatalog">Catalogue</span> (<span data-domain-count="all">13</span>)</span>
           </a>
 
           <a href="https://wa.me/21623646943?text=Bonjour%20NovaSuite%2C%20je%20souhaite%20découvrir%20vos%20solutions%20logicielles." data-wa-link data-wa-text="Bonjour NovaSuite, je souhaite découvrir vos solutions logicielles." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm shadow-emerald-600/20 transition-all duration-200 hover:-translate-y-0.5 btn-shimmer">
@@ -1676,7 +1741,10 @@
           { title: "06. Tablette PWA Wi-Fi, Scanner OCR & Sécurité", desc: "Companion PWA sur LAN Wi-Fi prioritaire (PIN + JWT, photo fauteuil, signature, .ics), Scanner Archives Mobile Smart OCR (OCR local FR/AR + pré-remplissage fiche patient/facture/devis + conservation photo originale), reprise Archives Papier WIA/TWAIN + CSV/Excel, .dentapack, Cloud AES-256, touche F9 et Lecture Seule à vie." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (15 dossiers) • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/DentaNova-Pro/releases/download/v2.2.4/DentaNova-Pro-Setup-2.2.4.exe",
+        downloadUrl: "https://github.com/ISK1DER/DentaNova-Pro/releases/latest/download/DentaNova-Pro-Setup-2.3.0.exe",
+        msStoreProductId: "9NNQXLNTB937",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9NNQXLNTB937?cid=novasuite_web",
+        msStoreAvailable: true,
         readmeUrl: "https://github.com/ISK1DER/DentaNova-Pro#readme",
         hasBrochure: true
       },
@@ -1714,7 +1782,10 @@
           { title: "08. Scanner Mobile OCR, Stock & Utilisateurs RBAC", desc: "Scanner Archives Mobile Smart OCR (capture caméra PWA + OCR local FR/AR + pré-remplissage fiche patient/facture/document + conservation photo originale), onglet dédié Utilisateurs & Rôles (Titulaire, Collaborateur, Aide-soignant, Secrétaire, Infirmier, Personnel + secret médical), Stock & Stérilisation, Import CSV, .medpack, Cloud AES-256 et F9." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (15 dossiers) • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/MedNova-Pro/releases/download/v2.1.6/MedNova-Pro-Setup-2.1.6.exe",
+        downloadUrl: "https://github.com/ISK1DER/MedNova-Pro/releases/latest/download/MedNova-Pro-Setup-2.2.0.exe",
+        msStoreProductId: "9NT5DZC771PJ",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9NT5DZC771PJ?cid=novasuite_web",
+        msStoreAvailable: false,
         readmeUrl: "https://github.com/ISK1DER/MedNova-Pro#readme",
         hasBrochure: true
       },
@@ -1750,7 +1821,10 @@
           { title: "06. Caisse DT, CNAM, TEIF & Sécurité", desc: "TVA 7 % & 19 % sur la même facture, Timbre, RAS, Avoirs, bordereaux CNAM 60j, assurances TN, Clôture Z, XML El Fatoora TEIF 1.8.8, /tv, /pwa et .optibackup AES-256-GCM." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Installation LAN offerte (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/OpticNova-Pro/releases/download/v1.1.5/OpticNova-Pro-Setup-1.1.5.exe",
+        downloadUrl: "https://github.com/ISK1DER/OpticNova-Pro/releases/latest/download/OpticNova-Pro-Setup-1.2.0.exe",
+        msStoreProductId: "9N22WZFSW6NR",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9N22WZFSW6NR?cid=novasuite_web",
+        msStoreAvailable: false,
         readmeUrl: "https://github.com/ISK1DER/OpticNova-Pro#readme",
         hasBrochure: true
       },
@@ -1786,7 +1860,10 @@
           { title: "06. Immos, Clôture N→N+1, GED & Sécurité", desc: "Amortissements linéaire/dégressif, audit révision /100, clôture SHA-256 + À-Nouveaux N+1, GED/PWA, imports Sage/FEC/NovaSuite et .comptabackup AES-256." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (TN + FR + Trésorerie)",
-        downloadUrl: "https://github.com/ISK1DER/ComptaNova-Pro/releases/download/v1.0.4/ComptaNova-Pro-Setup-1.0.4.exe",
+        downloadUrl: "https://github.com/ISK1DER/ComptaNova-Pro/releases/latest/download/ComptaNova-Pro-Setup-1.1.0.exe",
+        msStoreProductId: "9NQB9MT5N6KZ",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9NQB9MT5N6KZ?cid=novasuite_web",
+        msStoreAvailable: false,
         readmeUrl: "https://github.com/ISK1DER/ComptaNova-Pro#readme",
         hasBrochure: true
       },
@@ -1958,8 +2035,10 @@
           { title: "06. WhatsApp 0 DT, TV (/tv), PWA (/pwa), Synchro LAN & RBAC", desc: "Rappels tranches, convocations J-3 & promos WhatsApp (0 DT). Écran TV Vitrine (/tv) multilingue avec QR WhatsApp. Companion Mobile PWA Pro (/pwa) : scanner MRZ ICAO TD3 + embarquement Omra/Circuits, interface responsive mobile complète (drawer & champs labellisés). CRUD intégral (ajout/modif/suppression sécurisés) sur tous les modules, 11 modèles PDF détaillés avec logo agence & bloc Signature/Cachet, synchro LAN temps réel (SSE), audit 3 couches (local, intra-agence, relais), RBAC strict 4 profils, FR/AR RTL/EN & .voybackup AES-256-GCM." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic (4 bureaux, 20 clients, 2 Omra) • Multi-Bureaux inclus",
-        downloadUrl: "https://github.com/ISK1DER/VoyageNova-Pro/releases/download/v1.1.1/VoyageNova-Pro-Setup-1.1.1.exe",
-        storeUrl: null,
+        downloadUrl: "https://github.com/ISK1DER/VoyageNova-Pro/releases/latest/download/VoyageNova-Pro-Setup-1.2.2.exe",
+        msStoreProductId: "9NGWLRN2GGN3",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9NGWLRN2GGN3?cid=novasuite_web",
+        msStoreAvailable: false,
         readmeUrl: "https://github.com/ISK1DER/VoyageNova-Pro#readme",
         hasBrochure: true
       },
@@ -2051,7 +2130,10 @@
           { title: "06. Emploi du temps, PWA Éducation & Cloud", desc: "Détection automatique des conflits d'horaires, cartes apprenants QR, PWA mobile installable (/pwa QR LAN), RBAC, audit, Support persistant et Cloud AES-256." }
         ],
         offer: "Essai gratuit intégral 30 jours (0 DT) • Mode Démo 1-clic • Élèves illimités (Annuel & À vie)",
-        downloadUrl: "https://github.com/ISK1DER/EduNova-School/releases/download/v1.1.5/EduNova-School-Setup-1.1.5.exe",
+        downloadUrl: "https://github.com/ISK1DER/EduNova-School/releases/latest/download/EduNova-School-Setup-1.2.0.exe",
+        msStoreProductId: "9NT26NFPG6WM",
+        directInstallerUrl: "https://get.microsoft.com/installer/download/9NT26NFPG6WM?cid=novasuite_web",
+        msStoreAvailable: false,
         readmeUrl: "https://github.com/ISK1DER/EduNova-School#readme",
         hasBrochure: true
       }
@@ -2494,9 +2576,14 @@
                 </h3>
               </div>
             </div>
-            <button type="button" onclick="triggerDirectDownload('${escapeHtml(activeApp.id)}')" class="px-3.5 py-2 rounded-xl ${prof.btnClass} text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
-              Télécharger (.exe)
-            </button>
+            ${hasLiveDirectInstaller(activeApp)
+              ? `<a href="${escapeHtml(activeApp.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(activeApp.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb('downloadWindowsSub'))}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl ${prof.btnClass} text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
+                  <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>${escapeHtml(tWeb('downloadWindows'))}</span>
+                </a>`
+              : `<button type="button" onclick="openWhatsAppModal('${escapeHtml(activeApp.domainLabel)}', '${escapeHtml(activeApp.name)}', 'trial')" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
+                  ${escapeHtml(tWeb('publishingSoonShort'))}
+                </button>`}
           </div>
 
           <div class="grid grid-cols-3 gap-2.5 ${sanitizeClassTokens(prof.barClass, 'bg-ink-900')} text-white rounded-2xl p-3.5">
@@ -2801,6 +2888,10 @@
             modalSpecs: (Array.isArray(remoteApp.modalSpecs) && remoteApp.modalSpecs.length > 0) ? remoteApp.modalSpecs : (meta.modalSpecs || []),
             hasBrochure: Boolean(remoteApp.hasBrochure || meta.hasBrochure || BROCHURE_RENDERERS[id] || id === "dentanova"),
             downloadUrl: remoteApp.status === "available" ? bestDownloadUrl : null,
+            msStoreProductId: typeof remoteApp.msStoreProductId === "string" && /^[A-Z0-9]{12}$/i.test(remoteApp.msStoreProductId.trim()) ? remoteApp.msStoreProductId.trim() : null,
+            directInstallerUrl: isSafeDirectInstallerUrl(remoteApp.directInstallerUrl) ? remoteApp.directInstallerUrl.trim() : null,
+            msStoreAvailable: Boolean(remoteApp.msStoreAvailable === true && isSafeDirectInstallerUrl(remoteApp.directInstallerUrl)),
+            msStoreLastCheckedAt: typeof remoteApp.msStoreLastCheckedAt === "string" ? remoteApp.msStoreLastCheckedAt : null,
             readmeUrl: isSafeHttpUrl(remoteApp.readmeUrl) ? remoteApp.readmeUrl.trim() : null
           };
         });
@@ -2867,10 +2958,17 @@
         seen.add(id);
         const sa = staticById.get(id);
         if (!sa) return ra;
+        // Préserve toujours les champs Microsoft Store Direct Download issus de novasuite-catalog.json
+        const storeOverlay = {
+          msStoreProductId: sa.msStoreProductId || ra.msStoreProductId || null,
+          directInstallerUrl: sa.directInstallerUrl || ra.directInstallerUrl || null,
+          msStoreAvailable: Boolean(sa.msStoreAvailable === true || ra.msStoreAvailable === true),
+          msStoreLastCheckedAt: sa.msStoreLastCheckedAt || ra.msStoreLastCheckedAt || null
+        };
         // Ne jamais rétrograder une app déjà disponible dans le catalogue statique déployé
-        if (sa.status === "available" && ra.status !== "available") return sa;
-        if (sa.status === "available" && ra.status === "available" && _isNewerVersion(sa.version, ra.version)) return sa;
-        return ra;
+        if (sa.status === "available" && ra.status !== "available") return { ...sa, ...storeOverlay };
+        if (sa.status === "available" && ra.status === "available" && _isNewerVersion(sa.version, ra.version)) return { ...sa, ...storeOverlay };
+        return { ...ra, ...storeOverlay };
       });
       for (const sa of staticApps) {
         const id = String(sa.id || "").toLowerCase();
@@ -2931,6 +3029,143 @@
       } catch (err) {
         console.warn("Tracking download ignoré:", err);
       }
+    }
+
+    // =========================================================
+    // I18N (FR / AR RTL / EN) & DIRECT INSTALLER HELPERS
+    // =========================================================
+    const WEB_I18N = {
+      fr: {
+        navCatalog: "Catalogue",
+        downloadWindows: "Télécharger pour Windows",
+        downloadWindowsSub: "Installeur officiel signé Microsoft (.exe) — Téléchargement direct",
+        msSignedBadge: "Signé Microsoft • Téléchargement direct",
+        publishingSoonCta: "En cours de publication Microsoft Store — Demander une démo",
+        publishingSoonShort: "Publication en cours — Démo",
+        publishingSoonBadge: "En cours de publication Microsoft Store",
+        detailsBtn: "Fiche détaillée",
+        brochureBtn: "Brochure PDF",
+        notifyBtn: "Être informé",
+        altGithubExe: "Téléchargement alternatif GitHub (.exe)",
+        smartScreenAltNote: "Information téléchargement alternatif GitHub (.exe) : si Windows Defender SmartScreen affiche un avertissement, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».",
+        directStartedTitle: "Téléchargement officiel lancé",
+        directStartedDesc: "Installeur Windows signé Microsoft (.exe) en cours de téléchargement direct."
+      },
+      en: {
+        navCatalog: "Catalog",
+        downloadWindows: "Download for Windows",
+        downloadWindowsSub: "Official Microsoft-signed installer (.exe) — Direct download",
+        msSignedBadge: "Microsoft-signed • Direct download",
+        publishingSoonCta: "Publishing soon — Request Demo",
+        publishingSoonShort: "Publishing soon — Demo",
+        publishingSoonBadge: "Publishing soon on Microsoft Store",
+        detailsBtn: "Details",
+        brochureBtn: "PDF Brochure",
+        notifyBtn: "Notify me",
+        altGithubExe: "Alternative GitHub installer (.exe)",
+        smartScreenAltNote: "Alternative GitHub (.exe) note: if Windows Defender SmartScreen appears, click “More info” then “Run anyway”.",
+        directStartedTitle: "Official download started",
+        directStartedDesc: "Microsoft-signed Windows installer (.exe) is downloading directly."
+      },
+      ar: {
+        navCatalog: "الدليل",
+        downloadWindows: "تحميل لنظام ويندوز",
+        downloadWindowsSub: "مثبّت رسمي موقّع من مايكروسوفت (.exe) — تحميل مباشر",
+        msSignedBadge: "موقّع من مايكروسوفت • تحميل مباشر",
+        publishingSoonCta: "قيد النشر — اطلب نسخة تجريبية",
+        publishingSoonShort: "قيد النشر — نسخة تجريبية",
+        publishingSoonBadge: "قيد النشر على متجر مايكروسوفت",
+        detailsBtn: "التفاصيل",
+        brochureBtn: "كتيّب PDF",
+        notifyBtn: "أعلمني عند الإطلاق",
+        altGithubExe: "مثبّت بديل GitHub (.exe)",
+        smartScreenAltNote: "ملاحظة المثبّت البديل GitHub (.exe): إذا ظهر تحذير Windows SmartScreen، انقر «معلومات إضافية» ثم «التشغيل على أي حال».",
+        directStartedTitle: "بدأ التحميل الرسمي",
+        directStartedDesc: "جاري تحميل مثبّت ويندوز الرسمي الموقّع من مايكروسوفت (.exe) مباشرة."
+      }
+    };
+
+    let currentWebLang = "fr";
+    let currentWebTheme = "light";
+
+    function tWeb(key) {
+      const dict = WEB_I18N[currentWebLang] || WEB_I18N.fr;
+      return dict[key] || WEB_I18N.fr[key] || key;
+    }
+
+    function isSafeDirectInstallerUrl(url) {
+      return typeof url === "string" && /^https:\/\/get\.microsoft\.com\/installer\/download\/[A-Z0-9]{12}(\?.*)?$/i.test(url.trim());
+    }
+
+    function hasLiveDirectInstaller(app) {
+      return Boolean(app && app.msStoreAvailable === true && isSafeDirectInstallerUrl(app.directInstallerUrl));
+    }
+
+    function applyWebLangUi() {
+      document.documentElement.lang = currentWebLang;
+      document.documentElement.dir = currentWebLang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        const active = btn.getAttribute("data-lang-btn") === currentWebLang;
+        btn.className = active
+          ? "px-2 py-1.5 rounded-lg transition-colors bg-petrol-900 text-white"
+          : "px-2 py-1.5 rounded-lg transition-colors text-ink-600 hover:text-ink-900";
+      });
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (key) el.textContent = tWeb(key);
+      });
+    }
+
+    function setWebLang(lang) {
+      if (!WEB_I18N[lang]) return;
+      currentWebLang = lang;
+      try {
+        localStorage.setItem("novasuite_web_lang", lang);
+      } catch {
+        // Ignore storage errors
+      }
+      applyWebLangUi();
+      refreshAllCatalogViews();
+    }
+
+    function applyWebThemeUi() {
+      document.documentElement.dataset.theme = currentWebTheme;
+      const moon = document.getElementById("theme-icon-moon");
+      const sun = document.getElementById("theme-icon-sun");
+      if (moon && sun) {
+        moon.classList.toggle("hidden", currentWebTheme === "dark");
+        sun.classList.toggle("hidden", currentWebTheme !== "dark");
+      }
+    }
+
+    function toggleWebTheme() {
+      currentWebTheme = currentWebTheme === "dark" ? "light" : "dark";
+      try {
+        localStorage.setItem("novasuite_web_theme", currentWebTheme);
+      } catch {
+        // Ignore storage errors
+      }
+      applyWebThemeUi();
+    }
+
+    function initWebLangAndTheme() {
+      try {
+        const savedLang = localStorage.getItem("novasuite_web_lang");
+        if (savedLang && WEB_I18N[savedLang]) currentWebLang = savedLang;
+        const savedTheme = localStorage.getItem("novasuite_web_theme");
+        if (savedTheme === "dark" || savedTheme === "light") currentWebTheme = savedTheme;
+      } catch {
+        // Ignore storage errors
+      }
+      applyWebLangUi();
+      applyWebThemeUi();
+    }
+
+    function trackDirectInstallerClick(appId) {
+      const app = APPS_CATALOG.find(a => a.id === appId);
+      if (!app || !hasLiveDirectInstaller(app)) return;
+      trackDownloadEvent(app, app.directInstallerUrl);
+      showToast(tWeb("directStartedTitle"), `${app.name} ${app.version || ""} — ${tWeb("directStartedDesc")}`);
     }
 
     function triggerDirectDownload(appId) {
@@ -3026,22 +3261,30 @@
 
         const brochureBtn = (app.hasBrochure || BROCHURE_RENDERERS[app.id])
           ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3 py-2.5 rounded-xl text-xs font-semibold bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 transition-colors whitespace-nowrap shrink-0">
-                Brochure PDF
+                ${escapeHtml(tWeb("brochureBtn"))}
               </button>`
           : "";
 
+        const isDirectLive = hasLiveDirectInstaller(app);
+        const primaryDownloadAction = isDirectLive
+          ? `<a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>${escapeHtml(tWeb("downloadWindows"))}</span>
+              </a>`
+          : `<button type="button" data-action="notify-app" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml(app.name)}" data-intent="trial" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span>
+                <span>${escapeHtml(tWeb("publishingSoonCta"))}</span>
+              </button>`;
+
         const footerActions = isAvailable
           ? `<button type="button" data-action="open-app" data-app-id="${escapeHtml(app.id)}" class="w-full sm:w-auto text-center px-3 py-2.5 rounded-xl text-xs font-semibold ${app.accentLight} ${app.accentText} hover:opacity-85 transition-opacity whitespace-nowrap shrink-0">
-                Fiche détaillée
+                ${escapeHtml(tWeb("detailsBtn"))}
               </button>
               ${brochureBtn}
-              ${isSafeHttpUrl(app.storeUrl) ? `<a href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-[#0078D4] hover:bg-[#106EBE] text-white shadow-sm transition-colors whitespace-nowrap shrink-0">Microsoft Store</a>` : ""}
-              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" title="Installeur direct Windows (.exe) — Si Windows SmartScreen s’affiche, cliquez « Informations complémentaires → Exécuter quand même »." class="w-full sm:w-auto text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
-                Télécharger (.exe)
-              </button>`
+              ${primaryDownloadAction}`
           : `<span class="text-[11px] font-medium text-ink-500">${escapeHtml(app.statusLabel || "Planifié")} • Sortie prochaine</span>
               <button type="button" data-action="notify-app" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml(app.name)}" data-intent="notify" class="w-full sm:w-auto text-center px-4 py-2.5 rounded-xl text-xs font-semibold bg-ink-900 text-white hover:bg-cobalt-600 transition-colors whitespace-nowrap shrink-0">
-                Être informé
+                ${escapeHtml(tWeb("notifyBtn"))}
               </button>`;
 
         return `
@@ -3769,10 +4012,14 @@
             </div>
 
             <div class="lg:col-span-4 flex flex-col gap-3">
-              <button type="button" onclick="triggerDirectDownload('${escapeHtml(app.id)}')" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all whitespace-nowrap">
-                <svg class="w-4 h-4 sm:w-5 sm:h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>Télécharger ${escapeHtml(ver)} • Essai 30j (0 DT)</span>
-              </button>
+              ${hasLiveDirectInstaller(app)
+                ? `<a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all whitespace-nowrap">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>${escapeHtml(tWeb("downloadWindows"))} • ${escapeHtml(ver)}</span>
+                  </a>`
+                : `<button type="button" onclick="openWhatsAppModal('${escapeHtml(app.domainLabel)}', '${escapeHtml(app.name)}', 'trial')" class="w-full inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-ink-900 font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all">
+                    <span>${escapeHtml(tWeb("publishingSoonCta"))}</span>
+                  </button>`}
               <div class="grid grid-cols-2 gap-2.5">
                 ${brochureBtnHtml}
                 <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3.5 py-3 rounded-xl transition-colors whitespace-nowrap">
@@ -4022,9 +4269,13 @@
 
       const ctaBtn = rec.isDirectDownload
         ? `<div class="flex flex-wrap gap-2 shrink-0">
-            <button type="button" data-action="download-app" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
-              Télécharger ${escapeHtml(targetVer)} (.exe)
-            </button>
+            ${hasLiveDirectInstaller(targetApp)
+              ? `<a href="${escapeHtml(targetApp.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(targetAppId)}" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
+                  ${escapeHtml(tWeb("downloadWindows"))} (${escapeHtml(targetVer)})
+                </a>`
+              : `<button type="button" data-action="notify-app" data-domain="${escapeHtml(targetApp ? targetApp.domainLabel : rec.domain)}" data-app-name="${escapeHtml(targetApp ? targetApp.name : rec.title)}" data-intent="trial" class="px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs font-bold shadow-sm transition-colors">
+                  ${escapeHtml(tWeb("publishingSoonCta"))}
+                </button>`}
             ${(targetApp && (targetApp.hasBrochure || BROCHURE_RENDERERS[targetApp.id])) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(targetAppId)}" class="px-4 py-3 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
               Brochure PDF
             </button>` : ""}
@@ -4073,23 +4324,34 @@
           </a>`
         : "";
 
+      const isDirectLive = hasLiveDirectInstaller(app);
       const extraLinks = app.downloadUrl
         ? `<div class="space-y-2.5 mb-5">
-            <div class="flex flex-wrap gap-2.5">
-              ${isSafeHttpUrl(app.storeUrl) ? `<a href="${escapeHtml(app.storeUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0078D4] hover:bg-[#106EBE] text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
-                <span>Installer via Microsoft Store (Certifié)</span>
-              </a>` : ""}
-              <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl ${isSafeHttpUrl(app.storeUrl) ? "bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200" : "bg-petrol-900 hover:bg-petrol-800 text-white"} text-xs font-bold transition-colors whitespace-nowrap">
-                <span>Télécharger ${escapeHtml(app.version)} Windows (.exe)</span>
-              </button>
+            <div class="flex flex-wrap items-center gap-2.5">
+              ${isDirectLive
+                ? `<a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-petrol-900 hover:bg-petrol-800 text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>${escapeHtml(tWeb("downloadWindows"))} (${escapeHtml(app.version)})</span>
+                  </a>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 rounded-xl">${escapeHtml(tWeb("msSignedBadge"))}</span>`
+                : `<button type="button" data-action="modal-whatsapp" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml((app.name + " " + app.version).trim())}" data-intent="trial" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-xs font-bold transition-colors">
+                    <span class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>
+                    <span>${escapeHtml(tWeb("publishingSoonCta"))}</span>
+                  </button>`}
               ${(app.hasBrochure || BROCHURE_RENDERERS[app.id]) ? `<button type="button" data-action="open-brochure" data-app-id="${escapeHtml(app.id)}" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface hover:bg-slate-200 text-ink-800 border border-slate-200 text-xs font-bold transition-colors whitespace-nowrap">
-                <span>Consulter la Brochure PDF</span>
+                <span>${escapeHtml(tWeb("brochureBtn"))}</span>
               </button>` : ""}
               ${readmeBtn}
             </div>
-            <div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed">
-              <strong>Information téléchargement direct (.exe) :</strong> si Windows Defender SmartScreen affiche un avertissement de sécurité, cliquez sur <strong>« Informations complémentaires »</strong> puis <strong>« Exécuter quand même »</strong> pour installer normalement.
-            </div>
+            ${isDirectLive
+              ? `<div class="rounded-xl bg-emerald-50/70 border border-emerald-200 px-3.5 py-2.5 text-[11px] text-emerald-900 leading-relaxed flex flex-wrap items-center justify-between gap-2">
+                  <span>${escapeHtml(tWeb("downloadWindowsSub"))}</span>
+                  <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="underline font-bold text-ink-700 hover:text-ink-900">${escapeHtml(tWeb("altGithubExe"))}</button>
+                </div>`
+              : `<div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed flex flex-wrap items-center justify-between gap-2">
+                  <span>${escapeHtml(tWeb("smartScreenAltNote"))}</span>
+                  <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="underline font-bold text-amber-950 hover:text-ink-900">${escapeHtml(tWeb("altGithubExe"))}</button>
+                </div>`}
           </div>`
         : "";
 
@@ -5357,6 +5619,8 @@
 
       if (action === "open-app" && appId) {
         openAppModal(appId);
+      } else if (action === "direct-installer" && appId) {
+        trackDirectInstallerClick(appId);
       } else if (action === "download-app" && appId) {
         triggerDirectDownload(appId);
       } else if (action === "notify-app") {
@@ -5378,6 +5642,10 @@
     document.getElementById("apps-grid").addEventListener("click", handleDelegatedAction);
     document.getElementById("finder-result").addEventListener("click", handleDelegatedAction);
     document.getElementById("app-modal-content").addEventListener("click", handleDelegatedAction);
+    const heroHubBodyEl = document.getElementById("hero-hub-body");
+    if (heroHubBodyEl) heroHubBodyEl.addEventListener("click", handleDelegatedAction);
+    const flagshipBannerHostEl = document.getElementById("flagship-banner-host");
+    if (flagshipBannerHostEl) flagshipBannerHostEl.addEventListener("click", handleDelegatedAction);
 
     window.addEventListener("resize", () => {
       if (window.innerWidth >= 1024) {
@@ -5429,6 +5697,7 @@
     });
 
     // Initialisation
+    initWebLangAndTheme();
     applyContactConfiguration();
     updateDynamicCounts();
     renderCatalog();
