@@ -1336,6 +1336,11 @@
 
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-500">
         <p>© 2026 NovaSuite Software. Tous droits réservés.</p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="/privacy" data-i18n="privacyPolicy" class="hover:text-ink-900 underline underline-offset-4 transition-colors">Politique de confidentialité</a>
+          <span aria-hidden="true">•</span>
+          <a href="/terms" data-i18n="termsOfUse" class="hover:text-ink-900 underline underline-offset-4 transition-colors">Conditions d'utilisation</a>
+        </div>
         <p>Architecture Souveraine NovaSuite (SQLite WAL • AES-256-GCM • Ed25519).</p>
       </div>
     </div>
@@ -2577,10 +2582,13 @@
               </div>
             </div>
             ${hasLiveDirectInstaller(activeApp)
-              ? `<a href="${escapeHtml(activeApp.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(activeApp.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb('downloadWindowsSub'))}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl ${prof.btnClass} text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
-                  <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                  <span>${escapeHtml(tWeb('downloadWindows'))}</span>
-                </a>`
+              ? `<div class="flex flex-col items-end gap-1 shrink-0">
+                  <a href="${escapeHtml(activeApp.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(activeApp.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb('downloadWindowsSub'))}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl ${prof.btnClass} text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
+                    <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>${escapeHtml(tWeb('downloadWindows'))}</span>
+                  </a>
+                  ${getOfflineExeUrl(activeApp) ? `<a href="${escapeHtml(getOfflineExeUrl(activeApp))}" download data-action="offline-exe" data-app-id="${escapeHtml(activeApp.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb('smartScreenAltNote'))}" class="text-[11px] font-medium text-ink-500 hover:text-ink-900 underline underline-offset-2 whitespace-nowrap">${escapeHtml(tWeb('offlineInstaller'))}</a>` : ''}
+                </div>`
               : `<button type="button" onclick="openWhatsAppModal('${escapeHtml(activeApp.domainLabel)}', '${escapeHtml(activeApp.name)}', 'trial')" class="px-3.5 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition-colors whitespace-nowrap shrink-0 shadow-sm">
                   ${escapeHtml(tWeb('publishingSoonShort'))}
                 </button>`}
@@ -2888,6 +2896,7 @@
             modalSpecs: (Array.isArray(remoteApp.modalSpecs) && remoteApp.modalSpecs.length > 0) ? remoteApp.modalSpecs : (meta.modalSpecs || []),
             hasBrochure: Boolean(remoteApp.hasBrochure || meta.hasBrochure || BROCHURE_RENDERERS[id] || id === "dentanova"),
             downloadUrl: remoteApp.status === "available" ? bestDownloadUrl : null,
+            directDownloadUrl: remoteApp.status === "available" && safeDirectDownload ? safeDirectDownload : (remoteApp.status === "available" && bestDownloadUrl && /\.exe(\?|$)/i.test(bestDownloadUrl) ? bestDownloadUrl : null),
             msStoreProductId: typeof remoteApp.msStoreProductId === "string" && /^[A-Z0-9]{12}$/i.test(remoteApp.msStoreProductId.trim()) ? remoteApp.msStoreProductId.trim() : null,
             directInstallerUrl: isSafeDirectInstallerUrl(remoteApp.directInstallerUrl) ? remoteApp.directInstallerUrl.trim() : null,
             msStoreAvailable: Boolean(remoteApp.msStoreAvailable === true && isSafeDirectInstallerUrl(remoteApp.directInstallerUrl)),
@@ -2962,6 +2971,7 @@
         const storeOverlay = {
           msStoreProductId: sa.msStoreProductId || ra.msStoreProductId || null,
           directInstallerUrl: sa.directInstallerUrl || ra.directInstallerUrl || null,
+          directDownloadUrl: sa.directDownloadUrl || ra.directDownloadUrl || null,
           msStoreAvailable: Boolean(sa.msStoreAvailable === true || ra.msStoreAvailable === true),
           msStoreLastCheckedAt: sa.msStoreLastCheckedAt || ra.msStoreLastCheckedAt || null
         };
@@ -3047,6 +3057,9 @@
         brochureBtn: "Brochure PDF",
         notifyBtn: "Être informé",
         altGithubExe: "Téléchargement alternatif GitHub (.exe)",
+        offlineInstaller: "Installateur hors-ligne (.exe)",
+        privacyPolicy: "Politique de confidentialité",
+        termsOfUse: "Conditions d'utilisation",
         smartScreenAltNote: "Information téléchargement alternatif GitHub (.exe) : si Windows Defender SmartScreen affiche un avertissement, cliquez sur « Informations complémentaires » puis « Exécuter quand même ».",
         directStartedTitle: "Téléchargement officiel lancé",
         directStartedDesc: "Installeur Windows signé Microsoft (.exe) en cours de téléchargement direct."
@@ -3063,6 +3076,9 @@
         brochureBtn: "PDF Brochure",
         notifyBtn: "Notify me",
         altGithubExe: "Alternative GitHub installer (.exe)",
+        offlineInstaller: "Offline Installer (.exe)",
+        privacyPolicy: "Privacy Policy",
+        termsOfUse: "Terms of Use",
         smartScreenAltNote: "Alternative GitHub (.exe) note: if Windows Defender SmartScreen appears, click “More info” then “Run anyway”.",
         directStartedTitle: "Official download started",
         directStartedDesc: "Microsoft-signed Windows installer (.exe) is downloading directly."
@@ -3079,6 +3095,9 @@
         brochureBtn: "كتيّب PDF",
         notifyBtn: "أعلمني عند الإطلاق",
         altGithubExe: "مثبّت بديل GitHub (.exe)",
+        offlineInstaller: "مثبّت بدون إنترنت (.exe)",
+        privacyPolicy: "سياسة الخصوصية",
+        termsOfUse: "شروط الاستخدام",
         smartScreenAltNote: "ملاحظة المثبّت البديل GitHub (.exe): إذا ظهر تحذير Windows SmartScreen، انقر «معلومات إضافية» ثم «التشغيل على أي حال».",
         directStartedTitle: "بدأ التحميل الرسمي",
         directStartedDesc: "جاري تحميل مثبّت ويندوز الرسمي الموقّع من مايكروسوفت (.exe) مباشرة."
@@ -3099,6 +3118,25 @@
 
     function hasLiveDirectInstaller(app) {
       return Boolean(app && app.msStoreAvailable === true && isSafeDirectInstallerUrl(app.directInstallerUrl));
+    }
+
+    function getOfflineExeUrl(app) {
+      if (!app || app.status !== "available") return null;
+      const candidates = [app.directDownloadUrl, app.downloadUrl];
+      for (const candidate of candidates) {
+        if (isSafeHttpUrl(candidate) && /\.exe(\?|$)/i.test(candidate.trim())) {
+          return candidate.trim();
+        }
+      }
+      return null;
+    }
+
+    function trackOfflineExeClick(appId) {
+      const app = APPS_CATALOG.find(a => a.id === appId);
+      const url = getOfflineExeUrl(app);
+      if (!app || !url) return;
+      trackDownloadEvent(app, url);
+      showToast(tWeb("offlineInstaller"), `${app.name} ${app.version || ""} — ${tWeb("smartScreenAltNote")}`);
     }
 
     function applyWebLangUi() {
@@ -3266,11 +3304,15 @@
           : "";
 
         const isDirectLive = hasLiveDirectInstaller(app);
+        const offlineExeUrl = isDirectLive ? getOfflineExeUrl(app) : null;
         const primaryDownloadAction = isDirectLive
-          ? `<a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
-                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span>${escapeHtml(tWeb("downloadWindows"))}</span>
-              </a>`
+          ? `<div class="w-full sm:w-auto flex flex-col items-stretch sm:items-end gap-1 shrink-0">
+                <a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-petrol-900 hover:bg-petrol-800 text-white shadow-sm transition-colors whitespace-nowrap shrink-0">
+                  <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>${escapeHtml(tWeb("downloadWindows"))}</span>
+                </a>
+                ${offlineExeUrl ? `<a href="${escapeHtml(offlineExeUrl)}" download data-action="offline-exe" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("smartScreenAltNote"))}" class="text-[11px] font-medium text-ink-500 hover:text-ink-900 underline underline-offset-2 text-center sm:text-right">${escapeHtml(tWeb("offlineInstaller"))}</a>` : ""}
+              </div>`
           : `<button type="button" data-action="notify-app" data-domain="${escapeHtml(app.domainLabel)}" data-app-name="${escapeHtml(app.name)}" data-intent="trial" class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 text-center px-3.5 py-2.5 rounded-xl text-xs font-bold bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors">
                 <span class="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0"></span>
                 <span>${escapeHtml(tWeb("publishingSoonCta"))}</span>
@@ -4013,10 +4055,13 @@
 
             <div class="lg:col-span-4 flex flex-col gap-3">
               ${hasLiveDirectInstaller(app)
-                ? `<a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all whitespace-nowrap">
-                    <svg class="w-4 h-4 sm:w-5 sm:h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                    <span>${escapeHtml(tWeb("downloadWindows"))} • ${escapeHtml(ver)}</span>
-                  </a>`
+                ? `<div class="flex flex-col gap-1.5">
+                    <a href="${escapeHtml(app.directInstallerUrl)}" download data-action="direct-installer" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("downloadWindowsSub"))}" class="w-full inline-flex items-center justify-center gap-2 ${theme.primaryBtn} font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all whitespace-nowrap">
+                      <svg class="w-4 h-4 sm:w-5 sm:h-5 ${theme.primaryBtnIcon} shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                      <span>${escapeHtml(tWeb("downloadWindows"))} • ${escapeHtml(ver)}</span>
+                    </a>
+                    ${getOfflineExeUrl(app) ? `<a href="${escapeHtml(getOfflineExeUrl(app))}" download data-action="offline-exe" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("smartScreenAltNote"))}" class="text-center text-xs font-medium text-white/80 hover:text-white underline underline-offset-4 transition-colors">${escapeHtml(tWeb("offlineInstaller"))}</a>` : ""}
+                  </div>`
                 : `<button type="button" onclick="openWhatsAppModal('${escapeHtml(app.domainLabel)}', '${escapeHtml(app.name)}', 'trial')" class="w-full inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-ink-900 font-extrabold text-xs sm:text-sm px-4 py-4 rounded-2xl shadow-lg transition-all">
                     <span>${escapeHtml(tWeb("publishingSoonCta"))}</span>
                   </button>`}
@@ -4325,6 +4370,7 @@
         : "";
 
       const isDirectLive = hasLiveDirectInstaller(app);
+      const modalOfflineExeUrl = isDirectLive ? getOfflineExeUrl(app) : null;
       const extraLinks = app.downloadUrl
         ? `<div class="space-y-2.5 mb-5">
             <div class="flex flex-wrap items-center gap-2.5">
@@ -4346,11 +4392,10 @@
             ${isDirectLive
               ? `<div class="rounded-xl bg-emerald-50/70 border border-emerald-200 px-3.5 py-2.5 text-[11px] text-emerald-900 leading-relaxed flex flex-wrap items-center justify-between gap-2">
                   <span>${escapeHtml(tWeb("downloadWindowsSub"))}</span>
-                  <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="underline font-bold text-ink-700 hover:text-ink-900">${escapeHtml(tWeb("altGithubExe"))}</button>
+                  ${modalOfflineExeUrl ? `<a href="${escapeHtml(modalOfflineExeUrl)}" download data-action="offline-exe" data-app-id="${escapeHtml(app.id)}" rel="noopener noreferrer" title="${escapeHtml(tWeb("smartScreenAltNote"))}" class="underline font-semibold text-ink-700 hover:text-ink-900 whitespace-nowrap">${escapeHtml(tWeb("offlineInstaller"))}</a>` : ""}
                 </div>`
-              : `<div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed flex flex-wrap items-center justify-between gap-2">
-                  <span>${escapeHtml(tWeb("smartScreenAltNote"))}</span>
-                  <button type="button" data-action="download-app" data-app-id="${escapeHtml(app.id)}" class="underline font-bold text-amber-950 hover:text-ink-900">${escapeHtml(tWeb("altGithubExe"))}</button>
+              : `<div class="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-[11px] text-amber-900 leading-relaxed">
+                  <span>${escapeHtml(tWeb("publishingSoonBadge"))}</span>
                 </div>`}
           </div>`
         : "";
@@ -5621,6 +5666,8 @@
         openAppModal(appId);
       } else if (action === "direct-installer" && appId) {
         trackDirectInstallerClick(appId);
+      } else if (action === "offline-exe" && appId) {
+        trackOfflineExeClick(appId);
       } else if (action === "download-app" && appId) {
         triggerDirectDownload(appId);
       } else if (action === "notify-app") {

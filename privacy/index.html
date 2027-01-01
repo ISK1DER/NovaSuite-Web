@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité — NovaSuite Software</title>
+  <meta name="description" content="Politique de confidentialité officielle NovaSuite : architecture 100 % hors-ligne SQLite locale, zéro collecte de données métiers, licences Ed25519 NOVA1 et conformité Microsoft Store runFullTrust." />
+  <link rel="canonical" href="https://novasuite-apps.com/privacy" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NovaSuite" />
+  <meta property="og:url" content="https://novasuite-apps.com/privacy" />
+  <meta property="og:title" content="Politique de Confidentialité — NovaSuite Software" />
+  <meta property="og:description" content="Architecture 100 % hors-ligne SQLite locale, zéro collecte ni vente de données métiers, conformité Microsoft Store runFullTrust." />
+  <meta property="og:image" content="https://novasuite-apps.com/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='nsBg' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230B173D'/%3E%3Cstop offset='52%25' stop-color='%230B3B4E'/%3E%3Cstop offset='100%25' stop-color='%230D9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23nsBg)'/%3E%3Crect x='11' y='11' width='17' height='17' rx='4.5' stroke='%235EEAD4' stroke-width='3.6' fill='none'/%3E%3Crect x='36' y='11' width='17' height='17' rx='4.5' stroke='%237DD3FC' stroke-width='3.6' fill='none'/%3E%3Crect x='11' y='36' width='17' height='17' rx='4.5' stroke='%23FBBF24' stroke-width='3.6' fill='none'/%3E%3Cpath d='M44.5 34.5C44.5 41.2 46.8 43.5 53.5 43.5C46.8 43.5 44.5 45.8 44.5 52.5C44.5 45.8 42.2 43.5 35.5 43.5C42.2 43.5 44.5 41.2 44.5 34.5Z' fill='%23FFFFFF'/%3E%3Ccircle cx='51.5' cy='35.5' r='2' fill='%235EEAD4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            ink: { 900: '#0F172A', 800: '#1E293B', 700: '#334155', 600: '#475569', 500: '#64748B' },
+            petrol: { 950: '#06262D', 900: '#0B3B4E', 800: '#0E4F66' },
+            cobalt: { 700: '#1D4ED8', 600: '#2563EB', 50: '#EFF6FF' },
+            surface: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background-color: #FFFFFF; color: #0F172A; transition: background-color 180ms ease, color 180ms ease; }
+    html[data-theme="dark"] body { background-color: #0B1120; color: #E2E8F0; }
+    html[data-theme="dark"] header,
+    html[data-theme="dark"] footer,
+    html[data-theme="dark"] .bg-white { background-color: #111827; }
+    html[data-theme="dark"] .bg-surface { background-color: #1E293B; }
+    html[data-theme="dark"] .border-slate-200,
+    html[data-theme="dark"] .border-slate-100 { border-color: rgba(148, 163, 184, 0.2); }
+    html[data-theme="dark"] .text-ink-900,
+    html[data-theme="dark"] .text-ink-800 { color: #F8FAFC; }
+    html[data-theme="dark"] .text-ink-700,
+    html[data-theme="dark"] .text-ink-600 { color: #CBD5E1; }
+    html[data-theme="dark"] .text-ink-500 { color: #94A3B8; }
+    html[dir="rtl"] body { text-align: right; }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="/" class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-[10px] p-1.5 flex items-center justify-center shadow-sm" style="background: linear-gradient(135deg, #0B173D 0%, #0B3B4E 55%, #0D9488 100%);">
+          <svg viewBox="0 0 64 64" fill="none" class="w-full h-full" aria-hidden="true">
+            <rect x="9" y="9" width="19" height="19" rx="5" stroke="#5EEAD4" stroke-width="4"/>
+            <rect x="36" y="9" width="19" height="19" rx="5" stroke="#7DD3FC" stroke-width="4"/>
+            <rect x="9" y="36" width="19" height="19" rx="5" stroke="#FBBF24" stroke-width="4"/>
+            <path d="M45.5 34.5C45.5 41.6 47.9 44 55 44C47.9 44 45.5 46.4 45.5 53.5C45.5 46.4 43.1 44 36 44C43.1 44 45.5 41.6 45.5 34.5Z" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <span class="font-display font-extrabold text-lg text-ink-900">Nova<span class="text-cobalt-600">Suite</span></span>
+      </a>
+
+      <div class="flex items-center gap-2">
+        <a href="/" id="nav-back" class="px-3 py-1.5 rounded-xl bg-surface border border-slate-200 text-xs font-bold text-ink-700 hover:text-ink-900 transition-colors">← Accueil</a>
+        <div class="inline-flex items-center rounded-xl bg-surface border border-slate-200 p-0.5 text-[11px] font-bold" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="px-2 py-1 rounded-lg bg-petrol-900 text-white">FR</button>
+          <button type="button" data-lang-btn="ar" onclick="setLang('ar')" class="px-2 py-1 rounded-lg text-ink-600">AR</button>
+          <button type="button" data-lang-btn="en" onclick="setLang('en')" class="px-2 py-1 rounded-lg text-ink-600">EN</button>
+        </div>
+        <button type="button" onclick="toggleTheme()" aria-label="Theme" class="w-8 h-8 rounded-xl bg-surface border border-slate-200 text-ink-700 inline-flex items-center justify-center">
+          <svg id="icon-moon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="icon-sun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <div id="legal-content" class="space-y-8">
+      <!-- Default FR static content (SEO & Microsoft Store crawler visible) -->
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 mb-3">
+          Microsoft Store • runFullTrust • 100 % Hors-Ligne
+        </span>
+        <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900 tracking-tight">Politique de Confidentialité</h1>
+        <p class="text-sm text-ink-500 mt-2">Dernière mise à jour : 01 janvier 2027 • NovaSuite Software (<a href="https://novasuite-apps.com" class="underline">novasuite-apps.com</a>)</p>
+      </div>
+
+      <section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3">
+        <h2 class="font-display font-bold text-lg text-ink-900">1. Architecture 100 % Hors-Ligne &amp; Souveraineté Locale (SQLite)</h2>
+        <p class="text-sm text-ink-600 leading-relaxed">
+          Toutes les applications Windows de bureau NovaSuite (DentaNova Pro, MedNova Pro, OpticNova Pro, ComptaNova Pro, EduNova Pro, VoyageNova Pro) fonctionnent selon une architecture <strong>100 % hors-ligne (offline-first)</strong>. Vos bases de données SQLite locales sont stockées exclusivement sur votre ordinateur Windows ou sur votre réseau local d'établissement (LAN).
+        </p>
+      </section>
+
+      <section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3">
+        <h2 class="font-display font-bold text-lg text-ink-900">2. Zéro Collecte ni Partage de Données Métiers</h2>
+        <p class="text-sm text-ink-600 leading-relaxed">
+          NovaSuite Software ne collecte, ne vend, ne monétise et ne partage avec aucun tiers vos données métiers : dossiers patients, ordonnances, imagerie médicale, dossiers élèves, écritures comptables, passeports, réservations voyages ou coordonnées de vos clients. Ces données ne quittent jamais votre infrastructure locale, sauf lorsque vous déclenchez volontairement une sauvegarde chiffrée.
+        </p>
+      </section>
+
+      <section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3">
+        <h2 class="font-display font-bold text-lg text-ink-900">3. Métadonnées Techniques Minimales</h2>
+        <ul class="list-disc ps-5 space-y-2 text-sm text-ink-600 leading-relaxed">
+          <li><strong>Validation de licence cryptographique Ed25519 (<code>NOVA1</code>) :</strong> empreinte matérielle locale (Hardware ID anonymisé), identifiant d'application et état de validité de la licence.</li>
+          <li><strong>Tickets de support initiés par l'utilisateur :</strong> uniquement lorsque vous envoyez volontairement une demande d'assistance depuis l'application, le site web ou WhatsApp.</li>
+          <li><strong>Sauvegardes chiffrées AES-256-GCM :</strong> initiées par l'utilisateur vers son propre stockage local ou Cloud personnel (Drive/OneDrive) ; NovaSuite ne détient jamais votre phrase secrète.</li>
+        </ul>
+      </section>
+
+      <section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3">
+        <h2 class="font-display font-bold text-lg text-ink-900">4. Déclaration Microsoft Store (Capacité <code>runFullTrust</code>)</h2>
+        <p class="text-sm text-ink-600 leading-relaxed">
+          Les applications NovaSuite distribuées via le Microsoft Store requièrent la capacité Windows <code>runFullTrust</code> uniquement pour accéder au moteur de base de données SQLite local, exécuter le serveur réseau local (LAN) entre postes du même établissement, imprimer des documents PDF/étiquettes et dialoguer avec les périphériques locaux (scanners, imprimantes, lecteurs codes-barres). Aucune donnée personnelle n'est transmise à des fins publicitaires ou de profilage.
+        </p>
+      </section>
+
+      <section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3">
+        <h2 class="font-display font-bold text-lg text-ink-900">5. Contact Confidentialité &amp; Droits</h2>
+        <p class="text-sm text-ink-600 leading-relaxed">
+          Pour toute question relative à la confidentialité, à l'exportation ou à la suppression de vos métadonnées de licence/support, contactez-nous directement :
+          <a href="mailto:contact@novasuite-apps.com" class="font-bold text-cobalt-700 underline">contact@novasuite-apps.com</a> •
+          <a href="tel:+21623646943" class="font-bold text-ink-900">+216 23 646 943</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 py-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ink-500">
+      <p>© 2027 NovaSuite Software • <a href="https://novasuite-apps.com" class="underline">novasuite-apps.com</a></p>
+      <div class="flex items-center gap-4">
+        <a href="/privacy" id="foot-privacy" class="font-bold text-ink-900 underline underline-offset-4">Politique de confidentialité</a>
+        <a href="/terms" id="foot-terms" class="hover:text-ink-900 underline underline-offset-4">Conditions d'utilisation</a>
+        <a href="mailto:contact@novasuite-apps.com" class="hover:text-ink-900">contact@novasuite-apps.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const PRIVACY_I18N = {
+      fr: {
+        title: "Politique de Confidentialité — NovaSuite Software",
+        back: "← Accueil",
+        footPrivacy: "Politique de confidentialité",
+        footTerms: "Conditions d'utilisation",
+        badge: "Microsoft Store • runFullTrust • 100 % Hors-Ligne",
+        heading: "Politique de Confidentialité",
+        updated: "Dernière mise à jour : 01 janvier 2027 • NovaSuite Software",
+        sections: [
+          {
+            h: "1. Architecture 100 % Hors-Ligne & Souveraineté Locale (SQLite)",
+            p: "Toutes les applications Windows de bureau NovaSuite (DentaNova Pro, MedNova Pro, OpticNova Pro, ComptaNova Pro, EduNova Pro, VoyageNova Pro) fonctionnent selon une architecture 100 % hors-ligne (offline-first). Vos bases de données SQLite locales sont stockées exclusivement sur votre ordinateur Windows ou sur votre réseau local d'établissement (LAN)."
+          },
+          {
+            h: "2. Zéro Collecte ni Partage de Données Métiers",
+            p: "NovaSuite Software ne collecte, ne vend, ne monétise et ne partage avec aucun tiers vos données métiers : dossiers patients, ordonnances, imagerie médicale, dossiers élèves, écritures comptables, passeports, réservations voyages ou coordonnées de vos clients. Ces données ne quittent jamais votre infrastructure locale, sauf lorsque vous déclenchez volontairement une sauvegarde chiffrée."
+          },
+          {
+            h: "3. Métadonnées Techniques Minimales",
+            list: [
+              "Validation de licence cryptographique Ed25519 (NOVA1) : empreinte matérielle locale (Hardware ID anonymisé), identifiant d'application et état de validité de la licence.",
+              "Tickets de support initiés par l'utilisateur : uniquement lorsque vous envoyez volontairement une demande d'assistance depuis l'application, le site web ou WhatsApp.",
+              "Sauvegardes chiffrées AES-256-GCM : initiées par l'utilisateur vers son propre stockage local ou Cloud personnel (Drive/OneDrive) ; NovaSuite ne détient jamais votre phrase secrète."
+            ]
+          },
+          {
+            h: "4. Déclaration Microsoft Store (Capacité runFullTrust)",
+            p: "Les applications NovaSuite distribuées via le Microsoft Store requièrent la capacité Windows runFullTrust uniquement pour accéder au moteur de base de données SQLite local, exécuter le serveur réseau local (LAN) entre postes du même établissement, imprimer des documents PDF/étiquettes et dialoguer avec les périphériques locaux (scanners, imprimantes, lecteurs codes-barres). Aucune donnée personnelle n'est transmise à des fins publicitaires ou de profilage."
+          },
+          {
+            h: "5. Contact Confidentialité & Droits",
+            contact: "Pour toute question relative à la confidentialité ou à la suppression de vos métadonnées de licence/support, contactez-nous directement :"
+          }
+        ]
+      },
+      en: {
+        title: "Privacy Policy — NovaSuite Software",
+        back: "← Home",
+        footPrivacy: "Privacy Policy",
+        footTerms: "Terms of Use",
+        badge: "Microsoft Store • runFullTrust • 100% Offline-First",
+        heading: "Privacy Policy",
+        updated: "Last updated: January 1, 2027 • NovaSuite Software",
+        sections: [
+          {
+            h: "1. 100% Offline-First Architecture & Local SQLite Storage",
+            p: "All NovaSuite Windows desktop applications (DentaNova Pro, MedNova Pro, OpticNova Pro, ComptaNova Pro, EduNova Pro, VoyageNova Pro) are built 100% offline-first. Your local SQLite databases are stored exclusively on your Windows PC or your private local office network (LAN)."
+          },
+          {
+            h: "2. Zero Collection, Monetization, or Third-Party Sharing",
+            p: "NovaSuite Software does not collect, sell, monetize, or share any patient, student, accounting, travel, or client business data with third parties. Your operational records never leave your local PC or LAN unless you explicitly initiate an encrypted backup."
+          },
+          {
+            h: "3. Minimal Technical Metadata Only",
+            list: [
+              "Ed25519 (NOVA1) cryptographic license validation: anonymized local hardware fingerprint, application identifier, and license validity state.",
+              "Optional client-initiated support tickets: only when you explicitly submit a support request from the app, website, or WhatsApp.",
+              "User-initiated AES-256-GCM encrypted backups: saved to your own local storage or personal cloud drive; NovaSuite never holds your encryption passphrase."
+            ]
+          },
+          {
+            h: "4. Microsoft Store runFullTrust Disclosure",
+            p: "NovaSuite desktop apps packaged for the Microsoft Store declare the Windows runFullTrust capability solely to read/write local SQLite databases, operate the local LAN multi-workstation server, generate and print PDF/label documents, and communicate with local office hardware (scanners, printers, barcode readers). No personal data is collected for advertising or profiling."
+          },
+          {
+            h: "5. Privacy Contact & User Rights",
+            contact: "For any privacy inquiry or request to delete license/support metadata, contact us directly:"
+          }
+        ]
+      },
+      ar: {
+        title: "سياسة الخصوصية — NovaSuite Software",
+        back: "الرئيسية →",
+        footPrivacy: "سياسة الخصوصية",
+        footTerms: "شروط الاستخدام",
+        badge: "متجر مايكروسوفت • runFullTrust • 100% بدون إنترنت",
+        heading: "سياسة الخصوصية",
+        updated: "آخر تحديث: 01 جانفي 2027 • NovaSuite Software",
+        sections: [
+          {
+            h: "1. بنية محلية 100% بدون إنترنت (قواعد بيانات SQLite محلية)",
+            p: "تعمل جميع تطبيقات NovaSuite لنظام ويندوز (DentaNova Pro وMedNova Pro وOpticNova Pro وComptaNova Pro وEduNova Pro وVoyageNova Pro) بنسبة 100% دون الحاجة للإنترنت. يتم تخزين قواعد بيانات SQLite حصريًا على حاسوبك الشخصي أو على الشبكة المحلية لمؤسستك (LAN)."
+          },
+          {
+            h: "2. عدم جمع أو بيع أو مشاركة بياناتك المهنية مطلقًا",
+            p: "لا تقوم NovaSuite Software بجمع أو بيع أو استغلال أو مشاركة أي بيانات تخص المرضى أو التلاميذ أو المحاسبة أو السفر أو عملائك مع أي طرف ثالث. لا تغادر بياناتك حاسوبك أو شبكتك المحلية أبدًا إلا عند قيامك طوعيًا بإنشاء نسخة احتياطية مشفّرة."
+          },
+          {
+            h: "3. الحد الأدنى من البيانات التقنية فقط",
+            list: [
+              "التحقق من التراخيص المشفّرة Ed25519 (NOVA1): بصمة الجهاز المحلية المجهّلة ومعرّف التطبيق وحالة صلاحية الترخيص.",
+              "تذاكر الدعم الفني الاختيارية: تُرسل فقط عندما يبادر المستخدم بطلب مساعدة من داخل التطبيق أو الموقع أو واتساب.",
+              "النسخ الاحتياطية المشفّرة AES-256-GCM: ينشئها المستخدم بنفسه على قرصه المحلي أو سحابته الخاصة؛ ولا تحتفظ NovaSuite أبدًا بعبارة التشفير السرية."
+            ]
+          },
+          {
+            h: "4. إفصاح متجر مايكروسوفت (صلاحية runFullTrust)",
+            p: "تستخدم تطبيقات NovaSuite على متجر مايكروسوفت صلاحية runFullTrust حصرًا للوصول إلى قاعدة بيانات SQLite المحلية، وتشغيل خادم الشبكة المحلية (LAN) بين أجهزة المؤسسة، وطباعة المستندات والملصقات، والتواصل مع الأجهزة المحلية (الماسحات الضوئية والطابعات وقارئات الباركود). لا يتم جمع أي بيانات لأغراض إعلانية أو تتبع."
+          },
+          {
+            h: "5. التواصل بخصوص الخصوصية",
+            contact: "لأي استفسار حول الخصوصية أو لطلب حذف بيانات التراخيص والدعم التقني، يرجى التواصل معنا مباشرة:"
+          }
+        ]
+      }
+    };
+
+    let currentLang = "fr";
+    let currentTheme = "light";
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderPrivacy() {
+      const d = PRIVACY_I18N[currentLang] || PRIVACY_I18N.fr;
+      document.title = d.title;
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.getElementById("nav-back").textContent = d.back;
+      document.getElementById("foot-privacy").textContent = d.footPrivacy;
+      document.getElementById("foot-terms").textContent = d.footTerms;
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        const active = btn.getAttribute("data-lang-btn") === currentLang;
+        btn.className = active ? "px-2 py-1 rounded-lg bg-petrol-900 text-white" : "px-2 py-1 rounded-lg text-ink-600";
+      });
+
+      const sectionsHtml = d.sections.map((s) => {
+        let body = "";
+        if (s.p) body = `<p class="text-sm text-ink-600 leading-relaxed">${esc(s.p)}</p>`;
+        if (s.list) body = `<ul class="list-disc ps-5 space-y-2 text-sm text-ink-600 leading-relaxed">${s.list.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
+        if (s.contact) body = `<p class="text-sm text-ink-600 leading-relaxed">${esc(s.contact)} <a href="mailto:contact@novasuite-apps.com" class="font-bold text-cobalt-700 underline">contact@novasuite-apps.com</a> • <a href="tel:+21623646943" class="font-bold text-ink-900">+216 23 646 943</a>.</p>`;
+        return `<section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3"><h2 class="font-display font-bold text-lg text-ink-900">${esc(s.h)}</h2>${body}</section>`;
+      }).join("");
+
+      document.getElementById("legal-content").innerHTML = `
+        <div>
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 mb-3">${esc(d.badge)}</span>
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900 tracking-tight">${esc(d.heading)}</h1>
+          <p class="text-sm text-ink-500 mt-2">${esc(d.updated)} (<a href="https://novasuite-apps.com" class="underline">novasuite-apps.com</a>)</p>
+        </div>
+        ${sectionsHtml}
+      `;
+    }
+
+    function setLang(lang) {
+      if (!PRIVACY_I18N[lang]) return;
+      currentLang = lang;
+      try { localStorage.setItem("novasuite_web_lang", lang); } catch {}
+      renderPrivacy();
+    }
+
+    function applyTheme() {
+      document.documentElement.dataset.theme = currentTheme;
+      document.getElementById("icon-moon").classList.toggle("hidden", currentTheme === "dark");
+      document.getElementById("icon-sun").classList.toggle("hidden", currentTheme !== "dark");
+    }
+
+    function toggleTheme() {
+      currentTheme = currentTheme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("novasuite_web_theme", currentTheme); } catch {}
+      applyTheme();
+    }
+
+    (function init() {
+      try {
+        const savedLang = localStorage.getItem("novasuite_web_lang");
+        if (savedLang && PRIVACY_I18N[savedLang]) currentLang = savedLang;
+        const savedTheme = localStorage.getItem("novasuite_web_theme");
+        if (savedTheme === "dark" || savedTheme === "light") currentTheme = savedTheme;
+      } catch {}
+      applyTheme();
+      renderPrivacy();
+    })();
+  </script>
+</body>
+</html>
