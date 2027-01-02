@@ -15,7 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='nsBg' x1='0' y1='0' x2='64' y2='64' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%230B173D'/%3E%3Cstop offset='52%25' stop-color='%230B3B4E'/%3E%3Cstop offset='100%25' stop-color='%230D9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23nsBg)'/%3E%3Crect x='11' y='11' width='17' height='17' rx='4.5' stroke='%235EEAD4' stroke-width='3.6' fill='none'/%3E%3Crect x='36' y='11' width='17' height='17' rx='4.5' stroke='%237DD3FC' stroke-width='3.6' fill='none'/%3E%3Crect x='11' y='36' width='17' height='17' rx='4.5' stroke='%23FBBF24' stroke-width='3.6' fill='none'/%3E%3Cpath d='M44.5 34.5C44.5 41.2 46.8 43.5 53.5 43.5C46.8 43.5 44.5 45.8 44.5 52.5C44.5 45.8 42.2 43.5 35.5 43.5C42.2 43.5 44.5 41.2 44.5 34.5Z' fill='%23FFFFFF'/%3E%3Ccircle cx='51.5' cy='35.5' r='2' fill='%235EEAD4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -47,12 +47,16 @@
     html[data-theme="dark"] .text-ink-600 { color: #CBD5E1; }
     html[data-theme="dark"] .text-ink-500 { color: #94A3B8; }
     html[dir="rtl"] body { text-align: right; }
+    html[lang="ar"] body, html[lang="ar"] .font-display { font-family: 'Cairo', 'Inter', 'Segoe UI', Tahoma, sans-serif; }
+    .ltr-isolate { direction: ltr; unicode-bidi: isolate; }
+    html[data-theme="dark"] .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.14); border-color: rgba(52, 211, 153, 0.35); color: #A7F3D0; }
+    html[data-theme="dark"] .text-cobalt-700 { color: #60A5FA; }
   </style>
 </head>
 <body class="font-sans antialiased min-h-screen flex flex-col">
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-      <a href="/" class="flex items-center gap-2.5">
+      <a href="/" class="flex items-center gap-2.5 flex-shrink-0">
         <div class="w-8 h-8 rounded-[10px] p-1.5 flex items-center justify-center shadow-sm" style="background: linear-gradient(135deg, #0B173D 0%, #0B3B4E 55%, #0D9488 100%);">
           <svg viewBox="0 0 64 64" fill="none" class="w-full h-full" aria-hidden="true">
             <rect x="9" y="9" width="19" height="19" rx="5" stroke="#5EEAD4" stroke-width="4"/>
@@ -64,8 +68,8 @@
         <span class="font-display font-extrabold text-lg text-ink-900">Nova<span class="text-cobalt-600">Suite</span></span>
       </a>
 
-      <div class="flex items-center gap-2">
-        <a href="/" id="nav-back" class="px-3 py-1.5 rounded-xl bg-surface border border-slate-200 text-xs font-bold text-ink-700 hover:text-ink-900 transition-colors">← Accueil</a>
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="/" id="nav-back" class="px-3 py-1.5 rounded-xl bg-surface border border-slate-200 text-xs font-bold text-ink-700 hover:text-ink-900 transition-colors whitespace-nowrap">← Accueil</a>
         <div class="inline-flex items-center rounded-xl bg-surface border border-slate-200 p-0.5 text-[11px] font-bold" role="group" aria-label="Language">
           <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="px-2 py-1 rounded-lg bg-petrol-900 text-white">FR</button>
           <button type="button" data-lang-btn="ar" onclick="setLang('ar')" class="px-2 py-1 rounded-lg text-ink-600">AR</button>
@@ -225,7 +229,7 @@
         sections: [
           {
             h: "1. بنية محلية 100% بدون إنترنت (قواعد بيانات SQLite محلية)",
-            p: "تعمل جميع تطبيقات NovaSuite لنظام ويندوز (DentaNova Pro وMedNova Pro وOpticNova Pro وComptaNova Pro وEduNova Pro وVoyageNova Pro) بنسبة 100% دون الحاجة للإنترنت. يتم تخزين قواعد بيانات SQLite حصريًا على حاسوبك الشخصي أو على الشبكة المحلية لمؤسستك (LAN)."
+            p: "تعمل جميع تطبيقات NovaSuite لنظام ويندوز (DentaNova Pro، MedNova Pro، OpticNova Pro، ComptaNova Pro، EduNova Pro، VoyageNova Pro) بنسبة 100% دون الحاجة للإنترنت. يتم تخزين قواعد بيانات SQLite حصريًا على حاسوبك الشخصي أو على الشبكة المحلية لمؤسستك (LAN)."
           },
           {
             h: "2. عدم جمع أو بيع أو مشاركة بياناتك المهنية مطلقًا",
@@ -275,7 +279,7 @@
         let body = "";
         if (s.p) body = `<p class="text-sm text-ink-600 leading-relaxed">${esc(s.p)}</p>`;
         if (s.list) body = `<ul class="list-disc ps-5 space-y-2 text-sm text-ink-600 leading-relaxed">${s.list.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
-        if (s.contact) body = `<p class="text-sm text-ink-600 leading-relaxed">${esc(s.contact)} <a href="mailto:contact@novasuite-apps.com" class="font-bold text-cobalt-700 underline">contact@novasuite-apps.com</a> • <a href="tel:+21623646943" class="font-bold text-ink-900">+216 23 646 943</a>.</p>`;
+        if (s.contact) body = `<p class="text-sm text-ink-600 leading-relaxed">${esc(s.contact)} <a href="mailto:contact@novasuite-apps.com" dir="ltr" class="ltr-isolate font-bold text-cobalt-700 underline">contact@novasuite-apps.com</a> • <a href="tel:+21623646943" dir="ltr" class="ltr-isolate font-bold text-ink-900">+216 23 646 943</a>.</p>`;
         return `<section class="bg-surface border border-slate-200 rounded-3xl p-6 space-y-3"><h2 class="font-display font-bold text-lg text-ink-900">${esc(s.h)}</h2>${body}</section>`;
       }).join("");
 
@@ -283,7 +287,7 @@
         <div>
           <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 mb-3">${esc(d.badge)}</span>
           <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900 tracking-tight">${esc(d.heading)}</h1>
-          <p class="text-sm text-ink-500 mt-2">${esc(d.updated)} (<a href="https://novasuite-apps.com" class="underline">novasuite-apps.com</a>)</p>
+          <p class="text-sm text-ink-500 mt-2">${esc(d.updated)} (<a href="https://novasuite-apps.com" dir="ltr" class="ltr-isolate underline">novasuite-apps.com</a>)</p>
         </div>
         ${sectionsHtml}
       `;
